@@ -1,0 +1,6902 @@
+[
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 3,
+    "mean_npmi": 0.047,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 231,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "real",
+          "natural",
+          "number",
+          "exists",
+          "set"
+        ],
+        "npmi": 0.14,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 72,
+        "terms": [
+          "theorem",
+          "prove",
+          "mathematicians",
+          "proof",
+          "mean",
+          "let",
+          "solve",
+          "mathematicians mathematicians"
+        ],
+        "npmi": -0.094,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 4,
+    "mean_npmi": 0.034,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 209,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "real",
+          "number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers"
+        ],
+        "npmi": 0.377,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 73,
+        "terms": [
+          "theorem",
+          "prove",
+          "mathematicians",
+          "proof",
+          "mean",
+          "let",
+          "solve",
+          "mathematicians mathematicians"
+        ],
+        "npmi": -0.094,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 39,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 5,
+    "mean_npmi": -0.088,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 166,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "natural",
+          "number",
+          "real",
+          "natural_number natural_number",
+          "natural numbers"
+        ],
+        "npmi": 0.377,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 56,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mean",
+          "states",
+          "ball",
+          "solution",
+          "value"
+        ],
+        "npmi": -0.331,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 19,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 62,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "solve",
+          "doing",
+          "need",
+          "problems",
+          "pure"
+        ],
+        "npmi": -0.34,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 6,
+    "mean_npmi": -0.102,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 74,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural numbers",
+          "natural_number natural_number",
+          "number",
+          "series",
+          "real"
+        ],
+        "npmi": 0.294,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 41,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mean",
+          "states",
+          "ball",
+          "solution",
+          "value"
+        ],
+        "npmi": -0.331,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 34,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "number"
+        ],
+        "npmi": 0.199,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 13,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "ike",
+          "cantor set"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 51,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "doing",
+          "solve",
+          "need",
+          "problems",
+          "pure"
+        ],
+        "npmi": -0.34,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 126,
+        "terms": [
+          "function",
+          "let",
+          "continuous",
+          "home",
+          "mom",
+          "space",
+          "point",
+          "continuous function"
+        ],
+        "npmi": -0.199,
+        "files": [
+          "math_meme_2192.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2822.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 8,
+    "mean_npmi": -0.137,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 57,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural_number natural_number",
+          "natural numbers",
+          "natural",
+          "series",
+          "subset",
+          "don"
+        ],
+        "npmi": 0.396,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 24,
+        "terms": [
+          "theorem",
+          "prove",
+          "mean",
+          "ball",
+          "solution",
+          "states",
+          "value",
+          "proof"
+        ],
+        "npmi": -0.331,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 14,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "ike",
+          "cantor set"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 40,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "doing",
+          "need",
+          "pure",
+          "problems",
+          "way"
+        ],
+        "npmi": -0.396,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 78,
+        "terms": [
+          "function",
+          "continuous",
+          "let",
+          "open",
+          "continuous function",
+          "point",
+          "figure",
+          "space"
+        ],
+        "npmi": -0.218,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2192.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2822.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "home",
+          "mom",
+          "school",
+          "high school",
+          "high",
+          "stop",
+          "algebra",
+          "group"
+        ],
+        "npmi": 0.079,
+        "files": [
+          "math_meme_1639.jpg",
+          "math_meme_1985.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 80,
+        "terms": [
+          "number",
+          "proof",
+          "does",
+          "field",
+          "real",
+          "prime_number",
+          "exercise",
+          "reader"
+        ],
+        "npmi": -0.488,
+        "files": [
+          "math_meme_3238.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_2758.jpg",
+          "math_meme_141.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 3,
+    "mean_npmi": 0.044,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 90,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "ball",
+          "solution",
+          "mean",
+          "states",
+          "let"
+        ],
+        "npmi": -0.244,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg"
+        ]
+      },
+      {
+        "size": 27,
+        "terms": [
+          "theory",
+          "set_theory",
+          "set",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1372.jpg"
+        ]
+      },
+      {
+        "size": 222,
+        "terms": [
+          "function",
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "series",
+          "natural",
+          "real"
+        ],
+        "npmi": 0.282,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_3022.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 4,
+    "mean_npmi": -0.111,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 60,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.458,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 20,
+        "terms": [
+          "theory",
+          "set_theory",
+          "set",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 211,
+        "terms": [
+          "function",
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "series",
+          "natural",
+          "integral"
+        ],
+        "npmi": 0.097,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 48,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "real"
+        ],
+        "npmi": -0.176,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 5,
+    "mean_npmi": -0.098,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 60,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.458,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 43,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "category_theory",
+          "forcing",
+          "algebra",
+          "category"
+        ],
+        "npmi": -0.078,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2294.jpg"
+        ]
+      },
+      {
+        "size": 74,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "set",
+          "natural numbers",
+          "real_number"
+        ],
+        "npmi": 0.459,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 58,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "real"
+        ],
+        "npmi": -0.176,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 104,
+        "terms": [
+          "function",
+          "integral",
+          "continuous",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "space"
+        ],
+        "npmi": -0.237,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2192.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 6,
+    "mean_npmi": -0.141,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 61,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.458,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 22,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "category theory",
+          "understand",
+          "web"
+        ],
+        "npmi": -0.029,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 84,
+        "terms": [
+          "set",
+          "algebra",
+          "exists",
+          "group",
+          "topology",
+          "finite",
+          "set_theory",
+          "pick"
+        ],
+        "npmi": -0.178,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2913.jpg",
+          "math_meme_2159.jpg"
+        ]
+      },
+      {
+        "size": 53,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "real"
+        ],
+        "npmi": -0.176,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 66,
+        "terms": [
+          "function",
+          "integral",
+          "continuous",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "size": 53,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "terms",
+          "real_number"
+        ],
+        "npmi": 0.227,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 8,
+    "mean_npmi": -0.156,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 60,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.458,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "category theory",
+          "web",
+          "understand"
+        ],
+        "npmi": -0.029,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 43,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "subset",
+          "true"
+        ],
+        "npmi": 0.494,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 47,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "exist"
+        ],
+        "npmi": -0.171,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 56,
+        "terms": [
+          "function",
+          "integral",
+          "continuous",
+          "continuous function",
+          "figure",
+          "point",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "size": 13,
+        "terms": [
+          "series",
+          "terms",
+          "sorry",
+          "best",
+          "sum",
+          "power",
+          "sums",
+          "quarantine"
+        ],
+        "npmi": -0.352,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_2009.jpg"
+        ]
+      },
+      {
+        "size": 19,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "digit",
+          "ike"
+        ],
+        "npmi": -0.364,
+        "files": [
+          "math_meme_2157.jpg",
+          "math_meme_310.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 80,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "topology",
+          "set_theory",
+          "pick",
+          "finite",
+          "let"
+        ],
+        "npmi": -0.135,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2913.jpg",
+          "math_meme_2159.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 3,
+    "mean_npmi": 0.066,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 203,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "natural",
+          "real",
+          "number",
+          "exists",
+          "set"
+        ],
+        "npmi": 0.14,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 93,
+        "terms": [
+          "theorem",
+          "prove",
+          "mathematicians",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "let",
+          "solve",
+          "proof"
+        ],
+        "npmi": -0.037,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2201.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg"
+        ]
+      },
+      {
+        "size": 43,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 4,
+    "mean_npmi": 0.049,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 174,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "real",
+          "natural",
+          "number",
+          "natural numbers",
+          "natural_number natural_number"
+        ],
+        "npmi": 0.377,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 103,
+        "terms": [
+          "theorem",
+          "prove",
+          "mathematicians",
+          "math_trigonometry",
+          "let",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "proof"
+        ],
+        "npmi": -0.037,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2201.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "son bitch",
+          "bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 5,
+    "mean_npmi": -0.079,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 146,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "natural",
+          "natural numbers",
+          "natural_number natural_number",
+          "number",
+          "real"
+        ],
+        "npmi": 0.377,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 84,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "let",
+          "mean",
+          "solve"
+        ],
+        "npmi": -0.111,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 40,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 53,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "doing",
+          "need",
+          "pure",
+          "order",
+          "way"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 6,
+    "mean_npmi": -0.075,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 68,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural numbers",
+          "natural_number natural_number",
+          "number",
+          "series",
+          "real"
+        ],
+        "npmi": 0.294,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 68,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "mean",
+          "solve",
+          "math_integration"
+        ],
+        "npmi": -0.154,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 37,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "number"
+        ],
+        "npmi": 0.199,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 13,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "ike",
+          "cantor set"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 42,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "doing",
+          "need",
+          "pure",
+          "real",
+          "problems"
+        ],
+        "npmi": -0.26,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 111,
+        "terms": [
+          "function",
+          "let",
+          "continuous",
+          "home",
+          "mom",
+          "space",
+          "point",
+          "open"
+        ],
+        "npmi": -0.293,
+        "files": [
+          "math_meme_2192.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2822.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 8,
+    "mean_npmi": -0.085,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 56,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural numbers",
+          "natural_number natural_number",
+          "series",
+          "number",
+          "real_number"
+        ],
+        "npmi": 0.347,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 58,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "mean",
+          "states",
+          "solution",
+          "ball",
+          "value"
+        ],
+        "npmi": -0.331,
+        "files": [
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg"
+        ]
+      },
+      {
+        "size": 40,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "number",
+          "understand"
+        ],
+        "npmi": 0.199,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 13,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "ike",
+          "cantor set"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 43,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "pure",
+          "doing",
+          "way",
+          "order"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 83,
+        "terms": [
+          "function",
+          "continuous",
+          "point",
+          "open",
+          "continuous function",
+          "let",
+          "figure",
+          "space"
+        ],
+        "npmi": -0.218,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2192.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2822.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "ask",
+          "math_integration math_integration",
+          "let",
+          "integral"
+        ],
+        "npmi": -0.007,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_1452.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "home",
+          "mom",
+          "school",
+          "high school",
+          "high",
+          "stop",
+          "algebra",
+          "group"
+        ],
+        "npmi": 0.079,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 3,
+    "mean_npmi": 0.044,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 97,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "ball",
+          "solution",
+          "mean",
+          "states",
+          "let"
+        ],
+        "npmi": -0.244,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg"
+        ]
+      },
+      {
+        "size": 28,
+        "terms": [
+          "theory",
+          "set_theory",
+          "set",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1372.jpg"
+        ]
+      },
+      {
+        "size": 214,
+        "terms": [
+          "function",
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "series",
+          "natural",
+          "real"
+        ],
+        "npmi": 0.282,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_3022.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 4,
+    "mean_npmi": -0.072,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 67,
+        "terms": [
+          "theorem",
+          "prove",
+          "let",
+          "ball",
+          "solution",
+          "math_trigonometry",
+          "mathematicians",
+          "solve"
+        ],
+        "npmi": -0.26,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "theory",
+          "set_theory",
+          "set",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 203,
+        "terms": [
+          "function",
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "series",
+          "natural",
+          "algebra"
+        ],
+        "npmi": 0.054,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 48,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "real"
+        ],
+        "npmi": -0.176,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 5,
+    "mean_npmi": -0.058,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 65,
+        "terms": [
+          "theorem",
+          "prove",
+          "let",
+          "ball",
+          "solution",
+          "mathematicians",
+          "math_trigonometry",
+          "solve"
+        ],
+        "npmi": -0.26,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "category_theory",
+          "forcing",
+          "algebra",
+          "category"
+        ],
+        "npmi": -0.078,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2294.jpg"
+        ]
+      },
+      {
+        "size": 77,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "set",
+          "natural numbers",
+          "real_number"
+        ],
+        "npmi": 0.459,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 56,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "real"
+        ],
+        "npmi": -0.176,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 95,
+        "terms": [
+          "function",
+          "integral",
+          "continuous",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "space"
+        ],
+        "npmi": -0.237,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2192.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 6,
+    "mean_npmi": -0.108,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 66,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "math_trigonometry",
+          "mathematicians",
+          "solve"
+        ],
+        "npmi": -0.26,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.029,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 76,
+        "terms": [
+          "set",
+          "algebra",
+          "exists",
+          "group",
+          "topology",
+          "finite",
+          "set_theory",
+          "pick"
+        ],
+        "npmi": -0.178,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2913.jpg",
+          "math_meme_2159.jpg"
+        ]
+      },
+      {
+        "size": 55,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "real"
+        ],
+        "npmi": -0.176,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 62,
+        "terms": [
+          "function",
+          "integral",
+          "continuous",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "size": 55,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "terms",
+          "real_number"
+        ],
+        "npmi": 0.227,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 8,
+    "mean_npmi": -0.131,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 64,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "math_trigonometry",
+          "mathematicians",
+          "solve"
+        ],
+        "npmi": -0.26,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 22,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "category theory",
+          "web",
+          "understand"
+        ],
+        "npmi": -0.029,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 42,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "subset",
+          "true"
+        ],
+        "npmi": 0.494,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 48,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "exist"
+        ],
+        "npmi": -0.171,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 57,
+        "terms": [
+          "function",
+          "integral",
+          "continuous",
+          "continuous function",
+          "figure",
+          "point",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "size": 15,
+        "terms": [
+          "series",
+          "terms",
+          "sorry",
+          "sum",
+          "power",
+          "best",
+          "sums",
+          "quarantine"
+        ],
+        "npmi": -0.352,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_2009.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "ike",
+          "digit"
+        ],
+        "npmi": -0.364,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 73,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "topology",
+          "set_theory",
+          "pick",
+          "finite",
+          "let"
+        ],
+        "npmi": -0.135,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2913.jpg",
+          "math_meme_2159.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 3,
+    "mean_npmi": 0.099,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 242,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "proof",
+          "real",
+          "number",
+          "natural",
+          "exists"
+        ],
+        "npmi": 0.105,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "theorem",
+          "prove",
+          "math_integration",
+          "solve",
+          "let",
+          "math_integration math_integration"
+        ],
+        "npmi": 0.144,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 51,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "math_summation",
+          "forcing",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.049,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 4,
+    "mean_npmi": 0.025,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 217,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "function",
+          "proof",
+          "real",
+          "number",
+          "natural",
+          "open"
+        ],
+        "npmi": 0.148,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "theorem",
+          "prove",
+          "math_integration",
+          "solve",
+          "let",
+          "math_integration math_integration"
+        ],
+        "npmi": 0.144,
+        "files": [
+          "math_meme_2602.jpg",
+          "math_meme_2878.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 58,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "math_summation",
+          "forcing",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.049,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_2157.jpg",
+          "math_meme_310.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 5,
+    "mean_npmi": 0.003,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 107,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "function",
+          "natural_number natural_number",
+          "natural numbers",
+          "number",
+          "real"
+        ],
+        "npmi": 0.377,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 23,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "math_integration",
+          "solve",
+          "math_integration math_integration",
+          "integral",
+          "ask",
+          "english"
+        ],
+        "npmi": -0.032,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_1363.jpg",
+          "math_meme_1328.jpg"
+        ]
+      },
+      {
+        "size": 57,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.049,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "son bitch",
+          "bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_2157.jpg",
+          "math_meme_310.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 134,
+        "terms": [
+          "theorem",
+          "mathematicians",
+          "proof",
+          "prove",
+          "let",
+          "mathematicians mathematicians",
+          "mean",
+          "does"
+        ],
+        "npmi": -0.138,
+        "files": [
+          "math_meme_2201.jpg",
+          "math_meme_1740.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2079.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 6,
+    "mean_npmi": -0.022,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 59,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "subset",
+          "real_number"
+        ],
+        "npmi": 0.429,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "math_integration",
+          "solve",
+          "prove",
+          "math_integration math_integration",
+          "theorem",
+          "ask"
+        ],
+        "npmi": 0.073,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 42,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.049,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "lebesgue",
+          "ike"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 150,
+        "terms": [
+          "proof",
+          "theorem",
+          "function",
+          "open",
+          "number",
+          "does",
+          "let",
+          "mean"
+        ],
+        "npmi": -0.194,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_2946.jpg",
+          "math_meme_3022.jpg"
+        ]
+      },
+      {
+        "size": 47,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "prove",
+          "problems",
+          "way",
+          "doing"
+        ],
+        "npmi": -0.249,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 339,
+    "k": 8,
+    "mean_npmi": -0.07,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 54,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "real_number",
+          "subset"
+        ],
+        "npmi": 0.429,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 22,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "math_integration",
+          "solve",
+          "prove",
+          "math_integration math_integration",
+          "let",
+          "ask"
+        ],
+        "npmi": -0.016,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 41,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.049,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 12,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "son bitch",
+          "bitch",
+          "cantor",
+          "ike",
+          "cantor set"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      },
+      {
+        "size": 65,
+        "terms": [
+          "theorem",
+          "proof",
+          "mean",
+          "does",
+          "states",
+          "exercise",
+          "number",
+          "solution"
+        ],
+        "npmi": -0.35,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_1368.jpg"
+        ]
+      },
+      {
+        "size": 43,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "prove",
+          "problems",
+          "doing",
+          "way"
+        ],
+        "npmi": -0.249,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 81,
+        "terms": [
+          "function",
+          "continuous",
+          "open",
+          "point",
+          "continuous function",
+          "let",
+          "figure",
+          "imgfip"
+        ],
+        "npmi": -0.269,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2192.jpg",
+          "math_meme_1540.jpg",
+          "math_meme_2822.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "home",
+          "mom",
+          "school",
+          "high",
+          "high school",
+          "stop",
+          "algebra",
+          "group"
+        ],
+        "npmi": 0.079,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 3,
+    "mean_npmi": 0.047,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 103,
+        "terms": [
+          "theorem",
+          "proof",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "prove",
+          "ball",
+          "mean",
+          "let"
+        ],
+        "npmi": -0.236,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2616.jpg"
+        ]
+      },
+      {
+        "size": 30,
+        "terms": [
+          "theory",
+          "set_theory",
+          "set",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 206,
+        "terms": [
+          "function",
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "series",
+          "real"
+        ],
+        "npmi": 0.282,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_3022.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 4,
+    "mean_npmi": 0.047,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 76,
+        "terms": [
+          "proof",
+          "theorem",
+          "does",
+          "ball",
+          "states",
+          "mean",
+          "exercise",
+          "solution"
+        ],
+        "npmi": -0.322,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg"
+        ]
+      },
+      {
+        "size": 28,
+        "terms": [
+          "theory",
+          "set_theory",
+          "set",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category"
+        ],
+        "npmi": 0.095,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 192,
+        "terms": [
+          "function",
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "series",
+          "natural numbers"
+        ],
+        "npmi": 0.421,
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_2457.jpg",
+          "math_meme_3024.jpg"
+        ]
+      },
+      {
+        "size": 43,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "integral",
+          "let",
+          "math_integration math_integration",
+          "ask"
+        ],
+        "npmi": -0.007,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_169.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 5,
+    "mean_npmi": -0.036,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 76,
+        "terms": [
+          "proof",
+          "theorem",
+          "does",
+          "ball",
+          "states",
+          "mean",
+          "exercise",
+          "solution"
+        ],
+        "npmi": -0.322,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg"
+        ]
+      },
+      {
+        "size": 58,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "category_theory",
+          "forcing",
+          "algebra",
+          "category"
+        ],
+        "npmi": -0.078,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2294.jpg"
+        ]
+      },
+      {
+        "size": 77,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "series",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "set",
+          "real_number"
+        ],
+        "npmi": 0.459,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 45,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "let",
+          "integral",
+          "math_integration math_integration",
+          "ask"
+        ],
+        "npmi": -0.007,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_169.jpg"
+        ]
+      },
+      {
+        "size": 83,
+        "terms": [
+          "function",
+          "continuous",
+          "integral",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_2192.jpg",
+          "math_meme_1540.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 6,
+    "mean_npmi": -0.091,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 76,
+        "terms": [
+          "proof",
+          "theorem",
+          "does",
+          "ball",
+          "states",
+          "mean",
+          "exercise",
+          "solution"
+        ],
+        "npmi": -0.322,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg"
+        ]
+      },
+      {
+        "size": 32,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.029,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 78,
+        "terms": [
+          "set",
+          "algebra",
+          "exists",
+          "group",
+          "topology",
+          "finite",
+          "set_theory",
+          "pick"
+        ],
+        "npmi": -0.178,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2913.jpg",
+          "math_meme_2159.jpg"
+        ]
+      },
+      {
+        "size": 34,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "integral",
+          "let",
+          "math_integration math_integration",
+          "ask"
+        ],
+        "npmi": -0.007,
+        "files": [
+          "math_meme_2602.jpg",
+          "math_meme_2878.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_169.jpg"
+        ]
+      },
+      {
+        "size": 60,
+        "terms": [
+          "function",
+          "continuous",
+          "integral",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_2192.jpg",
+          "math_meme_1540.jpg"
+        ]
+      },
+      {
+        "size": 59,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "terms"
+        ],
+        "npmi": 0.227,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 3,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 339,
+    "k": 8,
+    "mean_npmi": -0.172,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 62,
+        "terms": [
+          "proof",
+          "theorem",
+          "does",
+          "ball",
+          "mean",
+          "states",
+          "exercise",
+          "exercise reader"
+        ],
+        "npmi": -0.357,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2637.jpg"
+        ]
+      },
+      {
+        "size": 23,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.029,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 77,
+        "terms": [
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "algebra",
+          "finite",
+          "group",
+          "natural"
+        ],
+        "npmi": 0.139,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_1329.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 56,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "prove",
+          "way",
+          "doing",
+          "order"
+        ],
+        "npmi": -0.422,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 52,
+        "terms": [
+          "function",
+          "continuous",
+          "integral",
+          "continuous function",
+          "point",
+          "figure",
+          "line",
+          "imgfip"
+        ],
+        "npmi": -0.234,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2822.jpg",
+          "math_meme_2192.jpg",
+          "math_meme_1540.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "series",
+          "terms",
+          "sum",
+          "natural_number",
+          "sums",
+          "power",
+          "sorry",
+          "math_summation"
+        ],
+        "npmi": -0.227,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2009.jpg"
+        ]
+      },
+      {
+        "size": 28,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "integral",
+          "let",
+          "math_integration math_integration",
+          "ask"
+        ],
+        "npmi": -0.007,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2602.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_169.jpg"
+        ]
+      },
+      {
+        "size": 20,
+        "terms": [
+          "exists",
+          "convergence",
+          "son",
+          "bitch",
+          "son bitch",
+          "cantor",
+          "ike",
+          "lebesgue"
+        ],
+        "npmi": -0.241,
+        "files": [
+          "math_meme_310.jpg",
+          "math_meme_2157.jpg",
+          "math_meme_2698.jpg",
+          "math_meme_1108.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 3,
+    "mean_npmi": 0.062,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 174,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "number",
+          "set",
+          "function"
+        ],
+        "npmi": 0.393,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 74,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mathematicians",
+          "mean",
+          "let",
+          "states",
+          "ball"
+        ],
+        "npmi": -0.291,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 33,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 4,
+    "mean_npmi": -0.071,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 136,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural numbers",
+          "natural_number natural_number",
+          "number",
+          "set",
+          "function"
+        ],
+        "npmi": 0.393,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 52,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mean",
+          "states",
+          "solution",
+          "ball",
+          "value"
+        ],
+        "npmi": -0.34,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 35,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 58,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "solve",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way"
+        ],
+        "npmi": -0.421,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 5,
+    "mean_npmi": -0.037,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 97,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "number",
+          "real"
+        ],
+        "npmi": 0.287,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 53,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mean",
+          "states",
+          "solution",
+          "ball",
+          "value"
+        ],
+        "npmi": -0.34,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "number"
+        ],
+        "npmi": 0.187,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 55,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "solve",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way"
+        ],
+        "npmi": -0.421,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 40,
+        "terms": [
+          "home",
+          "mom",
+          "let",
+          "algebra",
+          "high",
+          "high school",
+          "school",
+          "space"
+        ],
+        "npmi": 0.104,
+        "files": [
+          "math_meme_1639.jpg",
+          "math_meme_1985.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 6,
+    "mean_npmi": -0.106,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 53,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural_number natural_number",
+          "natural numbers",
+          "natural",
+          "series",
+          "subset",
+          "don"
+        ],
+        "npmi": 0.382,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 24,
+        "terms": [
+          "theorem",
+          "prove",
+          "mean",
+          "ball",
+          "solution",
+          "states",
+          "value",
+          "cat"
+        ],
+        "npmi": -0.48,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 27,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 30,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 131,
+        "terms": [
+          "proof",
+          "number",
+          "function",
+          "does",
+          "solve",
+          "let",
+          "point",
+          "real"
+        ],
+        "npmi": -0.164,
+        "files": [
+          "math_meme_3022.jpg",
+          "math_meme_2946.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_3238.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "home",
+          "mom",
+          "school",
+          "high",
+          "high school",
+          "algebra",
+          "let",
+          "group"
+        ],
+        "npmi": 0.058,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 8,
+    "mean_npmi": -0.15,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 49,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural numbers",
+          "natural_number natural_number",
+          "natural",
+          "series",
+          "subset",
+          "don"
+        ],
+        "npmi": 0.382,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 24,
+        "terms": [
+          "theorem",
+          "prove",
+          "mean",
+          "ball",
+          "solution",
+          "value",
+          "states",
+          "cat"
+        ],
+        "npmi": -0.48,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 23,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 90,
+        "terms": [
+          "let",
+          "number",
+          "set",
+          "function",
+          "point",
+          "field",
+          "finite",
+          "space"
+        ],
+        "npmi": -0.066,
+        "files": [
+          "math_meme_2163.jpg",
+          "math_meme_2156.jpg",
+          "math_meme_2758.jpg",
+          "math_meme_2087.jpg"
+        ]
+      },
+      {
+        "size": 11,
+        "terms": [
+          "home",
+          "mom",
+          "school",
+          "high",
+          "high school",
+          "algebra",
+          "group",
+          "stop"
+        ],
+        "npmi": 0.074,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 34,
+        "terms": [
+          "proof",
+          "does",
+          "exercise",
+          "reader",
+          "exercise reader",
+          "pack",
+          "posted",
+          "proof exercise"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_2120.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "solve",
+          "problem",
+          "power",
+          "ask",
+          "thank",
+          "kalm",
+          "alphabet",
+          "absolute"
+        ],
+        "npmi": -0.452,
+        "files": [
+          "math_meme_2852.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_2006.jpg",
+          "math_meme_270.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 3,
+    "mean_npmi": -0.228,
+    "positive_topics": 0,
+    "topics": [
+      {
+        "size": 58,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.466,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 93,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "algebra",
+          "forcing",
+          "category",
+          "category_theory"
+        ],
+        "npmi": -0.086,
+        "files": [
+          "math_meme_1372.jpg",
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2294.jpg"
+        ]
+      },
+      {
+        "size": 130,
+        "terms": [
+          "proof",
+          "does",
+          "function",
+          "exercise",
+          "exercise reader",
+          "reader",
+          "real",
+          "proof exercise"
+        ],
+        "npmi": -0.131,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 4,
+    "mean_npmi": -0.093,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 56,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.466,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "category_theory",
+          "forcing",
+          "algebra",
+          "category"
+        ],
+        "npmi": -0.086,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2294.jpg"
+        ]
+      },
+      {
+        "size": 117,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "set",
+          "natural numbers",
+          "function"
+        ],
+        "npmi": 0.412,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 62,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "function",
+          "posted"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 5,
+    "mean_npmi": -0.188,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 48,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "solution",
+          "let",
+          "cat",
+          "mean",
+          "mathematicians"
+        ],
+        "npmi": -0.466,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 17,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_2158.jpg",
+          "math_meme_285.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 148,
+        "terms": [
+          "set",
+          "natural_number",
+          "numbers",
+          "function",
+          "algebra",
+          "natural_number natural_number",
+          "finite",
+          "group"
+        ],
+        "npmi": 0.058,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 51,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "pack"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 17,
+        "terms": [
+          "series",
+          "terms",
+          "best",
+          "sum",
+          "natural_number",
+          "sums",
+          "power",
+          "quarantine"
+        ],
+        "npmi": -0.269,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 6,
+    "mean_npmi": -0.099,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 47,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "solution",
+          "let",
+          "cat",
+          "mean",
+          "mathematicians"
+        ],
+        "npmi": -0.466,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 15,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 61,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "subset",
+          "true"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "function"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "series",
+          "terms",
+          "best",
+          "sum",
+          "power",
+          "sums",
+          "quarantine",
+          "integrals"
+        ],
+        "npmi": -0.292,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg"
+        ]
+      },
+      {
+        "size": 96,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "topology",
+          "set_theory",
+          "function",
+          "finite",
+          "pick"
+        ],
+        "npmi": -0.045,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 8,
+    "mean_npmi": -0.156,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 30,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "solution",
+          "cat",
+          "let",
+          "mean",
+          "value"
+        ],
+        "npmi": -0.45,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2175.jpg"
+        ]
+      },
+      {
+        "size": 14,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 30,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "true",
+          "subset"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 30,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "pack"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 10,
+        "terms": [
+          "series",
+          "terms",
+          "best",
+          "sum",
+          "power",
+          "sums",
+          "quarantine",
+          "integrals"
+        ],
+        "npmi": -0.292,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg"
+        ]
+      },
+      {
+        "size": 38,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "set_theory",
+          "pick",
+          "finite",
+          "topology",
+          "equations"
+        ],
+        "npmi": -0.016,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 45,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "solve",
+          "need",
+          "order",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.518,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 84,
+        "terms": [
+          "function",
+          "point",
+          "line",
+          "continuous",
+          "let",
+          "home",
+          "calculus",
+          "riemann"
+        ],
+        "npmi": -0.19,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2671.jpg",
+          "math_meme_110.jpg",
+          "math_meme_2192.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 3,
+    "mean_npmi": 0.092,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 38,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 100,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mathematicians",
+          "let",
+          "solve",
+          "mean",
+          "math_trigonometry"
+        ],
+        "npmi": -0.202,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2201.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg"
+        ]
+      },
+      {
+        "size": 143,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "set",
+          "number",
+          "function"
+        ],
+        "npmi": 0.393,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 4,
+    "mean_npmi": -0.09,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 37,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 82,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "let",
+          "mean",
+          "states",
+          "math_trigonometry",
+          "solution"
+        ],
+        "npmi": -0.237,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 122,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural numbers",
+          "natural_number natural_number",
+          "series",
+          "set",
+          "number"
+        ],
+        "npmi": 0.306,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 40,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "order",
+          "need",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 5,
+    "mean_npmi": -0.046,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 32,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "number"
+        ],
+        "npmi": 0.187,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 73,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "mean",
+          "let",
+          "states",
+          "solution",
+          "math_trigonometry"
+        ],
+        "npmi": -0.237,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 106,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "subset",
+          "number"
+        ],
+        "npmi": 0.28,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 42,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 28,
+        "terms": [
+          "home",
+          "mom",
+          "let",
+          "high",
+          "high school",
+          "school",
+          "algebra",
+          "group"
+        ],
+        "npmi": 0.058,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 6,
+    "mean_npmi": -0.092,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 31,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "theorem",
+          "prove",
+          "mean",
+          "let",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solution",
+          "ball"
+        ],
+        "npmi": -0.368,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 54,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "subset",
+          "don"
+        ],
+        "npmi": 0.382,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 34,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "order",
+          "need",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 102,
+        "terms": [
+          "proof",
+          "number",
+          "function",
+          "does",
+          "real",
+          "point",
+          "field",
+          "riemann"
+        ],
+        "npmi": -0.194,
+        "files": [
+          "math_meme_2637.jpg",
+          "math_meme_3022.jpg",
+          "math_meme_3238.jpg",
+          "math_meme_1368.jpg"
+        ]
+      },
+      {
+        "size": 14,
+        "terms": [
+          "home",
+          "mom",
+          "high school",
+          "high",
+          "school",
+          "let",
+          "algebra",
+          "group"
+        ],
+        "npmi": 0.058,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 8,
+    "mean_npmi": -0.134,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 25,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "understand",
+          "category_theory"
+        ],
+        "npmi": 0.085,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 40,
+        "terms": [
+          "theorem",
+          "prove",
+          "proof",
+          "mean",
+          "states",
+          "solution",
+          "ball",
+          "value"
+        ],
+        "npmi": -0.34,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural numbers",
+          "natural_number natural_number",
+          "natural",
+          "subset",
+          "real_number",
+          "true"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 23,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "way",
+          "pure",
+          "variables",
+          "order"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 84,
+        "terms": [
+          "let",
+          "set",
+          "function",
+          "algebra",
+          "space",
+          "continuous",
+          "point",
+          "school"
+        ],
+        "npmi": -0.175,
+        "files": [
+          "math_meme_2163.jpg",
+          "math_meme_2913.jpg",
+          "math_meme_2087.jpg",
+          "math_meme_3022.jpg"
+        ]
+      },
+      {
+        "size": 4,
+        "terms": [
+          "home",
+          "mom",
+          "stupid",
+          "away",
+          "reading",
+          "homework",
+          "stop",
+          "topological"
+        ],
+        "npmi": 0.011,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_1770.jpg"
+        ]
+      },
+      {
+        "size": 50,
+        "terms": [
+          "number",
+          "solve",
+          "field",
+          "problem",
+          "heard",
+          "ask",
+          "absolute",
+          "author"
+        ],
+        "npmi": -0.258,
+        "files": [
+          "math_meme_141.jpg",
+          "math_meme_2758.jpg",
+          "math_meme_2362.jpg",
+          "math_meme_2852.jpg"
+        ]
+      },
+      {
+        "size": 19,
+        "terms": [
+          "series",
+          "terms",
+          "best",
+          "power",
+          "sum",
+          "sums",
+          "formula",
+          "quarantine"
+        ],
+        "npmi": -0.36,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 3,
+    "mean_npmi": -0.078,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 83,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "ball",
+          "mean",
+          "solution",
+          "states",
+          "does"
+        ],
+        "npmi": -0.335,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1328.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "set",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.055,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 180,
+        "terms": [
+          "set",
+          "natural_number",
+          "numbers",
+          "function",
+          "natural_number natural_number",
+          "series",
+          "natural",
+          "algebra"
+        ],
+        "npmi": 0.046,
+        "files": [
+          "math_meme_1329.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 4,
+    "mean_npmi": -0.149,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 52,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.466,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 17,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "set",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.055,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 165,
+        "terms": [
+          "set",
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "series",
+          "function",
+          "algebra",
+          "natural"
+        ],
+        "npmi": 0.046,
+        "files": [
+          "math_meme_1329.jpg",
+          "math_meme_1249.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_2197.jpg"
+        ]
+      },
+      {
+        "size": 47,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "pack"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 5,
+    "mean_npmi": -0.13,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 52,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "solve"
+        ],
+        "npmi": -0.335,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 17,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 142,
+        "terms": [
+          "set",
+          "natural_number",
+          "numbers",
+          "function",
+          "algebra",
+          "natural_number natural_number",
+          "finite",
+          "group"
+        ],
+        "npmi": 0.058,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 51,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "pack"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 19,
+        "terms": [
+          "series",
+          "terms",
+          "natural_number",
+          "sum",
+          "best",
+          "sums",
+          "power",
+          "natural_number natural_number"
+        ],
+        "npmi": -0.106,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 6,
+    "mean_npmi": -0.099,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 51,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "let",
+          "solution",
+          "cat",
+          "mathematicians",
+          "mean"
+        ],
+        "npmi": -0.466,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 61,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "subset",
+          "true"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 49,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "function"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 17,
+        "terms": [
+          "series",
+          "terms",
+          "best",
+          "sum",
+          "power",
+          "sums",
+          "quarantine",
+          "integrals"
+        ],
+        "npmi": -0.292,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg"
+        ]
+      },
+      {
+        "size": 87,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "topology",
+          "set_theory",
+          "function",
+          "finite",
+          "pick"
+        ],
+        "npmi": -0.045,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.15,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 8,
+    "mean_npmi": -0.156,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 28,
+        "terms": [
+          "theorem",
+          "prove",
+          "ball",
+          "solution",
+          "let",
+          "cat",
+          "mean",
+          "value"
+        ],
+        "npmi": -0.45,
+        "files": [
+          "math_meme_1343.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2175.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 30,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "true",
+          "subset"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 32,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "pack"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 14,
+        "terms": [
+          "series",
+          "terms",
+          "best",
+          "sum",
+          "power",
+          "sums",
+          "quarantine",
+          "integrals"
+        ],
+        "npmi": -0.292,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2009.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "set_theory",
+          "pick",
+          "finite",
+          "topology",
+          "equations"
+        ],
+        "npmi": -0.016,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 76,
+        "terms": [
+          "function",
+          "point",
+          "line",
+          "continuous",
+          "calculus",
+          "riemann",
+          "home",
+          "let"
+        ],
+        "npmi": -0.19,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2671.jpg",
+          "math_meme_110.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "size": 49,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "way",
+          "solve",
+          "variables"
+        ],
+        "npmi": -0.518,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 3,
+    "mean_npmi": 0.103,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 118,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "number",
+          "real",
+          "subset"
+        ],
+        "npmi": 0.313,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 107,
+        "terms": [
+          "theorem",
+          "math_trigonometry",
+          "prove",
+          "math_trigonometry math_trigonometry",
+          "let",
+          "solve",
+          "mathematicians",
+          "proof"
+        ],
+        "npmi": -0.043,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2201.jpg",
+          "math_meme_2878.jpg",
+          "math_meme_2644.jpg"
+        ]
+      },
+      {
+        "size": 56,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.039,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 4,
+    "mean_npmi": -0.037,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 100,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "subset",
+          "real",
+          "number"
+        ],
+        "npmi": 0.313,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1291.jpg"
+        ]
+      },
+      {
+        "size": 90,
+        "terms": [
+          "theorem",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "proof",
+          "prove",
+          "let",
+          "solve",
+          "math_integration"
+        ],
+        "npmi": 0.016,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2878.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1740.jpg"
+        ]
+      },
+      {
+        "size": 49,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.039,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 42,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 5,
+    "mean_npmi": -0.024,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 47,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "subset",
+          "real_number"
+        ],
+        "npmi": 0.416,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_186.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 31,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "prove",
+          "theorem",
+          "math_integration",
+          "let",
+          "math_integration math_integration"
+        ],
+        "npmi": 0.148,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2878.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.039,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 30,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 137,
+        "terms": [
+          "proof",
+          "number",
+          "theorem",
+          "does",
+          "function",
+          "mean",
+          "real",
+          "states"
+        ],
+        "npmi": -0.206,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_3022.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 6,
+    "mean_npmi": -0.042,
+    "positive_topics": 4,
+    "topics": [
+      {
+        "size": 55,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural",
+          "natural_number natural_number",
+          "natural numbers",
+          "series",
+          "subset",
+          "real_number"
+        ],
+        "npmi": 0.416,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_189.jpg"
+        ]
+      },
+      {
+        "size": 32,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "prove",
+          "let",
+          "theorem",
+          "math_integration math_integration"
+        ],
+        "npmi": 0.148,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2878.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 41,
+        "terms": [
+          "theory",
+          "set",
+          "set theory",
+          "set_theory",
+          "forcing",
+          "math_summation",
+          "category",
+          "understand"
+        ],
+        "npmi": 0.039,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 34,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "pure",
+          "way",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 101,
+        "terms": [
+          "proof",
+          "theorem",
+          "does",
+          "number",
+          "mean",
+          "states",
+          "exercise",
+          "reader"
+        ],
+        "npmi": -0.399,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1368.jpg",
+          "math_meme_1767.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "home",
+          "mom",
+          "high school",
+          "high",
+          "school",
+          "algebra",
+          "let",
+          "group"
+        ],
+        "npmi": 0.058,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1,
+    "docs": 281,
+    "k": 8,
+    "mean_npmi": -0.051,
+    "positive_topics": 3,
+    "topics": [
+      {
+        "size": 36,
+        "terms": [
+          "numbers",
+          "natural_number",
+          "natural numbers",
+          "natural_number natural_number",
+          "natural",
+          "subset",
+          "don",
+          "real_number"
+        ],
+        "npmi": 0.416,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_189.jpg",
+          "math_meme_186.jpg"
+        ]
+      },
+      {
+        "size": 26,
+        "terms": [
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "math_integration",
+          "prove",
+          "let",
+          "math_integration math_integration",
+          "ask"
+        ],
+        "npmi": -0.009,
+        "files": [
+          "math_meme_2878.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_1363.jpg"
+        ]
+      },
+      {
+        "size": 23,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "forcing",
+          "category",
+          "math_summation",
+          "understand"
+        ],
+        "npmi": 0.039,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2250.jpg"
+        ]
+      },
+      {
+        "size": 25,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "need",
+          "order",
+          "way",
+          "pure",
+          "variables"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      },
+      {
+        "size": 42,
+        "terms": [
+          "proof",
+          "theorem",
+          "mean",
+          "does",
+          "states",
+          "exercise",
+          "exercise reader",
+          "reader"
+        ],
+        "npmi": -0.285,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_1368.jpg"
+        ]
+      },
+      {
+        "size": 9,
+        "terms": [
+          "home",
+          "mom",
+          "school",
+          "high",
+          "high school",
+          "algebra",
+          "group",
+          "stop"
+        ],
+        "npmi": 0.074,
+        "files": [
+          "math_meme_1985.jpg",
+          "math_meme_1639.jpg",
+          "math_meme_2039.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 99,
+        "terms": [
+          "number",
+          "function",
+          "set",
+          "field",
+          "point",
+          "let",
+          "finite",
+          "space"
+        ],
+        "npmi": -0.066,
+        "files": [
+          "math_meme_2758.jpg",
+          "math_meme_141.jpg",
+          "math_meme_2362.jpg",
+          "math_meme_3022.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "series",
+          "terms",
+          "power",
+          "math_summation",
+          "sum",
+          "best",
+          "math_infinity",
+          "math_summation math_infinity"
+        ],
+        "npmi": -0.057,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_2009.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 3,
+    "mean_npmi": -0.103,
+    "positive_topics": 2,
+    "topics": [
+      {
+        "size": 88,
+        "terms": [
+          "theorem",
+          "proof",
+          "prove",
+          "does",
+          "math_trigonometry",
+          "mean",
+          "ball",
+          "states"
+        ],
+        "npmi": -0.409,
+        "files": [
+          "math_meme_1740.jpg",
+          "math_meme_2616.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1328.jpg"
+        ]
+      },
+      {
+        "size": 21,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "set theory",
+          "forcing",
+          "set",
+          "understand",
+          "category theory"
+        ],
+        "npmi": 0.055,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 172,
+        "terms": [
+          "set",
+          "natural_number",
+          "numbers",
+          "function",
+          "natural_number natural_number",
+          "series",
+          "natural",
+          "algebra"
+        ],
+        "npmi": 0.046,
+        "files": [
+          "math_meme_1329.jpg",
+          "math_meme_1249.jpg",
+          "math_meme_1291.jpg",
+          "math_meme_2197.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 4,
+    "mean_npmi": -0.022,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 65,
+        "terms": [
+          "theorem",
+          "prove",
+          "math_trigonometry",
+          "let",
+          "math_trigonometry math_trigonometry",
+          "solve",
+          "ball",
+          "solution"
+        ],
+        "npmi": -0.182,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 46,
+        "terms": [
+          "theory",
+          "set",
+          "set_theory",
+          "set theory",
+          "category_theory",
+          "algebra",
+          "forcing",
+          "category"
+        ],
+        "npmi": -0.086,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_1372.jpg",
+          "math_meme_2294.jpg"
+        ]
+      },
+      {
+        "size": 116,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "set",
+          "natural numbers",
+          "function"
+        ],
+        "npmi": 0.412,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 54,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "function",
+          "posted"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 5,
+    "mean_npmi": -0.056,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 58,
+        "terms": [
+          "theorem",
+          "prove",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "let",
+          "solve",
+          "ball",
+          "solution"
+        ],
+        "npmi": -0.182,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 96,
+        "terms": [
+          "set",
+          "algebra",
+          "function",
+          "group",
+          "topology",
+          "set_theory",
+          "finite",
+          "pick"
+        ],
+        "npmi": -0.045,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 54,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "function",
+          "posted"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 55,
+        "terms": [
+          "natural_number",
+          "series",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "terms",
+          "real_number"
+        ],
+        "npmi": 0.217,
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_1329.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 6,
+    "mean_npmi": -0.036,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 55,
+        "terms": [
+          "theorem",
+          "prove",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "let",
+          "solve",
+          "ball",
+          "solution"
+        ],
+        "npmi": -0.182,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2201.jpg"
+        ]
+      },
+      {
+        "size": 17,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 58,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "subset",
+          "true"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 50,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "function"
+        ],
+        "npmi": -0.233,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 18,
+        "terms": [
+          "series",
+          "terms",
+          "sum",
+          "best",
+          "power",
+          "math_summation",
+          "math_summation math_infinity",
+          "sums"
+        ],
+        "npmi": -0.202,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2009.jpg"
+        ]
+      },
+      {
+        "size": 83,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "topology",
+          "set_theory",
+          "function",
+          "finite",
+          "pick"
+        ],
+        "npmi": -0.045,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "min_words": 5,
+    "math_weight": 0.3,
+    "domain_weight": 1.7,
+    "docs": 281,
+    "k": 8,
+    "mean_npmi": -0.129,
+    "positive_topics": 1,
+    "topics": [
+      {
+        "size": 34,
+        "terms": [
+          "theorem",
+          "prove",
+          "math_trigonometry",
+          "math_trigonometry math_trigonometry",
+          "let",
+          "ball",
+          "solution",
+          "solve"
+        ],
+        "npmi": -0.182,
+        "files": [
+          "math_meme_1328.jpg",
+          "math_meme_2644.jpg",
+          "math_meme_1343.jpg",
+          "math_meme_2175.jpg"
+        ]
+      },
+      {
+        "size": 16,
+        "terms": [
+          "theory",
+          "set_theory",
+          "category_theory",
+          "forcing",
+          "set theory",
+          "understand",
+          "category theory",
+          "web"
+        ],
+        "npmi": -0.035,
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2158.jpg",
+          "math_meme_2250.jpg",
+          "math_meme_1786.jpg"
+        ]
+      },
+      {
+        "size": 28,
+        "terms": [
+          "natural_number",
+          "numbers",
+          "natural_number natural_number",
+          "natural",
+          "natural numbers",
+          "real_number",
+          "true",
+          "subset"
+        ],
+        "npmi": 0.48,
+        "files": [
+          "math_meme_3024.jpg",
+          "math_meme_3104.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1329.jpg"
+        ]
+      },
+      {
+        "size": 36,
+        "terms": [
+          "proof",
+          "does",
+          "exercise reader",
+          "exercise",
+          "reader",
+          "proof exercise",
+          "posted",
+          "pack"
+        ],
+        "npmi": -0.23,
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_2637.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "size": 11,
+        "terms": [
+          "series",
+          "terms",
+          "sum",
+          "best",
+          "power",
+          "math_summation",
+          "math_summation math_infinity",
+          "sums"
+        ],
+        "npmi": -0.202,
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_2193.jpg",
+          "math_meme_1375.jpg",
+          "math_meme_2009.jpg"
+        ]
+      },
+      {
+        "size": 38,
+        "terms": [
+          "set",
+          "algebra",
+          "group",
+          "set_theory",
+          "pick",
+          "finite",
+          "topology",
+          "equations"
+        ],
+        "npmi": -0.016,
+        "files": [
+          "math_meme_1249.jpg",
+          "math_meme_2197.jpg",
+          "math_meme_2159.jpg",
+          "math_meme_2913.jpg"
+        ]
+      },
+      {
+        "size": 74,
+        "terms": [
+          "function",
+          "point",
+          "line",
+          "continuous",
+          "riemann",
+          "calculus",
+          "home",
+          "equal"
+        ],
+        "npmi": -0.331,
+        "files": [
+          "math_meme_2457.jpg",
+          "math_meme_2671.jpg",
+          "math_meme_110.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "size": 44,
+        "terms": [
+          "mathematicians",
+          "mathematicians mathematicians",
+          "course",
+          "order",
+          "need",
+          "way",
+          "variables",
+          "pure"
+        ],
+        "npmi": -0.516,
+        "files": [
+          "math_meme_2079.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1840.jpg"
+        ]
+      }
+    ]
+  }
+]

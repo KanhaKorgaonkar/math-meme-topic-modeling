@@ -1,0 +1,16 @@
+OCR 1993 prose docs 1383 math docs 410
+loaded 0.84
+processed 32 of 410 seconds 1.7
+processed 64 of 410 seconds 2.05
+processed 96 of 410 seconds 2.36
+processed 128 of 410 seconds 2.14
+processed 160 of 410 seconds 1.58
+processed 192 of 410 seconds 1.91
+processed 224 of 410 seconds 2.45
+processed 256 of 410 seconds 3.68
+processed 288 of 410 seconds 1.63
+processed 320 of 410 seconds 1.49
+processed 352 of 410 seconds 1.44
+processed 384 of 410 seconds 2.07
+processed 410 of 410 seconds 1.58
+done {'number theory and integer sequences': 31, 'mathematical proofs and theorems': 261, 'calculus and real analysis': 65, 'set theory and abstract algebra': 53} high 94 multi 54 seconds 26.91

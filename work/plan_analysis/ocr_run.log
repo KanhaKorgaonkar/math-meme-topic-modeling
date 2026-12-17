@@ -1,0 +1,239 @@
+Dataset 10003 sample 2000 remaining 1505
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Could not find any ONNX files with standard file name decoder_model_merged.onnx, files found: [PosixPath('decoder_model.onnx'), PosixPath('encoder_model.onnx')]. Please make sure to pass a `file_name` and/or `subfolder` argument to `from_pretrained` when loading an ONNX file with non-standard file names.
+Loading <model-cache>/.pix2text/1.1/mfd-1.5-onnx/pix2text-mfd-1.5.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+
+WARNING ⚠️ imgsz=[1077, 768] must be multiple of max stride 32, updating to [1088, 768]
+0: 1088x768 1 embedding, 1 isolated, 634.7ms
+Speed: 9.8ms preprocess, 634.7ms inference, 13.7ms postprocess per image at shape (1, 3, 1088, 768)
+
+WARNING ⚠️ imgsz=[967, 768] must be multiple of max stride 32, updating to [992, 768]
+0: 992x768 1 embedding, 3 isolateds, 451.5ms
+Speed: 1.4ms preprocess, 451.5ms inference, 0.8ms postprocess per image at shape (1, 3, 992, 768)
+
+WARNING ⚠️ imgsz=[1005, 768] must be multiple of max stride 32, updating to [1024, 768]
+0: 1024x768 (no detections), 791.1ms
+Speed: 3.2ms preprocess, 791.1ms inference, 0.5ms postprocess per image at shape (1, 3, 1024, 768)
+
+WARNING ⚠️ imgsz=[1041, 768] must be multiple of max stride 32, updating to [1056, 768]
+0: 1056x768 1 embedding, 716.4ms
+Speed: 2.3ms preprocess, 716.4ms inference, 0.9ms postprocess per image at shape (1, 3, 1056, 768)
+
+WARNING ⚠️ imgsz=[1545, 768] must be multiple of max stride 32, updating to [1568, 768]
+0: 1568x768 2 embeddings, 700.8ms
+Speed: 2.5ms preprocess, 700.8ms inference, 0.8ms postprocess per image at shape (1, 3, 1568, 768)
+processed 500 of 2000 free MB 621
+
+WARNING ⚠️ imgsz=[660, 768] must be multiple of max stride 32, updating to [672, 768]
+0: 672x768 (no detections), 292.7ms
+Speed: 1.1ms preprocess, 292.7ms inference, 0.2ms postprocess per image at shape (1, 3, 672, 768)
+
+WARNING ⚠️ imgsz=[1001, 768] must be multiple of max stride 32, updating to [1024, 768]
+0: 1024x768 (no detections), 450.3ms
+Speed: 1.5ms preprocess, 450.3ms inference, 0.3ms postprocess per image at shape (1, 3, 1024, 768)
+
+WARNING ⚠️ imgsz=[1005, 768] must be multiple of max stride 32, updating to [1024, 768]
+0: 1024x768 1 isolated, 432.2ms
+Speed: 1.4ms preprocess, 432.2ms inference, 0.6ms postprocess per image at shape (1, 3, 1024, 768)
+
+WARNING ⚠️ imgsz=[314, 768] must be multiple of max stride 32, updating to [320, 768]
+0: 320x768 (no detections), 144.0ms
+Speed: 0.6ms preprocess, 144.0ms inference, 0.3ms postprocess per image at shape (1, 3, 320, 768)
+
+WARNING ⚠️ imgsz=[366, 768] must be multiple of max stride 32, updating to [384, 768]
+0: 384x768 (no detections), 175.7ms
+Speed: 0.7ms preprocess, 175.7ms inference, 0.4ms postprocess per image at shape (1, 3, 384, 768)
+
+WARNING ⚠️ imgsz=[1296, 768] must be multiple of max stride 32, updating to [1312, 768]
+0: 1312x768 (no detections), 577.9ms
+Speed: 1.7ms preprocess, 577.9ms inference, 0.3ms postprocess per image at shape (1, 3, 1312, 768)
+
+WARNING ⚠️ imgsz=[1706, 768] must be multiple of max stride 32, updating to [1728, 768]
+0: 1728x768 (no detections), 720.7ms
+Speed: 2.4ms preprocess, 720.7ms inference, 0.9ms postprocess per image at shape (1, 3, 1728, 768)
+
+WARNING ⚠️ imgsz=[1005, 768] must be multiple of max stride 32, updating to [1024, 768]
+0: 1024x768 1 isolated, 430.9ms
+Speed: 1.9ms preprocess, 430.9ms inference, 0.9ms postprocess per image at shape (1, 3, 1024, 768)
+
+WARNING ⚠️ imgsz=[1089, 768] must be multiple of max stride 32, updating to [1120, 768]
+0: 1120x768 1 isolated, 483.8ms
+Speed: 1.7ms preprocess, 483.8ms inference, 0.6ms postprocess per image at shape (1, 3, 1120, 768)
+
+WARNING ⚠️ imgsz=[648, 768] must be multiple of max stride 32, updating to [672, 768]
+0: 672x768 1 isolated, 374.7ms
+Speed: 1.9ms preprocess, 374.7ms inference, 0.6ms postprocess per image at shape (1, 3, 672, 768)
+
+WARNING ⚠️ imgsz=[1148, 768] must be multiple of max stride 32, updating to [1152, 768]
+0: 1152x768 1 isolated, 528.5ms
+Speed: 1.8ms preprocess, 528.5ms inference, 0.7ms postprocess per image at shape (1, 3, 1152, 768)
+
+WARNING ⚠️ imgsz=[568, 768] must be multiple of max stride 32, updating to [576, 768]
+0: 576x768 1 isolated, 249.9ms
+Speed: 1.1ms preprocess, 249.9ms inference, 0.8ms postprocess per image at shape (1, 3, 576, 768)
+
+WARNING ⚠️ imgsz=[814, 768] must be multiple of max stride 32, updating to [832, 768]
+0: 832x768 1 isolated, 365.9ms
+Speed: 1.4ms preprocess, 365.9ms inference, 0.7ms postprocess per image at shape (1, 3, 832, 768)
+
+WARNING ⚠️ imgsz=[738, 768] must be multiple of max stride 32, updating to [768, 768]
+0: 768x768 (no detections), 323.6ms
+Speed: 1.1ms preprocess, 323.6ms inference, 0.2ms postprocess per image at shape (1, 3, 768, 768)
+
+WARNING ⚠️ imgsz=[598, 768] must be multiple of max stride 32, updating to [608, 768]
+0: 608x768 3 embeddings, 7 isolateds, 270.5ms
+Speed: 1.0ms preprocess, 270.5ms inference, 2.6ms postprocess per image at shape (1, 3, 608, 768)
+
+WARNING ⚠️ imgsz=[229, 768] must be multiple of max stride 32, updating to [256, 768]
+0: 256x768 2 embeddings, 113.7ms
+Speed: 0.6ms preprocess, 113.7ms inference, 0.4ms postprocess per image at shape (1, 3, 256, 768)
+
+WARNING ⚠️ imgsz=[764, 768] must be multiple of max stride 32, updating to [768, 768]
+0: 768x768 1 isolated, 321.1ms
+Speed: 1.2ms preprocess, 321.1ms inference, 0.8ms postprocess per image at shape (1, 3, 768, 768)
+
+WARNING ⚠️ imgsz=[840, 768] must be multiple of max stride 32, updating to [864, 768]
+0: 864x768 (no detections), 373.2ms
+Speed: 1.3ms preprocess, 373.2ms inference, 0.4ms postprocess per image at shape (1, 3, 864, 768)
+
+WARNING ⚠️ imgsz=[1140, 768] must be multiple of max stride 32, updating to [1152, 768]
+0: 1152x768 1 isolated, 500.6ms
+Speed: 1.7ms preprocess, 500.6ms inference, 0.5ms postprocess per image at shape (1, 3, 1152, 768)
+
+WARNING ⚠️ imgsz=[464, 768] must be multiple of max stride 32, updating to [480, 768]
+0: 480x768 1 isolated, 216.9ms
+Speed: 0.8ms preprocess, 216.9ms inference, 3.9ms postprocess per image at shape (1, 3, 480, 768)
+
+WARNING ⚠️ imgsz=[522, 768] must be multiple of max stride 32, updating to [544, 768]
+0: 544x768 1 isolated, 305.0ms
+Speed: 3.4ms preprocess, 305.0ms inference, 1.2ms postprocess per image at shape (1, 3, 544, 768)
+
+0: 960x768 (no detections), 422.1ms
+Speed: 1.5ms preprocess, 422.1ms inference, 0.3ms postprocess per image at shape (1, 3, 960, 768)
+
+WARNING ⚠️ imgsz=[366, 768] must be multiple of max stride 32, updating to [384, 768]
+0: 384x768 (no detections), 184.5ms
+Speed: 0.8ms preprocess, 184.5ms inference, 0.5ms postprocess per image at shape (1, 3, 384, 768)
+
+WARNING ⚠️ imgsz=[575, 768] must be multiple of max stride 32, updating to [576, 768]
+0: 576x768 (no detections), 270.5ms
+Speed: 1.7ms preprocess, 270.5ms inference, 0.4ms postprocess per image at shape (1, 3, 576, 768)
+
+0: 960x768 1 embedding, 1 isolated, 492.2ms
+Speed: 2.2ms preprocess, 492.2ms inference, 0.7ms postprocess per image at shape (1, 3, 960, 768)
+
+WARNING ⚠️ imgsz=[588, 768] must be multiple of max stride 32, updating to [608, 768]
+0: 608x768 2 embeddings, 262.4ms
+Speed: 1.2ms preprocess, 262.4ms inference, 0.4ms postprocess per image at shape (1, 3, 608, 768)
+
+WARNING ⚠️ imgsz=[857, 768] must be multiple of max stride 32, updating to [864, 768]
+0: 864x768 1 embedding, 368.0ms
+Speed: 1.8ms preprocess, 368.0ms inference, 0.7ms postprocess per image at shape (1, 3, 864, 768)
+
+WARNING ⚠️ imgsz=[618, 768] must be multiple of max stride 32, updating to [640, 768]
+0: 640x768 (no detections), 278.1ms
+Speed: 1.1ms preprocess, 278.1ms inference, 0.3ms postprocess per image at shape (1, 3, 640, 768)
+
+WARNING ⚠️ imgsz=[996, 768] must be multiple of max stride 32, updating to [1024, 768]
+0: 1024x768 (no detections), 435.9ms
+Speed: 1.4ms preprocess, 435.9ms inference, 0.4ms postprocess per image at shape (1, 3, 1024, 768)
+
+0: 1280x768 1 isolated, 517.4ms
+Speed: 1.8ms preprocess, 517.4ms inference, 0.9ms postprocess per image at shape (1, 3, 1280, 768)
+
+WARNING ⚠️ imgsz=[1036, 768] must be multiple of max stride 32, updating to [1056, 768]
+0: 1056x768 (no detections), 466.5ms
+Speed: 1.6ms preprocess, 466.5ms inference, 0.6ms postprocess per image at shape (1, 3, 1056, 768)
+
+WARNING ⚠️ imgsz=[915, 768] must be multiple of max stride 32, updating to [928, 768]
+0: 928x768 1 isolated, 403.8ms
+Speed: 1.4ms preprocess, 403.8ms inference, 1.0ms postprocess per image at shape (1, 3, 928, 768)
+
+WARNING ⚠️ imgsz=[860, 768] must be multiple of max stride 32, updating to [864, 768]
+0: 864x768 1 isolated, 370.5ms
+Speed: 1.5ms preprocess, 370.5ms inference, 0.6ms postprocess per image at shape (1, 3, 864, 768)
+
+WARNING ⚠️ imgsz=[556, 768] must be multiple of max stride 32, updating to [576, 768]
+0: 576x768 1 isolated, 297.8ms
+Speed: 1.9ms preprocess, 297.8ms inference, 2.2ms postprocess per image at shape (1, 3, 576, 768)
+
+WARNING ⚠️ imgsz=[945, 768] must be multiple of max stride 32, updating to [960, 768]
+0: 960x768 6 isolateds, 479.3ms
+Speed: 2.1ms preprocess, 479.3ms inference, 0.5ms postprocess per image at shape (1, 3, 960, 768)
+
+WARNING ⚠️ imgsz=[863, 768] must be multiple of max stride 32, updating to [864, 768]
+0: 864x768 (no detections), 402.2ms
+Speed: 1.5ms preprocess, 402.2ms inference, 0.9ms postprocess per image at shape (1, 3, 864, 768)
+
+WARNING ⚠️ imgsz=[769, 768] must be multiple of max stride 32, updating to [800, 768]
+0: 800x768 (no detections), 410.4ms
+Speed: 1.5ms preprocess, 410.4ms inference, 0.6ms postprocess per image at shape (1, 3, 800, 768)
+
+WARNING ⚠️ imgsz=[321, 768] must be multiple of max stride 32, updating to [352, 768]
+0: 352x768 (no detections), 177.2ms
+Speed: 0.8ms preprocess, 177.2ms inference, 0.2ms postprocess per image at shape (1, 3, 352, 768)
+
+WARNING ⚠️ imgsz=[464, 768] must be multiple of max stride 32, updating to [480, 768]
+0: 480x768 6 embeddings, 236.4ms
+Speed: 0.7ms preprocess, 236.4ms inference, 2.5ms postprocess per image at shape (1, 3, 480, 768)
+
+WARNING ⚠️ imgsz=[541, 768] must be multiple of max stride 32, updating to [544, 768]
+0: 544x768 1 isolated, 261.1ms
+Speed: 0.8ms preprocess, 261.1ms inference, 0.6ms postprocess per image at shape (1, 3, 544, 768)
+
+WARNING ⚠️ imgsz=[734, 768] must be multiple of max stride 32, updating to [736, 768]
+0: 736x768 1 isolated, 315.9ms
+Speed: 1.2ms preprocess, 315.9ms inference, 5.5ms postprocess per image at shape (1, 3, 736, 768)
+
+WARNING ⚠️ imgsz=[765, 768] must be multiple of max stride 32, updating to [768, 768]
+0: 768x768 4 isolateds, 419.3ms
+Speed: 1.2ms preprocess, 419.3ms inference, 1.7ms postprocess per image at shape (1, 3, 768, 768)
+
+WARNING ⚠️ imgsz=[1424, 768] must be multiple of max stride 32, updating to [1440, 768]
+0: 1440x768 1 isolated, 726.9ms
+Speed: 2.1ms preprocess, 726.9ms inference, 1.1ms postprocess per image at shape (1, 3, 1440, 768)
+Traceback (most recent call last):
+  File "./work/run_pix2text_sample.py", line 22, in <module>
+    text=model.recognize(im,file_type='text_formula')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/pix2text/pix_to_text.py", line 299, in recognize
+    return rec_func(img, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/pix2text/pix_to_text.py", line 647, in recognize_text_formula
+    return self.text_formula_ocr.recognize(img, return_text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/pix2text/text_formula_ocr.py", line 260, in recognize
+    mf_results = self.latex_ocr.recognize(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/pix2text/latex_ocr.py", line 180, in recognize
+    results.extend(self._one_batch(part_imgs, rec_config, **kwargs))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/pix2text/latex_ocr.py", line 193, in _one_batch
+    outs = self.model.generate(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/transformers/generation/utils.py", line 2566, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/transformers/generation/utils.py", line 2789, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/optimum/onnxruntime/base.py", line 466, in __call__
+    return self.forward(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/optimum/onnxruntime/modeling_seq2seq.py", line 1506, in forward
+    decoder_outputs = decoder(
+                      ^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/optimum/onnxruntime/base.py", line 466, in __call__
+    return self.forward(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/optimum/onnxruntime/modeling_seq2seq.py", line 720, in forward
+    onnx_outputs = self.session.run(None, onnx_inputs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-environment>/lib/python3.12/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py", line 406, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

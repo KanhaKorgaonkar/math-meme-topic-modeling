@@ -1,0 +1,24 @@
+OCR 1993 prose docs 1383 math docs 410
+./work/run_extended_models.py:33: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  X=tfv.fit_transform(docs);tv=tfv.get_feature_names_out();weights=[subj_weight if t in subject or '_' in t else noise_weight if t in noise else 1 for t in tv];X=normalize(X@diags(weights))
+./work/run_extended_models.py:34: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  cv=CountVectorizer(vocabulary=tv,token_pattern=r'(?u)\b[a-z_]{3,}\b',binary=True);C=cv.fit_transform(docs);V=cv.get_feature_names_out();C2=C@diags([subj_weight if t in subject or '_' in t else 1 for t in V]);B=(C>0).astype(np.int32);N=B.shape[0];df=np.asarray(B.sum(axis=0)).ravel();co=(B.T@B).toarray().astype(float);ix={t:i for i,t in enumerate(V)}
+baseline 3 [('LDA', -0.095), ('NMF', -0.009), ('LSA', 0.027)]
+baseline 4 [('LDA', -0.113), ('NMF', 0.042), ('LSA', 0.0)]
+baseline 5 [('LDA', -0.057), ('NMF', 0.004), ('LSA', -0.038)]
+baseline 6 [('LDA', -0.087), ('NMF', -0.049), ('LSA', -0.074)]
+baseline 8 [('LDA', -0.153), ('NMF', -0.128), ('LSA', -0.131)]
+./work/run_extended_models.py:34: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  cv=CountVectorizer(vocabulary=tv,token_pattern=r'(?u)\b[a-z_]{3,}\b',binary=True);C=cv.fit_transform(docs);V=cv.get_feature_names_out();C2=C@diags([subj_weight if t in subject or '_' in t else 1 for t in V]);B=(C>0).astype(np.int32);N=B.shape[0];df=np.asarray(B.sum(axis=0)).ravel();co=(B.T@B).toarray().astype(float);ix={t:i for i,t in enumerate(V)}
+math_2x 3 [('LDA', -0.175), ('NMF', -0.142), ('LSA', -0.119)]
+math_2x 4 [('LDA', -0.113), ('NMF', -0.121), ('LSA', -0.105)]
+math_2x 5 [('LDA', -0.092), ('NMF', -0.151), ('LSA', -0.124)]
+math_2x 6 [('LDA', -0.197), ('NMF', -0.159), ('LSA', -0.108)]
+math_2x 8 [('LDA', -0.197), ('NMF', -0.17), ('LSA', -0.162)]
+./work/run_extended_models.py:34: FutureWarning: Input has data type int64, but the output has been cast to float64.  In the future, the output data type will match the input. To avoid this warning, set the `dtype` parameter to `None` to have the output dtype match the input, or set it to the desired output data type.
+  cv=CountVectorizer(vocabulary=tv,token_pattern=r'(?u)\b[a-z_]{3,}\b',binary=True);C=cv.fit_transform(docs);V=cv.get_feature_names_out();C2=C@diags([subj_weight if t in subject or '_' in t else 1 for t in V]);B=(C>0).astype(np.int32);N=B.shape[0];df=np.asarray(B.sum(axis=0)).ravel();co=(B.T@B).toarray().astype(float);ix={t:i for i,t in enumerate(V)}
+math_3x 3 [('LDA', -0.091), ('NMF', -0.067), ('LSA', 0.069)]
+math_3x 4 [('LDA', -0.146), ('NMF', -0.083), ('LSA', 0.036)]
+math_3x 5 [('LDA', -0.151), ('NMF', -0.085), ('LSA', 0.004)]
+math_3x 6 [('LDA', -0.197), ('NMF', -0.135), ('LSA', -0.002)]
+math_3x 8 [('LDA', -0.197), ('NMF', -0.172), ('LSA', -0.081)]

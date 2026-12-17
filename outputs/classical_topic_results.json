@@ -1,0 +1,2810 @@
+{
+  "documents": 346,
+  "vocab": 242,
+  "params": {
+    "k_grid": [
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "seed": 42,
+    "min_df": 3,
+    "max_df": 0.55,
+    "prose_weight_lda": 2,
+    "math_weight_tfidf": 0.45
+  },
+  "runs": [
+    {
+      "model": "LDA",
+      "k": 4,
+      "heldout_perplexity": 517.2836309723216,
+      "mean_npmi": -0.1780136968066685,
+      "topic_diversity": 0.925,
+      "seconds": 1.13,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 102,
+          "terms": [
+            "proof",
+            "topology",
+            "set",
+            "theory",
+            "ago",
+            "number",
+            "calculus",
+            "function",
+            "point",
+            "geometry"
+          ],
+          "npmi": -0.11725483418131441,
+          "files": [
+            "math_meme_3022.jpg",
+            "math_meme_2171.jpg",
+            "math_meme_2253.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 62,
+          "terms": [
+            "math_multiplication",
+            "math_set_membership",
+            "digit",
+            "solution",
+            "exists",
+            "integral",
+            "let",
+            "history",
+            "home",
+            "second"
+          ],
+          "npmi": -0.23787233393049453,
+          "files": [
+            "math_meme_1932.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_2556.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 60,
+          "terms": [
+            "math_pi",
+            "math_approximation",
+            "numbers",
+            "math_alpha",
+            "theorem",
+            "proof",
+            "open",
+            "natural",
+            "subset",
+            "applied"
+          ],
+          "npmi": -0.30327333360108527,
+          "files": [
+            "math_meme_1377.jpg",
+            "math_meme_1291.jpg",
+            "math_meme_2367.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 122,
+          "terms": [
+            "math_fraction",
+            "math_rho",
+            "math_square_root",
+            "math_infinity",
+            "math_cosine",
+            "math_summation",
+            "theorem",
+            "math_integral",
+            "proof",
+            "math_sine"
+          ],
+          "npmi": -0.0536542855137798,
+          "files": [
+            "math_meme_3018.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_1375.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "NMF",
+      "k": 4,
+      "reconstruction_error": 16.367037741940393,
+      "mean_npmi": -0.1783254805575239,
+      "topic_diversity": 0.775,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 87,
+          "terms": [
+            "math_fraction",
+            "math_pi",
+            "math_mapping",
+            "math_cosine",
+            "math_integral",
+            "math_summation",
+            "math_infinity",
+            "going",
+            "infinity",
+            "math_tangent"
+          ],
+          "npmi": -0.11655170188721517,
+          "files": [
+            "math_meme_1382.jpg",
+            "math_meme_2928.jpg",
+            "math_meme_2335.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 24,
+          "terms": [
+            "math_square_root",
+            "math_theta",
+            "math_integral",
+            "math_sine",
+            "math_infinity",
+            "math_cosine",
+            "imgfip",
+            "math_alpha",
+            "math_sigma",
+            "formula"
+          ],
+          "npmi": -0.1337479648668742,
+          "files": [
+            "math_meme_1967.jpg",
+            "math_meme_2872.jpg",
+            "math_meme_2840.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 31,
+          "terms": [
+            "math_multiplication",
+            "math_sine",
+            "math_cosine",
+            "math_rho",
+            "math_summation",
+            "math_theta",
+            "math_set_membership",
+            "solve",
+            "math_pi",
+            "ask"
+          ],
+          "npmi": -0.2841454621546956,
+          "files": [
+            "math_meme_1993.jpg",
+            "math_meme_1768.jpg",
+            "math_meme_2420.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 204,
+          "terms": [
+            "proof",
+            "theorem",
+            "mathematicians",
+            "math_pi",
+            "number",
+            "set",
+            "numbers",
+            "theory",
+            "real",
+            "does"
+          ],
+          "npmi": -0.1788567933213105,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LSA",
+      "k": 4,
+      "explained_variance": 0.1327022969711094,
+      "mean_npmi": -0.06033648043006525,
+      "topic_diversity": 0.6,
+      "seconds": 0.0,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 114,
+          "terms": [
+            "math_fraction",
+            "math_square_root",
+            "math_multiplication",
+            "math_pi",
+            "math_cosine",
+            "math_integral",
+            "math_theta",
+            "math_infinity",
+            "math_sine",
+            "math_summation"
+          ],
+          "npmi": 0.1885804248133362,
+          "files": [
+            "math_meme_2688.jpg",
+            "math_meme_2997.jpg",
+            "math_meme_2487.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 29,
+          "terms": [
+            "math_multiplication",
+            "math_square_root",
+            "math_theta",
+            "math_sine",
+            "math_cosine",
+            "math_infinity",
+            "math_integral",
+            "math_pi",
+            "math_set_membership",
+            "solve"
+          ],
+          "npmi": 0.21024643410440924,
+          "files": [
+            "math_meme_2764.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_1768.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 4,
+          "terms": [
+            "math_square_root",
+            "math_integral",
+            "math_theta",
+            "imgfip",
+            "math_infinity",
+            "exists",
+            "formula",
+            "gives",
+            "math_sine",
+            "inverse"
+          ],
+          "npmi": -0.5205451144414023,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2857.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 199,
+          "terms": [
+            "proof",
+            "math_pi",
+            "theorem",
+            "mathematicians",
+            "number",
+            "theory",
+            "math_infinity",
+            "set",
+            "numbers",
+            "math_integral"
+          ],
+          "npmi": -0.11962766619660417,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LDA",
+      "k": 6,
+      "heldout_perplexity": 645.2179724872792,
+      "mean_npmi": -0.37135572521843646,
+      "topic_diversity": 0.8666666666666667,
+      "seconds": 0.99,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 70,
+          "terms": [
+            "topology",
+            "ago",
+            "calculus",
+            "point",
+            "theory",
+            "number",
+            "geometry",
+            "category",
+            "differential",
+            "years"
+          ],
+          "npmi": -0.5743749550466816,
+          "files": [
+            "math_meme_2171.jpg",
+            "math_meme_18.jpg",
+            "math_meme_2671.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 40,
+          "terms": [
+            "math_multiplication",
+            "math_set_membership",
+            "digit",
+            "solution",
+            "let",
+            "understand",
+            "order",
+            "paper",
+            "history",
+            "true"
+          ],
+          "npmi": -0.6744084779012661,
+          "files": [
+            "math_meme_2498.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_2420.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 40,
+          "terms": [
+            "math_pi",
+            "math_approximation",
+            "numbers",
+            "integral",
+            "natural",
+            "subset",
+            "applied",
+            "let",
+            "theorem",
+            "book"
+          ],
+          "npmi": -0.5751680709026782,
+          "files": [
+            "math_meme_1377.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_2395.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 82,
+          "terms": [
+            "math_fraction",
+            "math_summation",
+            "theorem",
+            "math_integral",
+            "math_infinity",
+            "math_square_root",
+            "mathematicians",
+            "math_pi",
+            "math_mapping",
+            "series"
+          ],
+          "npmi": 0.006032907260909185,
+          "files": [
+            "math_meme_2946.jpg",
+            "math_meme_1375.jpg",
+            "math_meme_1412.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 63,
+          "terms": [
+            "math_square_root",
+            "math_fraction",
+            "math_cosine",
+            "math_alpha",
+            "math_sine",
+            "math_theta",
+            "equal",
+            "space",
+            "view",
+            "power"
+          ],
+          "npmi": -0.23820382797434586,
+          "files": [
+            "math_meme_2523.jpg",
+            "math_meme_182.jpg",
+            "math_meme_2875.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 51,
+          "terms": [
+            "math_rho",
+            "proof",
+            "set",
+            "number",
+            "infinite",
+            "theorem",
+            "infinity",
+            "want",
+            "problem",
+            "numbers"
+          ],
+          "npmi": -0.1720119267465565,
+          "files": [
+            "math_meme_3018.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_2537.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "NMF",
+      "k": 6,
+      "reconstruction_error": 16.00477396219064,
+      "mean_npmi": -0.3486790254748595,
+      "topic_diversity": 0.85,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 75,
+          "terms": [
+            "math_fraction",
+            "math_mapping",
+            "math_summation",
+            "going",
+            "math_integral",
+            "infinity",
+            "dimensional",
+            "math_tangent",
+            "math_partial_derivative",
+            "did"
+          ],
+          "npmi": -0.4810829302555838,
+          "files": [
+            "math_meme_1763.jpg",
+            "math_meme_1382.jpg",
+            "math_meme_264.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 21,
+          "terms": [
+            "math_square_root",
+            "math_infinity",
+            "math_integral",
+            "math_theta",
+            "imgfip",
+            "math_sine",
+            "exists",
+            "formula",
+            "math_sigma",
+            "equal"
+          ],
+          "npmi": -0.43811594145843447,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2925.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 28,
+          "terms": [
+            "math_multiplication",
+            "math_rho",
+            "math_summation",
+            "math_set_membership",
+            "group",
+            "want",
+            "ask",
+            "math_tangent",
+            "math_sigma",
+            "day"
+          ],
+          "npmi": -0.4841940102029544,
+          "files": [
+            "math_meme_1768.jpg",
+            "math_meme_1993.jpg",
+            "math_meme_2420.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 138,
+          "terms": [
+            "proof",
+            "theorem",
+            "number",
+            "numbers",
+            "real",
+            "does",
+            "set",
+            "reader",
+            "exercise",
+            "proofs"
+          ],
+          "npmi": -0.19405086068415098,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 47,
+          "terms": [
+            "math_pi",
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "math_integral",
+            "math_approximation",
+            "math_infinity",
+            "theory",
+            "math_summation",
+            "solve"
+          ],
+          "npmi": -0.11574173821652965,
+          "files": [
+            "math_meme_2694.jpg",
+            "math_meme_3195.jpg",
+            "math_meme_1377.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 37,
+          "terms": [
+            "mathematicians",
+            "course",
+            "need",
+            "order",
+            "way",
+            "view",
+            "pure",
+            "prove",
+            "history",
+            "android"
+          ],
+          "npmi": -0.37888867203150406,
+          "files": [
+            "math_meme_2203.jpg",
+            "math_meme_2026.jpg",
+            "math_meme_1422.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LSA",
+      "k": 6,
+      "explained_variance": 0.1708913630545485,
+      "mean_npmi": -0.14735262976289576,
+      "topic_diversity": 0.5333333333333333,
+      "seconds": 0.0,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 114,
+          "terms": [
+            "math_fraction",
+            "math_square_root",
+            "math_multiplication",
+            "math_pi",
+            "math_cosine",
+            "math_integral",
+            "math_theta",
+            "math_infinity",
+            "math_sine",
+            "math_summation"
+          ],
+          "npmi": 0.1885804248133362,
+          "files": [
+            "math_meme_2688.jpg",
+            "math_meme_2997.jpg",
+            "math_meme_2487.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 27,
+          "terms": [
+            "math_multiplication",
+            "math_square_root",
+            "math_theta",
+            "math_sine",
+            "math_cosine",
+            "math_infinity",
+            "math_integral",
+            "math_pi",
+            "math_set_membership",
+            "solve"
+          ],
+          "npmi": 0.21024643410440924,
+          "files": [
+            "math_meme_2764.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_1768.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 4,
+          "terms": [
+            "math_square_root",
+            "math_integral",
+            "math_theta",
+            "imgfip",
+            "math_infinity",
+            "exists",
+            "formula",
+            "gives",
+            "inverse",
+            "math_sine"
+          ],
+          "npmi": -0.5205451144414023,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2857.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 170,
+          "terms": [
+            "proof",
+            "math_pi",
+            "theorem",
+            "mathematicians",
+            "number",
+            "theory",
+            "math_infinity",
+            "set",
+            "numbers",
+            "math_integral"
+          ],
+          "npmi": -0.11962766619660417,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 7,
+          "terms": [
+            "math_pi",
+            "mathematicians",
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "math_approximation",
+            "math_integral",
+            "solve",
+            "theory",
+            "math_infinity"
+          ],
+          "npmi": -0.08766077969681989,
+          "files": [
+            "math_meme_3195.jpg",
+            "math_meme_2694.jpg",
+            "math_meme_1377.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 24,
+          "terms": [
+            "mathematicians",
+            "math_multiplication",
+            "math_square_root",
+            "course",
+            "need",
+            "order",
+            "way",
+            "view",
+            "pure",
+            "ago"
+          ],
+          "npmi": -0.5551090771602937,
+          "files": [
+            "math_meme_1422.jpg",
+            "math_meme_2026.jpg",
+            "math_meme_2203.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LDA",
+      "k": 8,
+      "heldout_perplexity": 768.181531689504,
+      "mean_npmi": -0.3267511829774997,
+      "topic_diversity": 0.8625,
+      "seconds": 0.95,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 66,
+          "terms": [
+            "number",
+            "topology",
+            "set",
+            "theory",
+            "geometry",
+            "category",
+            "need",
+            "metric",
+            "finite",
+            "course"
+          ],
+          "npmi": -0.1678097696553513,
+          "files": [
+            "math_meme_2171.jpg",
+            "math_meme_2253.jpg",
+            "math_meme_2377.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 31,
+          "terms": [
+            "math_multiplication",
+            "math_set_membership",
+            "digit",
+            "solution",
+            "let",
+            "order",
+            "paper",
+            "don",
+            "calculus",
+            "study"
+          ],
+          "npmi": -0.676885352675005,
+          "files": [
+            "math_meme_2498.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_2163.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 28,
+          "terms": [
+            "numbers",
+            "applied",
+            "natural",
+            "contains",
+            "cat",
+            "real",
+            "learn",
+            "theorem",
+            "work",
+            "axioms"
+          ],
+          "npmi": -0.46693869786835923,
+          "files": [
+            "math_meme_2911.jpg",
+            "math_meme_2984.jpg",
+            "math_meme_1329.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 64,
+          "terms": [
+            "math_fraction",
+            "math_summation",
+            "math_square_root",
+            "math_integral",
+            "math_infinity",
+            "theorem",
+            "math_pi",
+            "math_mapping",
+            "series",
+            "math_partial_derivative"
+          ],
+          "npmi": 0.11233193544137539,
+          "files": [
+            "math_meme_1375.jpg",
+            "math_meme_1412.jpg",
+            "math_meme_1343.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 53,
+          "terms": [
+            "math_cosine",
+            "math_alpha",
+            "math_sine",
+            "math_square_root",
+            "math_theta",
+            "equal",
+            "view",
+            "home",
+            "math_fraction",
+            "math_sigma"
+          ],
+          "npmi": -0.5032736071577458,
+          "files": [
+            "math_meme_182.jpg",
+            "math_meme_2875.jpg",
+            "math_meme_2913.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 29,
+          "terms": [
+            "math_rho",
+            "infinity",
+            "set",
+            "want",
+            "numbers",
+            "math_sigma",
+            "infinite",
+            "weak",
+            "dimensions",
+            "math_infinity"
+          ],
+          "npmi": -0.33845205487357666,
+          "files": [
+            "math_meme_3018.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_1301.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 36,
+          "terms": [
+            "proof",
+            "function",
+            "line",
+            "ago",
+            "problem",
+            "point",
+            "riemann",
+            "years",
+            "data",
+            "hypothesis"
+          ],
+          "npmi": -0.13564635650447346,
+          "files": [
+            "math_meme_2946.jpg",
+            "math_meme_18.jpg",
+            "math_meme_2671.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 39,
+          "terms": [
+            "math_pi",
+            "math_approximation",
+            "theorem",
+            "mathematicians",
+            "integral",
+            "open",
+            "history",
+            "let",
+            "random",
+            "math_theta"
+          ],
+          "npmi": -0.4373355605268614,
+          "files": [
+            "math_meme_1377.jpg",
+            "math_meme_2395.jpg",
+            "math_meme_2156.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "NMF",
+      "k": 8,
+      "reconstruction_error": 15.702404591303246,
+      "mean_npmi": -0.35314186632801003,
+      "topic_diversity": 0.8125,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 66,
+          "terms": [
+            "math_fraction",
+            "math_mapping",
+            "going",
+            "infinity",
+            "dimensional",
+            "math_tangent",
+            "math_partial_derivative",
+            "did",
+            "exists",
+            "math_cosine"
+          ],
+          "npmi": -0.5573762017497594,
+          "files": [
+            "math_meme_1175.jpg",
+            "math_meme_1441.jpg",
+            "math_meme_2335.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 15,
+          "terms": [
+            "math_square_root",
+            "math_theta",
+            "math_integral",
+            "imgfip",
+            "math_sine",
+            "exists",
+            "formula",
+            "equal",
+            "gives",
+            "theorem"
+          ],
+          "npmi": -0.6043826644814424,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2925.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 17,
+          "terms": [
+            "math_multiplication",
+            "math_rho",
+            "ask",
+            "math_summation",
+            "group",
+            "want",
+            "math_tangent",
+            "solve",
+            "math_set_membership",
+            "math_sigma"
+          ],
+          "npmi": -0.47645319877056586,
+          "files": [
+            "math_meme_2420.jpg",
+            "math_meme_1768.jpg",
+            "math_meme_1993.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 42,
+          "terms": [
+            "proof",
+            "theorem",
+            "reader",
+            "does",
+            "exercise",
+            "proofs",
+            "pack",
+            "power",
+            "years",
+            "states"
+          ],
+          "npmi": -0.43241569163748517,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_2637.jpg",
+            "math_meme_1802.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 25,
+          "terms": [
+            "math_pi",
+            "math_cosine",
+            "math_theta",
+            "math_sine",
+            "math_approximation",
+            "solve",
+            "math_alpha",
+            "theory",
+            "integral",
+            "work"
+          ],
+          "npmi": -0.16178779746728914,
+          "files": [
+            "math_meme_2694.jpg",
+            "math_meme_1377.jpg",
+            "math_meme_3195.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 22,
+          "terms": [
+            "mathematicians",
+            "course",
+            "need",
+            "order",
+            "way",
+            "view",
+            "history",
+            "theorem",
+            "pure",
+            "prove"
+          ],
+          "npmi": -0.5010207120196596,
+          "files": [
+            "math_meme_2026.jpg",
+            "math_meme_1422.jpg",
+            "math_meme_2203.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 30,
+          "terms": [
+            "math_infinity",
+            "math_integral",
+            "math_summation",
+            "series",
+            "math_mapping",
+            "math_set_membership",
+            "math_pi",
+            "best",
+            "theorem",
+            "gonna"
+          ],
+          "npmi": -0.13713589500780207,
+          "files": [
+            "math_meme_3154.jpg",
+            "math_meme_1042.jpg",
+            "math_meme_2944.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 129,
+          "terms": [
+            "numbers",
+            "set",
+            "number",
+            "theory",
+            "natural",
+            "finite",
+            "real",
+            "sets",
+            "function",
+            "category"
+          ],
+          "npmi": 0.04543723050992299,
+          "files": [
+            "math_meme_2367.jpg",
+            "math_meme_1329.jpg",
+            "math_meme_189.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LSA",
+      "k": 8,
+      "explained_variance": 0.20264581792176867,
+      "mean_npmi": -0.13745248418002246,
+      "topic_diversity": 0.5,
+      "seconds": 0.0,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 105,
+          "terms": [
+            "math_fraction",
+            "math_square_root",
+            "math_multiplication",
+            "math_pi",
+            "math_cosine",
+            "math_integral",
+            "math_theta",
+            "math_infinity",
+            "math_sine",
+            "math_summation"
+          ],
+          "npmi": 0.1885804248133362,
+          "files": [
+            "math_meme_2688.jpg",
+            "math_meme_2997.jpg",
+            "math_meme_2104.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 22,
+          "terms": [
+            "math_multiplication",
+            "math_square_root",
+            "math_theta",
+            "math_sine",
+            "math_cosine",
+            "math_infinity",
+            "math_integral",
+            "math_pi",
+            "math_set_membership",
+            "solve"
+          ],
+          "npmi": 0.21024643410440924,
+          "files": [
+            "math_meme_2764.jpg",
+            "math_meme_1768.jpg",
+            "math_meme_1993.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 3,
+          "terms": [
+            "math_square_root",
+            "math_integral",
+            "math_theta",
+            "imgfip",
+            "math_infinity",
+            "exists",
+            "formula",
+            "gives",
+            "inverse",
+            "math_sine"
+          ],
+          "npmi": -0.5205451144414023,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2520.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 88,
+          "terms": [
+            "proof",
+            "math_pi",
+            "theorem",
+            "mathematicians",
+            "number",
+            "theory",
+            "math_infinity",
+            "set",
+            "numbers",
+            "math_integral"
+          ],
+          "npmi": -0.11962766619660417,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 6,
+          "terms": [
+            "math_pi",
+            "mathematicians",
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "math_approximation",
+            "math_integral",
+            "solve",
+            "theory",
+            "math_infinity"
+          ],
+          "npmi": -0.08766077969681989,
+          "files": [
+            "math_meme_3195.jpg",
+            "math_meme_2694.jpg",
+            "math_meme_1377.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 22,
+          "terms": [
+            "mathematicians",
+            "math_multiplication",
+            "math_square_root",
+            "course",
+            "need",
+            "order",
+            "way",
+            "view",
+            "pure",
+            "ago"
+          ],
+          "npmi": -0.5551090771602937,
+          "files": [
+            "math_meme_1422.jpg",
+            "math_meme_2203.jpg",
+            "math_meme_2026.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 19,
+          "terms": [
+            "math_infinity",
+            "math_summation",
+            "math_integral",
+            "series",
+            "math_mapping",
+            "theory",
+            "math_set_membership",
+            "math_pi",
+            "set",
+            "math_square_root"
+          ],
+          "npmi": -0.21139246271313655,
+          "files": [
+            "math_meme_3154.jpg",
+            "math_meme_2944.jpg",
+            "math_meme_1042.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 81,
+          "terms": [
+            "numbers",
+            "set",
+            "theory",
+            "number",
+            "natural",
+            "finite",
+            "category",
+            "real",
+            "sets",
+            "subset"
+          ],
+          "npmi": -0.004111632149668658,
+          "files": [
+            "math_meme_1329.jpg",
+            "math_meme_189.jpg",
+            "math_meme_2367.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LDA",
+      "k": 10,
+      "heldout_perplexity": 855.5064514542638,
+      "mean_npmi": -0.43877608463081996,
+      "topic_diversity": 0.9,
+      "seconds": 0.91,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 56,
+          "terms": [
+            "topology",
+            "integral",
+            "geometry",
+            "category",
+            "need",
+            "number",
+            "theory",
+            "calculus",
+            "course",
+            "metric"
+          ],
+          "npmi": -0.602221362772739,
+          "files": [
+            "math_meme_2171.jpg",
+            "math_meme_2377.jpg",
+            "math_meme_1786.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 23,
+          "terms": [
+            "math_multiplication",
+            "math_set_membership",
+            "digit",
+            "solution",
+            "let",
+            "history",
+            "weak",
+            "paper",
+            "study",
+            "lines"
+          ],
+          "npmi": -0.6179199288810404,
+          "files": [
+            "math_meme_2420.jpg",
+            "math_meme_2163.jpg",
+            "math_meme_1927.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 24,
+          "terms": [
+            "theorem",
+            "numbers",
+            "applied",
+            "work",
+            "cat",
+            "natural",
+            "real",
+            "book",
+            "axioms",
+            "theorems"
+          ],
+          "npmi": -0.48286585758742845,
+          "files": [
+            "math_meme_2156.jpg",
+            "math_meme_2911.jpg",
+            "math_meme_2984.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 60,
+          "terms": [
+            "math_fraction",
+            "math_square_root",
+            "math_summation",
+            "math_infinity",
+            "math_integral",
+            "math_mapping",
+            "math_partial_derivative",
+            "understand",
+            "value",
+            "feb"
+          ],
+          "npmi": -0.1088948213492473,
+          "files": [
+            "math_meme_1227.jpg",
+            "math_meme_1412.jpg",
+            "math_meme_2372.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 27,
+          "terms": [
+            "math_alpha",
+            "view",
+            "add",
+            "did",
+            "math_sigma",
+            "high",
+            "notation",
+            "imgfip",
+            "school",
+            "power"
+          ],
+          "npmi": -0.8256810588301536,
+          "files": [
+            "math_meme_2523.jpg",
+            "math_meme_2875.jpg",
+            "math_meme_2913.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 33,
+          "terms": [
+            "math_rho",
+            "set",
+            "infinity",
+            "math_sigma",
+            "numbers",
+            "want",
+            "sets",
+            "finite",
+            "dimensions",
+            "reader"
+          ],
+          "npmi": -0.38402632096329986,
+          "files": [
+            "math_meme_3018.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_2475.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 32,
+          "terms": [
+            "proof",
+            "ago",
+            "function",
+            "problem",
+            "riemann",
+            "line",
+            "space",
+            "data",
+            "hypothesis",
+            "number"
+          ],
+          "npmi": -0.2379369516792467,
+          "files": [
+            "math_meme_3022.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_2186.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 24,
+          "terms": [
+            "math_approximation",
+            "math_pi",
+            "open",
+            "theorem",
+            "proof",
+            "math_theta",
+            "subset",
+            "infinite",
+            "gives",
+            "way"
+          ],
+          "npmi": -0.41454630169596235,
+          "files": [
+            "math_meme_1377.jpg",
+            "math_meme_2395.jpg",
+            "math_meme_2537.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 33,
+          "terms": [
+            "math_pi",
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "math_square_root",
+            "home",
+            "exists",
+            "mom",
+            "assume",
+            "second"
+          ],
+          "npmi": -0.4003893880408627,
+          "files": [
+            "math_meme_2158.jpg",
+            "math_meme_2250.jpg",
+            "math_meme_1132.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 34,
+          "terms": [
+            "mathematicians",
+            "series",
+            "equal",
+            "point",
+            "equation",
+            "order",
+            "number",
+            "result",
+            "given",
+            "line"
+          ],
+          "npmi": -0.3132788545082195,
+          "files": [
+            "math_meme_2611.jpg",
+            "math_meme_2671.jpg",
+            "math_meme_17.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "NMF",
+      "k": 10,
+      "reconstruction_error": 15.425786858431293,
+      "mean_npmi": -0.37462592780588444,
+      "topic_diversity": 0.73,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 65,
+          "terms": [
+            "math_fraction",
+            "math_mapping",
+            "going",
+            "infinity",
+            "dimensional",
+            "math_tangent",
+            "math_cosine",
+            "did",
+            "math_partial_derivative",
+            "exists"
+          ],
+          "npmi": -0.5602364293957353,
+          "files": [
+            "math_meme_170.jpg",
+            "math_meme_264.jpg",
+            "math_meme_2104.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 11,
+          "terms": [
+            "math_square_root",
+            "imgfip",
+            "exists",
+            "math_infinity",
+            "math_theta",
+            "formula",
+            "equal",
+            "gives",
+            "multiplication",
+            "inverse"
+          ],
+          "npmi": -0.47084821874838356,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2925.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 19,
+          "terms": [
+            "math_multiplication",
+            "math_rho",
+            "ask",
+            "group",
+            "solve",
+            "want",
+            "math_summation",
+            "math_tangent",
+            "day",
+            "math_set_membership"
+          ],
+          "npmi": -0.47645319877056586,
+          "files": [
+            "math_meme_1768.jpg",
+            "math_meme_1993.jpg",
+            "math_meme_2420.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 40,
+          "terms": [
+            "proof",
+            "theorem",
+            "reader",
+            "does",
+            "exercise",
+            "proofs",
+            "number",
+            "pack",
+            "power",
+            "years"
+          ],
+          "npmi": -0.4968441190514407,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_2637.jpg",
+            "math_meme_1802.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 16,
+          "terms": [
+            "math_pi",
+            "theory",
+            "math_approximation",
+            "imgfip",
+            "commutative",
+            "solve",
+            "math_summation",
+            "math_mapping",
+            "multiplication",
+            "number"
+          ],
+          "npmi": -0.40883338331980745,
+          "files": [
+            "math_meme_3195.jpg",
+            "math_meme_2158.jpg",
+            "math_meme_1822.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 22,
+          "terms": [
+            "mathematicians",
+            "course",
+            "need",
+            "order",
+            "way",
+            "theorem",
+            "view",
+            "history",
+            "pure",
+            "prove"
+          ],
+          "npmi": -0.5010207120196596,
+          "files": [
+            "math_meme_2026.jpg",
+            "math_meme_1422.jpg",
+            "math_meme_2203.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 24,
+          "terms": [
+            "math_infinity",
+            "math_summation",
+            "series",
+            "math_set_membership",
+            "math_mapping",
+            "best",
+            "gonna",
+            "formula",
+            "theorem",
+            "math_sigma"
+          ],
+          "npmi": -0.22269922201216039,
+          "files": [
+            "math_meme_1042.jpg",
+            "math_meme_3154.jpg",
+            "math_meme_1534.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 117,
+          "terms": [
+            "numbers",
+            "set",
+            "number",
+            "natural",
+            "theory",
+            "finite",
+            "real",
+            "subset",
+            "sets",
+            "function"
+          ],
+          "npmi": 0.053200411727275375,
+          "files": [
+            "math_meme_1329.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_189.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 14,
+          "terms": [
+            "math_theta",
+            "math_cosine",
+            "math_sine",
+            "math_alpha",
+            "let",
+            "work",
+            "math_approximation",
+            "math_beta",
+            "theorem",
+            "solve"
+          ],
+          "npmi": -0.16251004933249888,
+          "files": [
+            "math_meme_2878.jpg",
+            "math_meme_2018.jpg",
+            "math_meme_243.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 18,
+          "terms": [
+            "math_integral",
+            "integral",
+            "solve",
+            "function",
+            "feb",
+            "math_mapping",
+            "math_cosine",
+            "continuous",
+            "math_partial_derivative",
+            "result"
+          ],
+          "npmi": -0.5000143571358681,
+          "files": [
+            "math_meme_2763.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_1794.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LSA",
+      "k": 10,
+      "explained_variance": 0.23055506097104927,
+      "mean_npmi": -0.17248201863475338,
+      "topic_diversity": 0.47,
+      "seconds": 0.0,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 100,
+          "terms": [
+            "math_fraction",
+            "math_square_root",
+            "math_multiplication",
+            "math_pi",
+            "math_cosine",
+            "math_integral",
+            "math_theta",
+            "math_infinity",
+            "math_sine",
+            "math_summation"
+          ],
+          "npmi": 0.1885804248133362,
+          "files": [
+            "math_meme_2688.jpg",
+            "math_meme_2997.jpg",
+            "math_meme_264.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 21,
+          "terms": [
+            "math_multiplication",
+            "math_square_root",
+            "math_theta",
+            "math_sine",
+            "math_cosine",
+            "math_infinity",
+            "math_integral",
+            "math_pi",
+            "math_set_membership",
+            "solve"
+          ],
+          "npmi": 0.21024643410440924,
+          "files": [
+            "math_meme_2764.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_1768.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 3,
+          "terms": [
+            "math_square_root",
+            "math_integral",
+            "math_theta",
+            "imgfip",
+            "math_infinity",
+            "exists",
+            "formula",
+            "gives",
+            "inverse",
+            "math_sine"
+          ],
+          "npmi": -0.5205451144414023,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2520.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 80,
+          "terms": [
+            "proof",
+            "math_pi",
+            "theorem",
+            "mathematicians",
+            "number",
+            "theory",
+            "math_infinity",
+            "set",
+            "numbers",
+            "math_integral"
+          ],
+          "npmi": -0.11962766619660417,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 6,
+          "terms": [
+            "math_pi",
+            "mathematicians",
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "math_approximation",
+            "math_integral",
+            "solve",
+            "theory",
+            "math_infinity"
+          ],
+          "npmi": -0.08766077969681989,
+          "files": [
+            "math_meme_3195.jpg",
+            "math_meme_2694.jpg",
+            "math_meme_1377.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 22,
+          "terms": [
+            "mathematicians",
+            "math_multiplication",
+            "math_square_root",
+            "course",
+            "need",
+            "order",
+            "way",
+            "view",
+            "pure",
+            "ago"
+          ],
+          "npmi": -0.5551090771602937,
+          "files": [
+            "math_meme_1422.jpg",
+            "math_meme_2203.jpg",
+            "math_meme_2026.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 17,
+          "terms": [
+            "math_infinity",
+            "math_summation",
+            "math_integral",
+            "series",
+            "math_mapping",
+            "theory",
+            "math_set_membership",
+            "math_pi",
+            "set",
+            "math_square_root"
+          ],
+          "npmi": -0.21139246271313655,
+          "files": [
+            "math_meme_3154.jpg",
+            "math_meme_2944.jpg",
+            "math_meme_1042.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 76,
+          "terms": [
+            "numbers",
+            "set",
+            "theory",
+            "number",
+            "natural",
+            "finite",
+            "category",
+            "real",
+            "sets",
+            "subset"
+          ],
+          "npmi": -0.004111632149668658,
+          "files": [
+            "math_meme_1329.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_189.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 3,
+          "terms": [
+            "math_pi",
+            "proof",
+            "theory",
+            "number",
+            "math_square_root",
+            "math_multiplication",
+            "understand",
+            "imgfip",
+            "author",
+            "reader"
+          ],
+          "npmi": -0.2650133990754888,
+          "files": [
+            "math_meme_2250.jpg",
+            "math_meme_3107.jpg",
+            "math_meme_130.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 18,
+          "terms": [
+            "math_integral",
+            "integral",
+            "numbers",
+            "function",
+            "solve",
+            "real",
+            "feb",
+            "result",
+            "proof",
+            "natural"
+          ],
+          "npmi": -0.36018691383186513,
+          "files": [
+            "math_meme_2763.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_1794.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LDA",
+      "k": 12,
+      "heldout_perplexity": 1078.942990187507,
+      "mean_npmi": -0.40713901325954677,
+      "topic_diversity": 0.8,
+      "seconds": 0.93,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 51,
+          "terms": [
+            "topology",
+            "integral",
+            "theory",
+            "geometry",
+            "need",
+            "category",
+            "book",
+            "number",
+            "metric",
+            "lemma"
+          ],
+          "npmi": -0.5493909411560305,
+          "files": [
+            "math_meme_2171.jpg",
+            "math_meme_2253.jpg",
+            "math_meme_2377.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 17,
+          "terms": [
+            "math_multiplication",
+            "math_set_membership",
+            "applied",
+            "let",
+            "lines",
+            "want",
+            "dimensions",
+            "set",
+            "true",
+            "solve"
+          ],
+          "npmi": -0.555288828765747,
+          "files": [
+            "math_meme_2498.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_2163.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 19,
+          "terms": [
+            "numbers",
+            "math_alpha",
+            "real",
+            "data",
+            "weak",
+            "natural",
+            "cat",
+            "contains",
+            "math_set_membership",
+            "axioms"
+          ],
+          "npmi": -0.5464107626094213,
+          "files": [
+            "math_meme_1291.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_2911.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 19,
+          "terms": [
+            "theorem",
+            "math_partial_derivative",
+            "understand",
+            "life",
+            "feb",
+            "value",
+            "subset",
+            "plane",
+            "mat",
+            "college"
+          ],
+          "npmi": -0.5355437636614561,
+          "files": [
+            "math_meme_1227.jpg",
+            "math_meme_3052.jpg",
+            "math_meme_2962.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 30,
+          "terms": [
+            "math_square_root",
+            "math_fraction",
+            "view",
+            "math_sigma",
+            "math_alpha",
+            "add",
+            "did",
+            "power",
+            "notation",
+            "help"
+          ],
+          "npmi": -0.4372516279457277,
+          "files": [
+            "math_meme_2523.jpg",
+            "math_meme_182.jpg",
+            "math_meme_2875.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 18,
+          "terms": [
+            "math_rho",
+            "math_sigma",
+            "infinity",
+            "numbers",
+            "set",
+            "want",
+            "reader",
+            "number",
+            "exercise",
+            "infinite"
+          ],
+          "npmi": -0.5024328353611509,
+          "files": [
+            "math_meme_3018.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_2475.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 28,
+          "terms": [
+            "proof",
+            "ago",
+            "function",
+            "calculus",
+            "riemann",
+            "problem",
+            "line",
+            "number",
+            "space",
+            "hypothesis"
+          ],
+          "npmi": -0.13990090528489685,
+          "files": [
+            "math_meme_3022.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_18.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 29,
+          "terms": [
+            "math_pi",
+            "math_approximation",
+            "open",
+            "math_theta",
+            "let",
+            "solve",
+            "random",
+            "number",
+            "theory",
+            "math_cosine"
+          ],
+          "npmi": -0.4292027488939369,
+          "files": [
+            "math_meme_1377.jpg",
+            "math_meme_2395.jpg",
+            "math_meme_3204.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 24,
+          "terms": [
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "home",
+            "exists",
+            "prove",
+            "mom",
+            "assume",
+            "author",
+            "second"
+          ],
+          "npmi": -0.6775815815051619,
+          "files": [
+            "math_meme_1132.jpg",
+            "math_meme_2606.jpg",
+            "math_meme_243.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 68,
+          "terms": [
+            "math_fraction",
+            "math_summation",
+            "math_pi",
+            "math_integral",
+            "math_infinity",
+            "series",
+            "equal",
+            "math_square_root",
+            "math_mapping",
+            "result"
+          ],
+          "npmi": 0.015414577318733332,
+          "files": [
+            "math_meme_1375.jpg",
+            "math_meme_1412.jpg",
+            "math_meme_2009.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 20,
+          "terms": [
+            "point",
+            "set",
+            "order",
+            "given",
+            "equation",
+            "line",
+            "differential",
+            "function",
+            "space",
+            "calculator"
+          ],
+          "npmi": -0.12812278532571783,
+          "files": [
+            "math_meme_2671.jpg",
+            "math_meme_2913.jpg",
+            "math_meme_1329.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 23,
+          "terms": [
+            "digit",
+            "mathematicians",
+            "solution",
+            "history",
+            "paper",
+            "let",
+            "proof",
+            "numbers",
+            "work",
+            "android"
+          ],
+          "npmi": -0.3999559559240481,
+          "files": [
+            "math_meme_1932.jpg",
+            "math_meme_2397.jpg",
+            "math_meme_1925.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "NMF",
+      "k": 12,
+      "reconstruction_error": 15.16772356520913,
+      "mean_npmi": -0.3891401599138062,
+      "topic_diversity": 0.775,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 65,
+          "terms": [
+            "math_fraction",
+            "math_mapping",
+            "going",
+            "infinity",
+            "dimensional",
+            "math_tangent",
+            "math_cosine",
+            "did",
+            "exists",
+            "math_partial_derivative"
+          ],
+          "npmi": -0.5602364293957353,
+          "files": [
+            "math_meme_170.jpg",
+            "math_meme_264.jpg",
+            "math_meme_2104.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 11,
+          "terms": [
+            "math_square_root",
+            "imgfip",
+            "exists",
+            "math_infinity",
+            "equal",
+            "formula",
+            "math_theta",
+            "gives",
+            "multiplication",
+            "inverse"
+          ],
+          "npmi": -0.47084821874838356,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2925.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 17,
+          "terms": [
+            "math_multiplication",
+            "math_rho",
+            "ask",
+            "group",
+            "solve",
+            "math_summation",
+            "want",
+            "math_tangent",
+            "math_set_membership",
+            "day"
+          ],
+          "npmi": -0.47645319877056586,
+          "files": [
+            "math_meme_2420.jpg",
+            "math_meme_1768.jpg",
+            "math_meme_1993.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 26,
+          "terms": [
+            "proof",
+            "reader",
+            "does",
+            "exercise",
+            "proofs",
+            "pack",
+            "number",
+            "power",
+            "posted",
+            "years"
+          ],
+          "npmi": -0.5380432957063277,
+          "files": [
+            "math_meme_2637.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_1282.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 15,
+          "terms": [
+            "math_pi",
+            "math_approximation",
+            "imgfip",
+            "commutative",
+            "solve",
+            "math_mapping",
+            "multiplication",
+            "theory",
+            "math_summation",
+            "best"
+          ],
+          "npmi": -0.47284036031846227,
+          "files": [
+            "math_meme_3195.jpg",
+            "math_meme_1822.jpg",
+            "math_meme_2158.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 23,
+          "terms": [
+            "mathematicians",
+            "course",
+            "order",
+            "need",
+            "way",
+            "view",
+            "pure",
+            "history",
+            "android",
+            "second"
+          ],
+          "npmi": -0.5218522084462935,
+          "files": [
+            "math_meme_2203.jpg",
+            "math_meme_1422.jpg",
+            "math_meme_2026.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 22,
+          "terms": [
+            "math_infinity",
+            "math_summation",
+            "series",
+            "math_set_membership",
+            "math_mapping",
+            "best",
+            "gonna",
+            "formula",
+            "math_sigma",
+            "professor"
+          ],
+          "npmi": -0.22269922201216039,
+          "files": [
+            "math_meme_1042.jpg",
+            "math_meme_3154.jpg",
+            "math_meme_1534.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 42,
+          "terms": [
+            "numbers",
+            "natural",
+            "real",
+            "subset",
+            "sets",
+            "equal",
+            "true",
+            "don",
+            "math_set_membership",
+            "infinite"
+          ],
+          "npmi": -0.19045540667541078,
+          "files": [
+            "math_meme_189.jpg",
+            "math_meme_3061.jpg",
+            "math_meme_3024.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 13,
+          "terms": [
+            "math_theta",
+            "math_cosine",
+            "math_sine",
+            "math_alpha",
+            "work",
+            "math_approximation",
+            "let",
+            "math_beta",
+            "integral",
+            "solve"
+          ],
+          "npmi": -0.16251004933249888,
+          "files": [
+            "math_meme_2878.jpg",
+            "math_meme_2018.jpg",
+            "math_meme_243.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 16,
+          "terms": [
+            "math_integral",
+            "integral",
+            "function",
+            "solve",
+            "feb",
+            "math_mapping",
+            "math_cosine",
+            "continuous",
+            "result",
+            "measure"
+          ],
+          "npmi": -0.5000143571358681,
+          "files": [
+            "math_meme_2763.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_1794.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 41,
+          "terms": [
+            "theorem",
+            "let",
+            "prove",
+            "solution",
+            "random",
+            "calculus",
+            "cat",
+            "mean",
+            "value",
+            "open"
+          ],
+          "npmi": -0.3588850313680457,
+          "files": [
+            "math_meme_2644.jpg",
+            "math_meme_1328.jpg",
+            "math_meme_1343.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 55,
+          "terms": [
+            "theory",
+            "set",
+            "number",
+            "category",
+            "finite",
+            "field",
+            "forcing",
+            "need",
+            "equations",
+            "turing"
+          ],
+          "npmi": -0.19484414105592274,
+          "files": [
+            "math_meme_1786.jpg",
+            "math_meme_285.jpg",
+            "math_meme_2294.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "LSA",
+      "k": 12,
+      "explained_variance": 0.2561774038118875,
+      "mean_npmi": -0.20604160099287694,
+      "topic_diversity": 0.4583333333333333,
+      "seconds": 0.0,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 98,
+          "terms": [
+            "math_fraction",
+            "math_square_root",
+            "math_multiplication",
+            "math_pi",
+            "math_cosine",
+            "math_integral",
+            "math_theta",
+            "math_infinity",
+            "math_sine",
+            "math_summation"
+          ],
+          "npmi": 0.1885804248133362,
+          "files": [
+            "math_meme_2688.jpg",
+            "math_meme_2997.jpg",
+            "math_meme_2682.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 17,
+          "terms": [
+            "math_multiplication",
+            "math_square_root",
+            "math_theta",
+            "math_sine",
+            "math_cosine",
+            "math_infinity",
+            "math_integral",
+            "math_pi",
+            "math_set_membership",
+            "solve"
+          ],
+          "npmi": 0.21024643410440924,
+          "files": [
+            "math_meme_2764.jpg",
+            "math_meme_2420.jpg",
+            "math_meme_1768.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 3,
+          "terms": [
+            "math_square_root",
+            "math_integral",
+            "math_theta",
+            "imgfip",
+            "math_infinity",
+            "exists",
+            "formula",
+            "gives",
+            "inverse",
+            "math_sine"
+          ],
+          "npmi": -0.5205451144414023,
+          "files": [
+            "math_meme_2872.jpg",
+            "math_meme_1967.jpg",
+            "math_meme_2520.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 57,
+          "terms": [
+            "proof",
+            "math_pi",
+            "theorem",
+            "mathematicians",
+            "number",
+            "theory",
+            "math_infinity",
+            "set",
+            "numbers",
+            "math_integral"
+          ],
+          "npmi": -0.11962766619660417,
+          "files": [
+            "math_meme_1740.jpg",
+            "math_meme_3238.jpg",
+            "math_meme_2637.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 5,
+          "terms": [
+            "math_pi",
+            "mathematicians",
+            "math_cosine",
+            "math_sine",
+            "math_theta",
+            "math_approximation",
+            "math_integral",
+            "solve",
+            "theory",
+            "math_infinity"
+          ],
+          "npmi": -0.08766077969681989,
+          "files": [
+            "math_meme_3195.jpg",
+            "math_meme_2694.jpg",
+            "math_meme_1377.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 21,
+          "terms": [
+            "mathematicians",
+            "math_multiplication",
+            "math_square_root",
+            "course",
+            "need",
+            "order",
+            "way",
+            "view",
+            "pure",
+            "ago"
+          ],
+          "npmi": -0.5551090771602937,
+          "files": [
+            "math_meme_2203.jpg",
+            "math_meme_1422.jpg",
+            "math_meme_2026.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 17,
+          "terms": [
+            "math_infinity",
+            "math_summation",
+            "math_integral",
+            "series",
+            "math_mapping",
+            "theory",
+            "math_set_membership",
+            "math_pi",
+            "set",
+            "math_square_root"
+          ],
+          "npmi": -0.21139246271313655,
+          "files": [
+            "math_meme_3154.jpg",
+            "math_meme_2944.jpg",
+            "math_meme_1042.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 75,
+          "terms": [
+            "numbers",
+            "set",
+            "theory",
+            "number",
+            "natural",
+            "finite",
+            "category",
+            "real",
+            "sets",
+            "subset"
+          ],
+          "npmi": -0.004111632149668658,
+          "files": [
+            "math_meme_1329.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_1249.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 4,
+          "terms": [
+            "math_pi",
+            "proof",
+            "theory",
+            "number",
+            "math_square_root",
+            "math_multiplication",
+            "understand",
+            "imgfip",
+            "author",
+            "reader"
+          ],
+          "npmi": -0.2650133990754888,
+          "files": [
+            "math_meme_2250.jpg",
+            "math_meme_3107.jpg",
+            "math_meme_130.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 18,
+          "terms": [
+            "math_integral",
+            "integral",
+            "numbers",
+            "function",
+            "solve",
+            "real",
+            "feb",
+            "result",
+            "proof",
+            "number"
+          ],
+          "npmi": -0.36018691383186513,
+          "files": [
+            "math_meme_2763.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_1794.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 23,
+          "terms": [
+            "theorem",
+            "math_integral",
+            "theory",
+            "let",
+            "integral",
+            "cat",
+            "prove",
+            "solve",
+            "random",
+            "math_partial_derivative"
+          ],
+          "npmi": -0.45309323073385543,
+          "files": [
+            "math_meme_2644.jpg",
+            "math_meme_1343.jpg",
+            "math_meme_2175.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 8,
+          "terms": [
+            "numbers",
+            "math_pi",
+            "theorem",
+            "natural",
+            "real",
+            "subset",
+            "math_square_root",
+            "did",
+            "open",
+            "true"
+          ],
+          "npmi": -0.2945857948331341,
+          "files": [
+            "math_meme_189.jpg",
+            "math_meme_2456.jpg",
+            "math_meme_2183.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

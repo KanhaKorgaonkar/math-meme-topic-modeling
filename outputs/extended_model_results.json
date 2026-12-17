@@ -1,0 +1,7110 @@
+{
+  "sample_size": 2000,
+  "nonempty_ocr": 1993,
+  "model_documents": 1383,
+  "math_docs": 410,
+  "files": [
+    "math_meme_1002.jpg",
+    "math_meme_1010.jpg",
+    "math_meme_1026.jpg",
+    "math_meme_1032.jpg",
+    "math_meme_1033.jpg",
+    "math_meme_1036.jpg",
+    "math_meme_1081.jpg",
+    "math_meme_110.jpg",
+    "math_meme_1107.jpg",
+    "math_meme_111.jpg",
+    "math_meme_1113.jpg",
+    "math_meme_1132.jpg",
+    "math_meme_1144.jpg",
+    "math_meme_1164.jpg",
+    "math_meme_1175.jpg",
+    "math_meme_1181.jpg",
+    "math_meme_1191.jpg",
+    "math_meme_1197.jpg",
+    "math_meme_120.jpg",
+    "math_meme_1202.jpg",
+    "math_meme_1211.jpg",
+    "math_meme_1227.jpg",
+    "math_meme_1234.jpg",
+    "math_meme_1249.jpg",
+    "math_meme_1271.jpg",
+    "math_meme_1275.jpg",
+    "math_meme_1280.jpg",
+    "math_meme_1281.jpg",
+    "math_meme_1282.jpg",
+    "math_meme_1283.jpg",
+    "math_meme_1291.jpg",
+    "math_meme_1295.jpg",
+    "math_meme_130.jpg",
+    "math_meme_1301.jpg",
+    "math_meme_1304.jpg",
+    "math_meme_1318.jpg",
+    "math_meme_1328.jpg",
+    "math_meme_1329.jpg",
+    "math_meme_1343.jpg",
+    "math_meme_1353.jpg",
+    "math_meme_1355.jpg",
+    "math_meme_1363.jpg",
+    "math_meme_1364.jpg",
+    "math_meme_1368.jpg",
+    "math_meme_1373.jpg",
+    "math_meme_1375.jpg",
+    "math_meme_1376.jpg",
+    "math_meme_1377.jpg",
+    "math_meme_1382.jpg",
+    "math_meme_1386.jpg",
+    "math_meme_1395.jpg",
+    "math_meme_1401.jpg",
+    "math_meme_141.jpg",
+    "math_meme_1412.jpg",
+    "math_meme_1418.jpg",
+    "math_meme_142.jpg",
+    "math_meme_1421.jpg",
+    "math_meme_1422.jpg",
+    "math_meme_1434.jpg",
+    "math_meme_1452.jpg",
+    "math_meme_1454.jpg",
+    "math_meme_1458.jpg",
+    "math_meme_1487.jpg",
+    "math_meme_1524.jpg",
+    "math_meme_1534.jpg",
+    "math_meme_1536.jpg",
+    "math_meme_1537.jpg",
+    "math_meme_154.jpg",
+    "math_meme_1543.jpg",
+    "math_meme_1559.jpg",
+    "math_meme_1576.jpg",
+    "math_meme_1581.jpg",
+    "math_meme_1583.jpg",
+    "math_meme_160.jpg",
+    "math_meme_1634.jpg",
+    "math_meme_1635.jpg",
+    "math_meme_1637.jpg",
+    "math_meme_1639.jpg",
+    "math_meme_1640.jpg",
+    "math_meme_1645.jpg",
+    "math_meme_165.jpg",
+    "math_meme_1659.jpg",
+    "math_meme_1666.jpg",
+    "math_meme_1670.jpg",
+    "math_meme_1673.jpg",
+    "math_meme_1677.jpg",
+    "math_meme_169.jpg",
+    "math_meme_17.jpg",
+    "math_meme_170.jpg",
+    "math_meme_1708.jpg",
+    "math_meme_1729.jpg",
+    "math_meme_1734.jpg",
+    "math_meme_1735.jpg",
+    "math_meme_1736.jpg",
+    "math_meme_1740.jpg",
+    "math_meme_1744.jpg",
+    "math_meme_1752.jpg",
+    "math_meme_1753.jpg",
+    "math_meme_1756.jpg",
+    "math_meme_1767.jpg",
+    "math_meme_1770.jpg",
+    "math_meme_1786.jpg",
+    "math_meme_1794.jpg",
+    "math_meme_1795.jpg",
+    "math_meme_18.jpg",
+    "math_meme_1802.jpg",
+    "math_meme_182.jpg",
+    "math_meme_1822.jpg",
+    "math_meme_1823.jpg",
+    "math_meme_1833.jpg",
+    "math_meme_1834.jpg",
+    "math_meme_1838.jpg",
+    "math_meme_1840.jpg",
+    "math_meme_185.jpg",
+    "math_meme_1858.jpg",
+    "math_meme_186.jpg",
+    "math_meme_1863.jpg",
+    "math_meme_1871.jpg",
+    "math_meme_1875.jpg",
+    "math_meme_1879.jpg",
+    "math_meme_188.jpg",
+    "math_meme_1889.jpg",
+    "math_meme_1892.jpg",
+    "math_meme_1894.jpg",
+    "math_meme_1899.jpg",
+    "math_meme_1907.jpg",
+    "math_meme_1921.jpg",
+    "math_meme_1925.jpg",
+    "math_meme_1927.jpg",
+    "math_meme_1931.jpg",
+    "math_meme_1932.jpg",
+    "math_meme_1944.jpg",
+    "math_meme_1952.jpg",
+    "math_meme_1959.jpg",
+    "math_meme_1964.jpg",
+    "math_meme_1971.jpg",
+    "math_meme_1985.jpg",
+    "math_meme_1991.jpg",
+    "math_meme_1998.jpg",
+    "math_meme_2003.jpg",
+    "math_meme_2006.jpg",
+    "math_meme_2009.jpg",
+    "math_meme_2010.jpg",
+    "math_meme_2023.jpg",
+    "math_meme_2026.jpg",
+    "math_meme_2039.jpg",
+    "math_meme_2041.jpg",
+    "math_meme_2044.jpg",
+    "math_meme_2058.jpg",
+    "math_meme_2075.jpg",
+    "math_meme_2079.jpg",
+    "math_meme_2084.jpg",
+    "math_meme_2087.jpg",
+    "math_meme_2089.jpg",
+    "math_meme_2093.jpg",
+    "math_meme_2103.jpg",
+    "math_meme_2115.jpg",
+    "math_meme_2120.jpg",
+    "math_meme_2137.jpg",
+    "math_meme_2142.jpg",
+    "math_meme_2154.jpg",
+    "math_meme_2156.jpg",
+    "math_meme_2157.jpg",
+    "math_meme_2158.jpg",
+    "math_meme_2159.jpg",
+    "math_meme_2163.jpg",
+    "math_meme_217.jpg",
+    "math_meme_2171.jpg",
+    "math_meme_2172.jpg",
+    "math_meme_2175.jpg",
+    "math_meme_2179.jpg",
+    "math_meme_2180.jpg",
+    "math_meme_2186.jpg",
+    "math_meme_2192.jpg",
+    "math_meme_2193.jpg",
+    "math_meme_2197.jpg",
+    "math_meme_2198.jpg",
+    "math_meme_2199.jpg",
+    "math_meme_2201.jpg",
+    "math_meme_2203.jpg",
+    "math_meme_2212.jpg",
+    "math_meme_2231.jpg",
+    "math_meme_2232.jpg",
+    "math_meme_2238.jpg",
+    "math_meme_2244.jpg",
+    "math_meme_2247.jpg",
+    "math_meme_2250.jpg",
+    "math_meme_2253.jpg",
+    "math_meme_2272.jpg",
+    "math_meme_229.jpg",
+    "math_meme_2293.jpg",
+    "math_meme_2294.jpg",
+    "math_meme_2326.jpg",
+    "math_meme_234.jpg",
+    "math_meme_2346.jpg",
+    "math_meme_2348.jpg",
+    "math_meme_2356.jpg",
+    "math_meme_2362.jpg",
+    "math_meme_2367.jpg",
+    "math_meme_237.jpg",
+    "math_meme_2370.jpg",
+    "math_meme_2372.jpg",
+    "math_meme_2377.jpg",
+    "math_meme_2389.jpg",
+    "math_meme_2395.jpg",
+    "math_meme_2397.jpg",
+    "math_meme_2419.jpg",
+    "math_meme_2420.jpg",
+    "math_meme_2424.jpg",
+    "math_meme_2427.jpg",
+    "math_meme_2439.jpg",
+    "math_meme_2446.jpg",
+    "math_meme_2456.jpg",
+    "math_meme_2457.jpg",
+    "math_meme_246.jpg",
+    "math_meme_2462.jpg",
+    "math_meme_2465.jpg",
+    "math_meme_247.jpg",
+    "math_meme_2475.jpg",
+    "math_meme_2477.jpg",
+    "math_meme_2478.jpg",
+    "math_meme_2487.jpg",
+    "math_meme_2498.jpg",
+    "math_meme_2506.jpg",
+    "math_meme_2507.jpg",
+    "math_meme_2510.jpg",
+    "math_meme_2523.jpg",
+    "math_meme_2537.jpg",
+    "math_meme_2551.jpg",
+    "math_meme_2556.jpg",
+    "math_meme_2564.jpg",
+    "math_meme_2567.jpg",
+    "math_meme_2568.jpg",
+    "math_meme_2573.jpg",
+    "math_meme_2581.jpg",
+    "math_meme_2587.jpg",
+    "math_meme_2593.jpg",
+    "math_meme_2602.jpg",
+    "math_meme_2606.jpg",
+    "math_meme_2611.jpg",
+    "math_meme_2616.jpg",
+    "math_meme_2634.jpg",
+    "math_meme_2637.jpg",
+    "math_meme_2668.jpg",
+    "math_meme_2671.jpg",
+    "math_meme_2678.jpg",
+    "math_meme_2682.jpg",
+    "math_meme_2688.jpg",
+    "math_meme_269.jpg",
+    "math_meme_2693.jpg",
+    "math_meme_2694.jpg",
+    "math_meme_2696.jpg",
+    "math_meme_2704.jpg",
+    "math_meme_2707.jpg",
+    "math_meme_2715.jpg",
+    "math_meme_2758.jpg",
+    "math_meme_2763.jpg",
+    "math_meme_2770.jpg",
+    "math_meme_2774.jpg",
+    "math_meme_2786.jpg",
+    "math_meme_2792.jpg",
+    "math_meme_2797.jpg",
+    "math_meme_2798.jpg",
+    "math_meme_2803.jpg",
+    "math_meme_2825.jpg",
+    "math_meme_2829.jpg",
+    "math_meme_2832.jpg",
+    "math_meme_2836.jpg",
+    "math_meme_285.jpg",
+    "math_meme_2852.jpg",
+    "math_meme_2856.jpg",
+    "math_meme_2857.jpg",
+    "math_meme_2861.jpg",
+    "math_meme_2875.jpg",
+    "math_meme_2878.jpg",
+    "math_meme_288.jpg",
+    "math_meme_2888.jpg",
+    "math_meme_2897.jpg",
+    "math_meme_2909.jpg",
+    "math_meme_2911.jpg",
+    "math_meme_2913.jpg",
+    "math_meme_2924.jpg",
+    "math_meme_2928.jpg",
+    "math_meme_2933.jpg",
+    "math_meme_2939.jpg",
+    "math_meme_2946.jpg",
+    "math_meme_2953.jpg",
+    "math_meme_2962.jpg",
+    "math_meme_2968.jpg",
+    "math_meme_2976.jpg",
+    "math_meme_2984.jpg",
+    "math_meme_2996.jpg",
+    "math_meme_3007.jpg",
+    "math_meme_3010.jpg",
+    "math_meme_3022.jpg",
+    "math_meme_3024.jpg",
+    "math_meme_3034.jpg",
+    "math_meme_3035.jpg",
+    "math_meme_3040.jpg",
+    "math_meme_3042.jpg",
+    "math_meme_3052.jpg",
+    "math_meme_3053.jpg",
+    "math_meme_3056.jpg",
+    "math_meme_3057.jpg",
+    "math_meme_3061.jpg",
+    "math_meme_3070.jpg",
+    "math_meme_3080.jpg",
+    "math_meme_3100.jpg",
+    "math_meme_3104.jpg",
+    "math_meme_3107.jpg",
+    "math_meme_3111.jpg",
+    "math_meme_3112.jpg",
+    "math_meme_312.jpg",
+    "math_meme_3122.jpg",
+    "math_meme_3128.jpg",
+    "math_meme_3134.jpg",
+    "math_meme_3141.jpg",
+    "math_meme_3170.jpg",
+    "math_meme_3172.jpg",
+    "math_meme_3179.jpg",
+    "math_meme_3182.jpg",
+    "math_meme_3186.jpg",
+    "math_meme_3192.jpg",
+    "math_meme_3193.jpg",
+    "math_meme_32.jpg",
+    "math_meme_3204.jpg",
+    "math_meme_3219.jpg",
+    "math_meme_3238.jpg",
+    "math_meme_3241.jpg",
+    "math_meme_3248.jpg",
+    "math_meme_3249.jpg",
+    "math_meme_3250.jpg",
+    "math_meme_3251.jpg",
+    "math_meme_3257.jpg",
+    "math_meme_3263.jpg",
+    "math_meme_3265.jpg",
+    "math_meme_3269.jpg",
+    "math_meme_327.jpg",
+    "math_meme_3273.jpg",
+    "math_meme_3287.jpg",
+    "math_meme_3288.jpg",
+    "math_meme_330.jpg",
+    "math_meme_3302.jpg",
+    "math_meme_3315.jpg",
+    "math_meme_3317.jpg",
+    "math_meme_3320.jpg",
+    "math_meme_3324.jpg",
+    "math_meme_3325.jpg",
+    "math_meme_3327.jpg",
+    "math_meme_3335.jpg",
+    "math_meme_3342.jpg",
+    "math_meme_3343.jpg",
+    "math_meme_3354.jpg",
+    "math_meme_3359.jpg",
+    "math_meme_3366.jpg",
+    "math_meme_3377.jpg",
+    "math_meme_3383.jpg",
+    "math_meme_3385.jpg",
+    "math_meme_3388.jpg",
+    "math_meme_3391.jpg",
+    "math_meme_3393.jpg",
+    "math_meme_341.jpg",
+    "math_meme_3420.jpg",
+    "math_meme_3422.jpg",
+    "math_meme_3429.jpg",
+    "math_meme_343.jpg",
+    "math_meme_3437.jpg",
+    "math_meme_3441.jpg",
+    "math_meme_3447.jpg",
+    "math_meme_3448.jpg",
+    "math_meme_3474.jpg",
+    "math_meme_3475.jpg",
+    "math_meme_3495.jpg",
+    "math_meme_3498.jpg",
+    "math_meme_3529.jpg",
+    "math_meme_354.jpg",
+    "math_meme_3540.jpg",
+    "math_meme_3558.jpg",
+    "math_meme_3561.jpg",
+    "math_meme_3562.jpg",
+    "math_meme_3568.jpg",
+    "math_meme_3585.jpg",
+    "math_meme_3586.jpg",
+    "math_meme_3589.jpg",
+    "math_meme_3592.jpg",
+    "math_meme_3605.jpg",
+    "math_meme_3628.jpg",
+    "math_meme_363.jpg",
+    "math_meme_364.jpg",
+    "math_meme_3640.jpg",
+    "math_meme_3650.jpg",
+    "math_meme_3653.jpg",
+    "math_meme_3655.jpg",
+    "math_meme_3656.jpg",
+    "math_meme_3661.jpg",
+    "math_meme_3670.jpg",
+    "math_meme_3671.jpg",
+    "math_meme_3677.jpg",
+    "math_meme_3679.jpg",
+    "math_meme_3683.jpg",
+    "math_meme_3691.jpg",
+    "math_meme_3692.jpg",
+    "math_meme_3700.jpg",
+    "math_meme_3710.jpg",
+    "math_meme_3725.jpg",
+    "math_meme_3739.jpg",
+    "math_meme_375.jpg",
+    "math_meme_3777.jpg",
+    "math_meme_3794.jpg",
+    "math_meme_3796.jpg",
+    "math_meme_38.jpg",
+    "math_meme_380.jpg",
+    "math_meme_3802.jpg",
+    "math_meme_382.jpg",
+    "math_meme_3820.jpg",
+    "math_meme_3824.jpg",
+    "math_meme_3826.jpg",
+    "math_meme_3827.jpg",
+    "math_meme_3830.jpg",
+    "math_meme_3835.jpg",
+    "math_meme_3854.jpg",
+    "math_meme_3856.jpg",
+    "math_meme_3862.jpg",
+    "math_meme_3890.jpg",
+    "math_meme_3893.jpg",
+    "math_meme_3895.jpg",
+    "math_meme_3900.jpg",
+    "math_meme_3904.jpg",
+    "math_meme_3912.jpg",
+    "math_meme_3927.jpg",
+    "math_meme_3928.jpg",
+    "math_meme_3931.jpg",
+    "math_meme_3932.jpg",
+    "math_meme_3935.jpg",
+    "math_meme_3938.jpg",
+    "math_meme_394.jpg",
+    "math_meme_3947.jpg",
+    "math_meme_3949.jpg",
+    "math_meme_3955.jpg",
+    "math_meme_3956.jpg",
+    "math_meme_3969.jpg",
+    "math_meme_4002.jpg",
+    "math_meme_4006.jpg",
+    "math_meme_4020.jpg",
+    "math_meme_4044.jpg",
+    "math_meme_4059.jpg",
+    "math_meme_4066.jpg",
+    "math_meme_4092.jpg",
+    "math_meme_4094.jpg",
+    "math_meme_4102.jpg",
+    "math_meme_4105.jpg",
+    "math_meme_4106.jpg",
+    "math_meme_4109.jpg",
+    "math_meme_4115.jpg",
+    "math_meme_4118.jpg",
+    "math_meme_4122.jpg",
+    "math_meme_4131.jpg",
+    "math_meme_4138.jpg",
+    "math_meme_4147.jpg",
+    "math_meme_4153.jpg",
+    "math_meme_4154.jpg",
+    "math_meme_4159.jpg",
+    "math_meme_4165.jpg",
+    "math_meme_4172.jpg",
+    "math_meme_4173.jpg",
+    "math_meme_4175.jpg",
+    "math_meme_418.jpg",
+    "math_meme_4186.jpg",
+    "math_meme_4204.jpg",
+    "math_meme_4209.jpg",
+    "math_meme_4219.jpg",
+    "math_meme_4221.jpg",
+    "math_meme_4224.jpg",
+    "math_meme_4229.jpg",
+    "math_meme_4230.jpg",
+    "math_meme_4242.jpg",
+    "math_meme_4259.jpg",
+    "math_meme_4261.jpg",
+    "math_meme_4269.jpg",
+    "math_meme_4275.jpg",
+    "math_meme_4282.jpg",
+    "math_meme_4287.jpg",
+    "math_meme_4300.jpg",
+    "math_meme_4305.jpg",
+    "math_meme_4307.jpg",
+    "math_meme_4308.jpg",
+    "math_meme_4315.jpg",
+    "math_meme_432.jpg",
+    "math_meme_4321.jpg",
+    "math_meme_4322.jpg",
+    "math_meme_433.jpg",
+    "math_meme_435.jpg",
+    "math_meme_4364.jpg",
+    "math_meme_4366.jpg",
+    "math_meme_4372.jpg",
+    "math_meme_4408.jpg",
+    "math_meme_4419.jpg",
+    "math_meme_4428.jpg",
+    "math_meme_4430.jpg",
+    "math_meme_4434.jpg",
+    "math_meme_4437.jpg",
+    "math_meme_4439.jpg",
+    "math_meme_4442.jpg",
+    "math_meme_4445.jpg",
+    "math_meme_4452.jpg",
+    "math_meme_4457.jpg",
+    "math_meme_4459.jpg",
+    "math_meme_4463.jpg",
+    "math_meme_4465.jpg",
+    "math_meme_4471.jpg",
+    "math_meme_4477.jpg",
+    "math_meme_4480.jpg",
+    "math_meme_4494.jpg",
+    "math_meme_4497.jpg",
+    "math_meme_4503.jpg",
+    "math_meme_4504.jpg",
+    "math_meme_4512.jpg",
+    "math_meme_4516.jpg",
+    "math_meme_4521.jpg",
+    "math_meme_4522.jpg",
+    "math_meme_4526.jpg",
+    "math_meme_4531.jpg",
+    "math_meme_4539.jpg",
+    "math_meme_4547.jpg",
+    "math_meme_4550.jpg",
+    "math_meme_456.jpg",
+    "math_meme_4562.jpg",
+    "math_meme_4576.jpg",
+    "math_meme_4579.jpg",
+    "math_meme_4583.jpg",
+    "math_meme_4587.jpg",
+    "math_meme_459.jpg",
+    "math_meme_4591.jpg",
+    "math_meme_4593.jpg",
+    "math_meme_4596.jpg",
+    "math_meme_4598.jpg",
+    "math_meme_4604.jpg",
+    "math_meme_4605.jpg",
+    "math_meme_4606.jpg",
+    "math_meme_4625.jpg",
+    "math_meme_4641.jpg",
+    "math_meme_4644.jpg",
+    "math_meme_4649.jpg",
+    "math_meme_4650.jpg",
+    "math_meme_4655.jpg",
+    "math_meme_4661.jpg",
+    "math_meme_4669.jpg",
+    "math_meme_4672.jpg",
+    "math_meme_4675.jpg",
+    "math_meme_4676.jpg",
+    "math_meme_4679.jpg",
+    "math_meme_4682.jpg",
+    "math_meme_4683.jpg",
+    "math_meme_4688.jpg",
+    "math_meme_4699.jpg",
+    "math_meme_4701.jpg",
+    "math_meme_4702.jpg",
+    "math_meme_4710.jpg",
+    "math_meme_4712.jpg",
+    "math_meme_4715.jpg",
+    "math_meme_4717.jpg",
+    "math_meme_4718.jpg",
+    "math_meme_4721.jpg",
+    "math_meme_4730.jpg",
+    "math_meme_4740.jpg",
+    "math_meme_4749.jpg",
+    "math_meme_4753.jpg",
+    "math_meme_4754.jpg",
+    "math_meme_4760.jpg",
+    "math_meme_4763.jpg",
+    "math_meme_4774.jpg",
+    "math_meme_4790.jpg",
+    "math_meme_4804.jpg",
+    "math_meme_4817.jpg",
+    "math_meme_4824.jpg",
+    "math_meme_4831.jpg",
+    "math_meme_4840.jpg",
+    "math_meme_4847.jpg",
+    "math_meme_4855.jpg",
+    "math_meme_4858.jpg",
+    "math_meme_488.jpg",
+    "math_meme_4895.jpg",
+    "math_meme_4896.jpg",
+    "math_meme_4897.jpg",
+    "math_meme_4898.jpg",
+    "math_meme_4899.jpg",
+    "math_meme_4900.jpg",
+    "math_meme_4908.jpg",
+    "math_meme_4911.jpg",
+    "math_meme_4912.jpg",
+    "math_meme_492.jpg",
+    "math_meme_4928.jpg",
+    "math_meme_4932.jpg",
+    "math_meme_4933.jpg",
+    "math_meme_4935.jpg",
+    "math_meme_4939.jpg",
+    "math_meme_4952.jpg",
+    "math_meme_497.jpg",
+    "math_meme_4976.jpg",
+    "math_meme_4979.jpg",
+    "math_meme_4990.jpg",
+    "math_meme_5000.jpg",
+    "math_meme_5007.jpg",
+    "math_meme_5009.jpg",
+    "math_meme_5010.jpg",
+    "math_meme_5013.jpg",
+    "math_meme_5017.jpg",
+    "math_meme_5019.jpg",
+    "math_meme_5022.jpg",
+    "math_meme_5041.jpg",
+    "math_meme_5043.jpg",
+    "math_meme_5049.jpg",
+    "math_meme_5050.jpg",
+    "math_meme_5063.jpg",
+    "math_meme_5069.jpg",
+    "math_meme_5072.jpg",
+    "math_meme_5083.jpg",
+    "math_meme_5084.jpg",
+    "math_meme_5092.jpg",
+    "math_meme_5094.jpg",
+    "math_meme_5098.jpg",
+    "math_meme_5100.jpg",
+    "math_meme_5104.jpg",
+    "math_meme_5107.jpg",
+    "math_meme_512.jpg",
+    "math_meme_5137.jpg",
+    "math_meme_5145.jpg",
+    "math_meme_515.jpg",
+    "math_meme_5166.jpg",
+    "math_meme_5171.jpg",
+    "math_meme_518.jpg",
+    "math_meme_5183.jpg",
+    "math_meme_5185.jpg",
+    "math_meme_5188.jpg",
+    "math_meme_5197.jpg",
+    "math_meme_5199.jpg",
+    "math_meme_5200.jpg",
+    "math_meme_5208.jpg",
+    "math_meme_5225.jpg",
+    "math_meme_5242.jpg",
+    "math_meme_5245.jpg",
+    "math_meme_5250.jpg",
+    "math_meme_5253.jpg",
+    "math_meme_5254.jpg",
+    "math_meme_526.jpg",
+    "math_meme_5263.jpg",
+    "math_meme_5266.jpg",
+    "math_meme_529.jpg",
+    "math_meme_5290.jpg",
+    "math_meme_5299.jpg",
+    "math_meme_5302.jpg",
+    "math_meme_5318.jpg",
+    "math_meme_5320.jpg",
+    "math_meme_5322.jpg",
+    "math_meme_5327.jpg",
+    "math_meme_5343.jpg",
+    "math_meme_5347.jpg",
+    "math_meme_5349.jpg",
+    "math_meme_5354.jpg",
+    "math_meme_5358.jpg",
+    "math_meme_5363.jpg",
+    "math_meme_5372.jpg",
+    "math_meme_538.jpg",
+    "math_meme_5381.jpg",
+    "math_meme_5396.jpg",
+    "math_meme_5398.jpg",
+    "math_meme_540.jpg",
+    "math_meme_5410.jpg",
+    "math_meme_5419.jpg",
+    "math_meme_5432.jpg",
+    "math_meme_5437.jpg",
+    "math_meme_544.jpg",
+    "math_meme_5442.jpg",
+    "math_meme_545.jpg",
+    "math_meme_5451.jpg",
+    "math_meme_5460.jpg",
+    "math_meme_5465.jpg",
+    "math_meme_5483.jpg",
+    "math_meme_5499.jpg",
+    "math_meme_550.jpg",
+    "math_meme_5514.jpg",
+    "math_meme_5515.jpg",
+    "math_meme_5516.jpg",
+    "math_meme_553.jpg",
+    "math_meme_5530.jpg",
+    "math_meme_5532.jpg",
+    "math_meme_5540.jpg",
+    "math_meme_555.jpg",
+    "math_meme_5559.jpg",
+    "math_meme_5564.jpg",
+    "math_meme_5568.jpg",
+    "math_meme_557.jpg",
+    "math_meme_5570.jpg",
+    "math_meme_5578.jpg",
+    "math_meme_5590.jpg",
+    "math_meme_5592.jpg",
+    "math_meme_5596.jpg",
+    "math_meme_5603.jpg",
+    "math_meme_5604.jpg",
+    "math_meme_562.jpg",
+    "math_meme_5624.jpg",
+    "math_meme_5630.jpg",
+    "math_meme_5632.jpg",
+    "math_meme_5633.jpg",
+    "math_meme_5647.jpg",
+    "math_meme_5648.jpg",
+    "math_meme_5660.jpg",
+    "math_meme_5670.jpg",
+    "math_meme_5674.jpg",
+    "math_meme_5688.jpg",
+    "math_meme_5695.jpg",
+    "math_meme_5703.jpg",
+    "math_meme_5708.jpg",
+    "math_meme_5731.jpg",
+    "math_meme_5736.jpg",
+    "math_meme_5740.jpg",
+    "math_meme_5748.jpg",
+    "math_meme_5753.jpg",
+    "math_meme_577.jpg",
+    "math_meme_5778.jpg",
+    "math_meme_5785.jpg",
+    "math_meme_5789.jpg",
+    "math_meme_5790.jpg",
+    "math_meme_5805.jpg",
+    "math_meme_5812.jpg",
+    "math_meme_5815.jpg",
+    "math_meme_5829.jpg",
+    "math_meme_5830.jpg",
+    "math_meme_5836.jpg",
+    "math_meme_5839.jpg",
+    "math_meme_5856.jpg",
+    "math_meme_5857.jpg",
+    "math_meme_5859.jpg",
+    "math_meme_5864.jpg",
+    "math_meme_5868.jpg",
+    "math_meme_5873.jpg",
+    "math_meme_5875.jpg",
+    "math_meme_5879.jpg",
+    "math_meme_5890.jpg",
+    "math_meme_5894.jpg",
+    "math_meme_5898.jpg",
+    "math_meme_5899.jpg",
+    "math_meme_5906.jpg",
+    "math_meme_591.jpg",
+    "math_meme_5910.jpg",
+    "math_meme_5913.jpg",
+    "math_meme_593.jpg",
+    "math_meme_5938.jpg",
+    "math_meme_5952.jpg",
+    "math_meme_5954.jpg",
+    "math_meme_5956.jpg",
+    "math_meme_5959.jpg",
+    "math_meme_5963.jpg",
+    "math_meme_5972.jpg",
+    "math_meme_5974.jpg",
+    "math_meme_5981.jpg",
+    "math_meme_5985.jpg",
+    "math_meme_5988.jpg",
+    "math_meme_5990.jpg",
+    "math_meme_5994.jpg",
+    "math_meme_5995.jpg",
+    "math_meme_6.jpg",
+    "math_meme_6005.jpg",
+    "math_meme_6006.jpg",
+    "math_meme_6010.jpg",
+    "math_meme_6011.jpg",
+    "math_meme_6013.jpg",
+    "math_meme_6019.jpg",
+    "math_meme_6026.jpg",
+    "math_meme_6033.jpg",
+    "math_meme_6050.jpg",
+    "math_meme_6064.jpg",
+    "math_meme_6068.jpg",
+    "math_meme_6075.jpg",
+    "math_meme_608.jpg",
+    "math_meme_6084.jpg",
+    "math_meme_6085.jpg",
+    "math_meme_6088.jpg",
+    "math_meme_6118.jpg",
+    "math_meme_6147.jpg",
+    "math_meme_6155.jpg",
+    "math_meme_6171.jpg",
+    "math_meme_6172.jpg",
+    "math_meme_6173.jpg",
+    "math_meme_6179.jpg",
+    "math_meme_6180.jpg",
+    "math_meme_6182.jpg",
+    "math_meme_6183.jpg",
+    "math_meme_6185.jpg",
+    "math_meme_6190.jpg",
+    "math_meme_6194.jpg",
+    "math_meme_6217.jpg",
+    "math_meme_6219.jpg",
+    "math_meme_622.jpg",
+    "math_meme_6227.jpg",
+    "math_meme_6256.jpg",
+    "math_meme_6259.jpg",
+    "math_meme_6260.jpg",
+    "math_meme_6271.jpg",
+    "math_meme_6278.jpg",
+    "math_meme_6284.jpg",
+    "math_meme_6311.jpg",
+    "math_meme_6312.jpg",
+    "math_meme_6313.jpg",
+    "math_meme_6316.jpg",
+    "math_meme_6325.jpg",
+    "math_meme_6328.jpg",
+    "math_meme_633.jpg",
+    "math_meme_6330.jpg",
+    "math_meme_6332.jpg",
+    "math_meme_6333.jpg",
+    "math_meme_6335.jpg",
+    "math_meme_6336.jpg",
+    "math_meme_6341.jpg",
+    "math_meme_6342.jpg",
+    "math_meme_6343.jpg",
+    "math_meme_6348.jpg",
+    "math_meme_6352.jpg",
+    "math_meme_6359.jpg",
+    "math_meme_6361.jpg",
+    "math_meme_6366.jpg",
+    "math_meme_6367.jpg",
+    "math_meme_6372.jpg",
+    "math_meme_6375.jpg",
+    "math_meme_6397.jpg",
+    "math_meme_6411.jpg",
+    "math_meme_6421.jpg",
+    "math_meme_643.jpg",
+    "math_meme_6432.jpg",
+    "math_meme_6434.jpg",
+    "math_meme_6435.jpg",
+    "math_meme_644.jpg",
+    "math_meme_646.jpg",
+    "math_meme_6465.jpg",
+    "math_meme_6466.jpg",
+    "math_meme_6490.jpg",
+    "math_meme_6493.jpg",
+    "math_meme_650.jpg",
+    "math_meme_6514.jpg",
+    "math_meme_6522.jpg",
+    "math_meme_6523.jpg",
+    "math_meme_653.jpg",
+    "math_meme_6542.jpg",
+    "math_meme_655.jpg",
+    "math_meme_6577.jpg",
+    "math_meme_6584.jpg",
+    "math_meme_6598.jpg",
+    "math_meme_660.jpg",
+    "math_meme_6601.jpg",
+    "math_meme_6604.jpg",
+    "math_meme_6611.jpg",
+    "math_meme_6613.jpg",
+    "math_meme_6621.jpg",
+    "math_meme_6627.jpg",
+    "math_meme_6630.jpg",
+    "math_meme_6640.jpg",
+    "math_meme_6642.jpg",
+    "math_meme_6643.jpg",
+    "math_meme_6651.jpg",
+    "math_meme_6658.jpg",
+    "math_meme_6665.jpg",
+    "math_meme_6668.jpg",
+    "math_meme_667.jpg",
+    "math_meme_6676.jpg",
+    "math_meme_6689.jpg",
+    "math_meme_669.jpg",
+    "math_meme_6696.jpg",
+    "math_meme_6697.jpg",
+    "math_meme_670.jpg",
+    "math_meme_6701.jpg",
+    "math_meme_6706.jpg",
+    "math_meme_6708.jpg",
+    "math_meme_6726.jpg",
+    "math_meme_673.jpg",
+    "math_meme_6739.jpg",
+    "math_meme_6746.jpg",
+    "math_meme_6752.jpg",
+    "math_meme_6768.jpg",
+    "math_meme_6775.jpg",
+    "math_meme_6805.jpg",
+    "math_meme_6823.jpg",
+    "math_meme_683.jpg",
+    "math_meme_6831.jpg",
+    "math_meme_6841.jpg",
+    "math_meme_6844.jpg",
+    "math_meme_6850.jpg",
+    "math_meme_6857.jpg",
+    "math_meme_6865.jpg",
+    "math_meme_6867.jpg",
+    "math_meme_6868.jpg",
+    "math_meme_6870.jpg",
+    "math_meme_6871.jpg",
+    "math_meme_6875.jpg",
+    "math_meme_6889.jpg",
+    "math_meme_689.jpg",
+    "math_meme_690.jpg",
+    "math_meme_6900.jpg",
+    "math_meme_6904.jpg",
+    "math_meme_6909.jpg",
+    "math_meme_6910.jpg",
+    "math_meme_6918.jpg",
+    "math_meme_6930.jpg",
+    "math_meme_6958.jpg",
+    "math_meme_696.jpg",
+    "math_meme_6969.jpg",
+    "math_meme_6984.jpg",
+    "math_meme_6986.jpg",
+    "math_meme_6989.jpg",
+    "math_meme_7005.jpg",
+    "math_meme_7009.jpg",
+    "math_meme_7010.jpg",
+    "math_meme_7016.jpg",
+    "math_meme_7017.jpg",
+    "math_meme_7022.jpg",
+    "math_meme_7032.jpg",
+    "math_meme_7040.jpg",
+    "math_meme_7052.jpg",
+    "math_meme_7053.jpg",
+    "math_meme_7057.jpg",
+    "math_meme_7065.jpg",
+    "math_meme_7075.jpg",
+    "math_meme_7106.jpg",
+    "math_meme_7112.jpg",
+    "math_meme_7121.jpg",
+    "math_meme_7126.jpg",
+    "math_meme_7129.jpg",
+    "math_meme_7131.jpg",
+    "math_meme_7138.jpg",
+    "math_meme_7154.jpg",
+    "math_meme_7169.jpg",
+    "math_meme_7174.jpg",
+    "math_meme_7177.jpg",
+    "math_meme_7181.jpg",
+    "math_meme_7186.jpg",
+    "math_meme_7190.jpg",
+    "math_meme_7195.jpg",
+    "math_meme_7197.jpg",
+    "math_meme_7202.jpg",
+    "math_meme_7207.jpg",
+    "math_meme_7209.jpg",
+    "math_meme_7210.jpg",
+    "math_meme_7216.jpg",
+    "math_meme_7227.jpg",
+    "math_meme_7231.jpg",
+    "math_meme_7232.jpg",
+    "math_meme_7234.jpg",
+    "math_meme_7241.jpg",
+    "math_meme_7248.jpg",
+    "math_meme_7251.jpg",
+    "math_meme_7255.jpg",
+    "math_meme_7264.jpg",
+    "math_meme_727.jpg",
+    "math_meme_7279.jpg",
+    "math_meme_7281.jpg",
+    "math_meme_7288.jpg",
+    "math_meme_7289.jpg",
+    "math_meme_7312.jpg",
+    "math_meme_7315.jpg",
+    "math_meme_7318.jpg",
+    "math_meme_7324.jpg",
+    "math_meme_7332.jpg",
+    "math_meme_7334.jpg",
+    "math_meme_7337.jpg",
+    "math_meme_7345.jpg",
+    "math_meme_7346.jpg",
+    "math_meme_7351.jpg",
+    "math_meme_7366.jpg",
+    "math_meme_7375.jpg",
+    "math_meme_7388.jpg",
+    "math_meme_7395.jpg",
+    "math_meme_7402.jpg",
+    "math_meme_7406.jpg",
+    "math_meme_7409.jpg",
+    "math_meme_742.jpg",
+    "math_meme_7421.jpg",
+    "math_meme_7422.jpg",
+    "math_meme_7425.jpg",
+    "math_meme_7428.jpg",
+    "math_meme_743.jpg",
+    "math_meme_7439.jpg",
+    "math_meme_7446.jpg",
+    "math_meme_7449.jpg",
+    "math_meme_7450.jpg",
+    "math_meme_7455.jpg",
+    "math_meme_7456.jpg",
+    "math_meme_7475.jpg",
+    "math_meme_7478.jpg",
+    "math_meme_7480.jpg",
+    "math_meme_7481.jpg",
+    "math_meme_7488.jpg",
+    "math_meme_7490.jpg",
+    "math_meme_7492.jpg",
+    "math_meme_7509.jpg",
+    "math_meme_7516.jpg",
+    "math_meme_7521.jpg",
+    "math_meme_7523.jpg",
+    "math_meme_7529.jpg",
+    "math_meme_7533.jpg",
+    "math_meme_7536.jpg",
+    "math_meme_7540.jpg",
+    "math_meme_7545.jpg",
+    "math_meme_7552.jpg",
+    "math_meme_7559.jpg",
+    "math_meme_7570.jpg",
+    "math_meme_7580.jpg",
+    "math_meme_7589.jpg",
+    "math_meme_7603.jpg",
+    "math_meme_761.jpg",
+    "math_meme_7614.jpg",
+    "math_meme_7615.jpg",
+    "math_meme_7620.jpg",
+    "math_meme_7621.jpg",
+    "math_meme_763.jpg",
+    "math_meme_7631.jpg",
+    "math_meme_7639.jpg",
+    "math_meme_7642.jpg",
+    "math_meme_7654.jpg",
+    "math_meme_7660.jpg",
+    "math_meme_7661.jpg",
+    "math_meme_7681.jpg",
+    "math_meme_7683.jpg",
+    "math_meme_7685.jpg",
+    "math_meme_7686.jpg",
+    "math_meme_7687.jpg",
+    "math_meme_7690.jpg",
+    "math_meme_770.jpg",
+    "math_meme_7700.jpg",
+    "math_meme_7701.jpg",
+    "math_meme_771.jpg",
+    "math_meme_7726.jpg",
+    "math_meme_7731.jpg",
+    "math_meme_7733.jpg",
+    "math_meme_7736.jpg",
+    "math_meme_7738.jpg",
+    "math_meme_7744.jpg",
+    "math_meme_7761.jpg",
+    "math_meme_7770.jpg",
+    "math_meme_7772.jpg",
+    "math_meme_7780.jpg",
+    "math_meme_7783.jpg",
+    "math_meme_7796.jpg",
+    "math_meme_7803.jpg",
+    "math_meme_7811.jpg",
+    "math_meme_7837.jpg",
+    "math_meme_7841.jpg",
+    "math_meme_7844.jpg",
+    "math_meme_7846.jpg",
+    "math_meme_7852.jpg",
+    "math_meme_7853.jpg",
+    "math_meme_7856.jpg",
+    "math_meme_7865.jpg",
+    "math_meme_7866.jpg",
+    "math_meme_7898.jpg",
+    "math_meme_7907.jpg",
+    "math_meme_7911.jpg",
+    "math_meme_7917.jpg",
+    "math_meme_7918.jpg",
+    "math_meme_7919.jpg",
+    "math_meme_7925.jpg",
+    "math_meme_7928.jpg",
+    "math_meme_7948.jpg",
+    "math_meme_7959.jpg",
+    "math_meme_7962.jpg",
+    "math_meme_7965.jpg",
+    "math_meme_7970.jpg",
+    "math_meme_7974.jpg",
+    "math_meme_7979.jpg",
+    "math_meme_799.jpg",
+    "math_meme_7996.jpg",
+    "math_meme_8000.jpg",
+    "math_meme_8003.jpg",
+    "math_meme_8008.jpg",
+    "math_meme_8015.jpg",
+    "math_meme_8017.jpg",
+    "math_meme_8051.jpg",
+    "math_meme_8054.jpg",
+    "math_meme_8058.jpg",
+    "math_meme_8093.jpg",
+    "math_meme_8105.jpg",
+    "math_meme_811.jpg",
+    "math_meme_8116.jpg",
+    "math_meme_812.jpg",
+    "math_meme_8124.jpg",
+    "math_meme_8125.jpg",
+    "math_meme_8135.jpg",
+    "math_meme_8140.jpg",
+    "math_meme_8142.jpg",
+    "math_meme_8156.jpg",
+    "math_meme_8157.jpg",
+    "math_meme_8161.jpg",
+    "math_meme_8162.jpg",
+    "math_meme_8166.jpg",
+    "math_meme_8170.jpg",
+    "math_meme_8171.jpg",
+    "math_meme_8184.jpg",
+    "math_meme_8185.jpg",
+    "math_meme_82.jpg",
+    "math_meme_820.jpg",
+    "math_meme_8210.jpg",
+    "math_meme_8215.jpg",
+    "math_meme_8223.jpg",
+    "math_meme_8224.jpg",
+    "math_meme_8232.jpg",
+    "math_meme_8233.jpg",
+    "math_meme_8238.jpg",
+    "math_meme_8246.jpg",
+    "math_meme_8270.jpg",
+    "math_meme_8277.jpg",
+    "math_meme_8285.jpg",
+    "math_meme_8288.jpg",
+    "math_meme_83.jpg",
+    "math_meme_8311.jpg",
+    "math_meme_832.jpg",
+    "math_meme_833.jpg",
+    "math_meme_8331.jpg",
+    "math_meme_8333.jpg",
+    "math_meme_8339.jpg",
+    "math_meme_8344.jpg",
+    "math_meme_8346.jpg",
+    "math_meme_8357.jpg",
+    "math_meme_8360.jpg",
+    "math_meme_8366.jpg",
+    "math_meme_8372.jpg",
+    "math_meme_8377.jpg",
+    "math_meme_8388.jpg",
+    "math_meme_8389.jpg",
+    "math_meme_8398.jpg",
+    "math_meme_8401.jpg",
+    "math_meme_841.jpg",
+    "math_meme_8410.jpg",
+    "math_meme_8439.jpg",
+    "math_meme_8447.jpg",
+    "math_meme_845.jpg",
+    "math_meme_8455.jpg",
+    "math_meme_8456.jpg",
+    "math_meme_8473.jpg",
+    "math_meme_8477.jpg",
+    "math_meme_8478.jpg",
+    "math_meme_8481.jpg",
+    "math_meme_8482.jpg",
+    "math_meme_8484.jpg",
+    "math_meme_8490.jpg",
+    "math_meme_8494.jpg",
+    "math_meme_85.jpg",
+    "math_meme_8509.jpg",
+    "math_meme_8515.jpg",
+    "math_meme_8533.jpg",
+    "math_meme_8550.jpg",
+    "math_meme_8563.jpg",
+    "math_meme_8565.jpg",
+    "math_meme_8577.jpg",
+    "math_meme_8584.jpg",
+    "math_meme_8597.jpg",
+    "math_meme_8602.jpg",
+    "math_meme_8613.jpg",
+    "math_meme_8627.jpg",
+    "math_meme_8629.jpg",
+    "math_meme_8632.jpg",
+    "math_meme_8633.jpg",
+    "math_meme_8640.jpg",
+    "math_meme_8657.jpg",
+    "math_meme_8662.jpg",
+    "math_meme_8682.jpg",
+    "math_meme_869.jpg",
+    "math_meme_8704.jpg",
+    "math_meme_8730.jpg",
+    "math_meme_8731.jpg",
+    "math_meme_8735.jpg",
+    "math_meme_875.jpg",
+    "math_meme_8751.jpg",
+    "math_meme_8753.jpg",
+    "math_meme_8766.jpg",
+    "math_meme_8773.jpg",
+    "math_meme_8777.jpg",
+    "math_meme_8788.jpg",
+    "math_meme_8796.jpg",
+    "math_meme_8799.jpg",
+    "math_meme_8806.jpg",
+    "math_meme_8809.jpg",
+    "math_meme_8813.jpg",
+    "math_meme_8818.jpg",
+    "math_meme_8819.jpg",
+    "math_meme_8823.jpg",
+    "math_meme_8824.jpg",
+    "math_meme_8827.jpg",
+    "math_meme_8828.jpg",
+    "math_meme_8831.jpg",
+    "math_meme_8850.jpg",
+    "math_meme_8853.jpg",
+    "math_meme_8871.jpg",
+    "math_meme_8872.jpg",
+    "math_meme_8888.jpg",
+    "math_meme_8890.jpg",
+    "math_meme_8891.jpg",
+    "math_meme_8898.jpg",
+    "math_meme_8902.jpg",
+    "math_meme_8908.jpg",
+    "math_meme_8918.jpg",
+    "math_meme_8923.jpg",
+    "math_meme_8931.jpg",
+    "math_meme_8935.jpg",
+    "math_meme_8938.jpg",
+    "math_meme_8947.jpg",
+    "math_meme_895.jpg",
+    "math_meme_8959.jpg",
+    "math_meme_8960.jpg",
+    "math_meme_8967.jpg",
+    "math_meme_8969.jpg",
+    "math_meme_8980.jpg",
+    "math_meme_8985.jpg",
+    "math_meme_8991.jpg",
+    "math_meme_8998.jpg",
+    "math_meme_9008.jpg",
+    "math_meme_9013.jpg",
+    "math_meme_9025.jpg",
+    "math_meme_9030.jpg",
+    "math_meme_9034.jpg",
+    "math_meme_9037.jpg",
+    "math_meme_9046.jpg",
+    "math_meme_9047.jpg",
+    "math_meme_9048.jpg",
+    "math_meme_9052.jpg",
+    "math_meme_9055.jpg",
+    "math_meme_9069.jpg",
+    "math_meme_9071.jpg",
+    "math_meme_9082.jpg",
+    "math_meme_9096.jpg",
+    "math_meme_9106.jpg",
+    "math_meme_911.jpg",
+    "math_meme_9110.jpg",
+    "math_meme_9111.jpg",
+    "math_meme_9114.jpg",
+    "math_meme_9117.jpg",
+    "math_meme_9123.jpg",
+    "math_meme_9128.jpg",
+    "math_meme_913.jpg",
+    "math_meme_9133.jpg",
+    "math_meme_9134.jpg",
+    "math_meme_9135.jpg",
+    "math_meme_9136.jpg",
+    "math_meme_9139.jpg",
+    "math_meme_9142.jpg",
+    "math_meme_9149.jpg",
+    "math_meme_9152.jpg",
+    "math_meme_9153.jpg",
+    "math_meme_9155.jpg",
+    "math_meme_9157.jpg",
+    "math_meme_9163.jpg",
+    "math_meme_9169.jpg",
+    "math_meme_9170.jpg",
+    "math_meme_9171.jpg",
+    "math_meme_9173.jpg",
+    "math_meme_9176.jpg",
+    "math_meme_9182.jpg",
+    "math_meme_9190.jpg",
+    "math_meme_9191.jpg",
+    "math_meme_9194.jpg",
+    "math_meme_9208.jpg",
+    "math_meme_9209.jpg",
+    "math_meme_9214.jpg",
+    "math_meme_9222.jpg",
+    "math_meme_9224.jpg",
+    "math_meme_9227.jpg",
+    "math_meme_9246.jpg",
+    "math_meme_9251.jpg",
+    "math_meme_9262.jpg",
+    "math_meme_9266.jpg",
+    "math_meme_9273.jpg",
+    "math_meme_9274.jpg",
+    "math_meme_9279.jpg",
+    "math_meme_9288.jpg",
+    "math_meme_9295.jpg",
+    "math_meme_9298.jpg",
+    "math_meme_930.jpg",
+    "math_meme_9300.jpg",
+    "math_meme_9311.jpg",
+    "math_meme_9313.jpg",
+    "math_meme_9315.jpg",
+    "math_meme_9317.jpg",
+    "math_meme_9325.jpg",
+    "math_meme_933.jpg",
+    "math_meme_9330.jpg",
+    "math_meme_9332.jpg",
+    "math_meme_9340.jpg",
+    "math_meme_9361.jpg",
+    "math_meme_9371.jpg",
+    "math_meme_9376.jpg",
+    "math_meme_9386.jpg",
+    "math_meme_9389.jpg",
+    "math_meme_9396.jpg",
+    "math_meme_9399.jpg",
+    "math_meme_9410.jpg",
+    "math_meme_9420.jpg",
+    "math_meme_9430.jpg",
+    "math_meme_9432.jpg",
+    "math_meme_9439.jpg",
+    "math_meme_944.jpg",
+    "math_meme_9455.jpg",
+    "math_meme_9459.jpg",
+    "math_meme_946.jpg",
+    "math_meme_9466.jpg",
+    "math_meme_9485.jpg",
+    "math_meme_9492.jpg",
+    "math_meme_9497.jpg",
+    "math_meme_9498.jpg",
+    "math_meme_9502.jpg",
+    "math_meme_9509.jpg",
+    "math_meme_9520.jpg",
+    "math_meme_9528.jpg",
+    "math_meme_9532.jpg",
+    "math_meme_9536.jpg",
+    "math_meme_9538.jpg",
+    "math_meme_9540.jpg",
+    "math_meme_9548.jpg",
+    "math_meme_9553.jpg",
+    "math_meme_9556.jpg",
+    "math_meme_9557.jpg",
+    "math_meme_9558.jpg",
+    "math_meme_9572.jpg",
+    "math_meme_9573.jpg",
+    "math_meme_9576.jpg",
+    "math_meme_9585.jpg",
+    "math_meme_9588.jpg",
+    "math_meme_96.jpg",
+    "math_meme_960.jpg",
+    "math_meme_961.jpg",
+    "math_meme_9615.jpg",
+    "math_meme_9623.jpg",
+    "math_meme_9626.jpg",
+    "math_meme_9637.jpg",
+    "math_meme_9647.jpg",
+    "math_meme_9649.jpg",
+    "math_meme_9651.jpg",
+    "math_meme_9655.jpg",
+    "math_meme_9657.jpg",
+    "math_meme_967.jpg",
+    "math_meme_9673.jpg",
+    "math_meme_9683.jpg",
+    "math_meme_9685.jpg",
+    "math_meme_9686.jpg",
+    "math_meme_9689.jpg",
+    "math_meme_9696.jpg",
+    "math_meme_97.jpg",
+    "math_meme_9701.jpg",
+    "math_meme_9702.jpg",
+    "math_meme_9721.jpg",
+    "math_meme_973.jpg",
+    "math_meme_974.jpg",
+    "math_meme_9746.jpg",
+    "math_meme_976.jpg",
+    "math_meme_9763.jpg",
+    "math_meme_9770.jpg",
+    "math_meme_9771.jpg",
+    "math_meme_9772.jpg",
+    "math_meme_9778.jpg",
+    "math_meme_9783.jpg",
+    "math_meme_9790.jpg",
+    "math_meme_9805.jpg",
+    "math_meme_9825.jpg",
+    "math_meme_9830.jpg",
+    "math_meme_9843.jpg",
+    "math_meme_9859.jpg",
+    "math_meme_9864.jpg",
+    "math_meme_9865.jpg",
+    "math_meme_9867.jpg",
+    "math_meme_9868.jpg",
+    "math_meme_987.jpg",
+    "math_meme_9870.jpg",
+    "math_meme_9872.jpg",
+    "math_meme_9873.jpg",
+    "math_meme_9874.jpg",
+    "math_meme_9881.jpg",
+    "math_meme_9882.jpg",
+    "math_meme_9884.jpg",
+    "math_meme_9896.jpg",
+    "math_meme_9899.jpg",
+    "math_meme_9912.jpg",
+    "math_meme_9933.jpg",
+    "math_meme_9954.jpg",
+    "math_meme_9958.jpg",
+    "math_meme_9960.jpg",
+    "math_meme_9963.jpg",
+    "math_meme_9975.jpg"
+  ],
+  "params": {
+    "seed": 42,
+    "sample": "same deterministic 2000-image sample",
+    "tesseract_psm": 11,
+    "min_df": 3,
+    "max_df": 0.5,
+    "max_features": 3000,
+    "k_grid": [
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "variants": {
+      "baseline": [
+        1,
+        1
+      ],
+      "math_2x": [
+        2,
+        0.5
+      ],
+      "math_3x": [
+        3,
+        0.35
+      ]
+    }
+  },
+  "runs": [
+    {
+      "variant": "baseline",
+      "model": "LDA",
+      "k": 3,
+      "metric": {
+        "heldout_perplexity": 9460.0075558032
+      },
+      "mean_npmi": -0.0948865905938933,
+      "seconds": 6.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 586,
+          "terms": [
+            "proof",
+            "set",
+            "let",
+            "function",
+            "theorem",
+            "prove",
+            "space",
+            "non"
+          ],
+          "npmi": 0.21540270112954993,
+          "reps": [
+            "math_meme_2946.jpg",
+            "math_meme_9273.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 346,
+          "terms": [
+            "good",
+            "new",
+            "solve",
+            "maths",
+            "theorem",
+            "needs",
+            "group",
+            "fucking"
+          ],
+          "npmi": -0.2563992495293799,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_18.jpg",
+            "math_meme_4287.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 451,
+          "terms": [
+            "number",
+            "end",
+            "integral",
+            "eee",
+            "mathematicians",
+            "real",
+            "infinite",
+            "home"
+          ],
+          "npmi": -0.24366322338184992,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_3592.jpg",
+            "math_meme_9209.jpg",
+            "math_meme_9214.jpg",
+            "math_meme_6219.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "NMF",
+      "k": 3,
+      "metric": {
+        "reconstruction_error": 36.517310631215345
+      },
+      "mean_npmi": -0.009089614948872041,
+      "seconds": 0.03,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1064,
+          "terms": [
+            "set",
+            "number",
+            "let",
+            "function",
+            "don",
+            "group",
+            "space",
+            "topology"
+          ],
+          "npmi": 0.1522147259101949,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_2439.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 39,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "want",
+            "mum",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 280,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "right",
+            "trivial"
+          ],
+          "npmi": -0.03818293449107435,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LSA",
+      "k": 3,
+      "metric": {
+        "explained_variance": 0.016851962088340017
+      },
+      "mean_npmi": 0.02665389014194605,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1275,
+          "terms": [
+            "set",
+            "proof",
+            "number",
+            "let",
+            "theorem",
+            "function",
+            "don",
+            "group"
+          ],
+          "npmi": 0.11601711663440041,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_3022.jpg",
+            "math_meme_2156.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 35,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "mum",
+            "want",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 73,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "prove",
+            "trivial"
+          ],
+          "npmi": 0.1052451900571744,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LDA",
+      "k": 4,
+      "metric": {
+        "heldout_perplexity": 15426.823302344399
+      },
+      "mean_npmi": -0.11273923893628865,
+      "seconds": 5.74,
+      "topics": [
+        {
+          "id": 0,
+          "size": 463,
+          "terms": [
+            "proof",
+            "set",
+            "let",
+            "function",
+            "theorem",
+            "space",
+            "non",
+            "true"
+          ],
+          "npmi": 0.20548347002641498,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_6522.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 284,
+          "terms": [
+            "good",
+            "new",
+            "set",
+            "group",
+            "maths",
+            "needs",
+            "solve",
+            "does"
+          ],
+          "npmi": -0.34445420196437265,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_7346.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_7480.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 338,
+          "terms": [
+            "number",
+            "mathematicians",
+            "eee",
+            "don",
+            "sum",
+            "field",
+            "mom",
+            "love"
+          ],
+          "npmi": -0.2839662499013719,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_1401.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 298,
+          "terms": [
+            "number",
+            "integral",
+            "prove",
+            "equation",
+            "work",
+            "real",
+            "wait",
+            "day"
+          ],
+          "npmi": -0.028019973905825026,
+          "reps": [
+            "math_meme_6256.jpg",
+            "math_meme_4721.jpg",
+            "math_meme_18.jpg",
+            "math_meme_9647.jpg",
+            "math_meme_2163.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "NMF",
+      "k": 4,
+      "metric": {
+        "reconstruction_error": 36.40636313153802
+      },
+      "mean_npmi": 0.041956963083335616,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1036,
+          "terms": [
+            "set",
+            "number",
+            "let",
+            "function",
+            "don",
+            "group",
+            "space",
+            "topology"
+          ],
+          "npmi": 0.1522147259101949,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_2439.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_4122.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 39,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "want",
+            "mum",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 275,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "right",
+            "trivial"
+          ],
+          "npmi": -0.03818293449107435,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 33,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "true",
+            "engineer",
+            "ill",
+            "ooo"
+          ],
+          "npmi": 0.1950966971799586,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LSA",
+      "k": 4,
+      "metric": {
+        "explained_variance": 0.02284307112366383
+      },
+      "mean_npmi": 0.0004313526770197626,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1247,
+          "terms": [
+            "set",
+            "proof",
+            "number",
+            "let",
+            "theorem",
+            "function",
+            "don",
+            "group"
+          ],
+          "npmi": 0.11601711663440041,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_3022.jpg",
+            "math_meme_2156.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 35,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "mum",
+            "want",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 73,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "prove",
+            "colorized"
+          ],
+          "npmi": -0.08409512570372321,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 28,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "proof",
+            "theorem",
+            "true",
+            "engineer"
+          ],
+          "npmi": 0.11110405604313851,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LDA",
+      "k": 5,
+      "metric": {
+        "heldout_perplexity": 24904.474992964595
+      },
+      "mean_npmi": -0.0572143080271061,
+      "seconds": 5.56,
+      "topics": [
+        {
+          "id": 0,
+          "size": 356,
+          "terms": [
+            "proof",
+            "set",
+            "let",
+            "theorem",
+            "non",
+            "space",
+            "function",
+            "left"
+          ],
+          "npmi": 0.20384687940959362,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9683.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 244,
+          "terms": [
+            "solve",
+            "maths",
+            "good",
+            "group",
+            "new",
+            "understand",
+            "set",
+            "problems"
+          ],
+          "npmi": -0.24202589848143893,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_6523.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_7480.jpg",
+            "math_meme_9651.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 292,
+          "terms": [
+            "number",
+            "field",
+            "mathematicians",
+            "eee",
+            "set",
+            "algebra",
+            "sum",
+            "infinite"
+          ],
+          "npmi": -0.12378384285430878,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_6343.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 232,
+          "terms": [
+            "prove",
+            "number",
+            "let",
+            "analysis",
+            "proof",
+            "work",
+            "square",
+            "help"
+          ],
+          "npmi": -0.03247014868570541,
+          "reps": [
+            "math_meme_2946.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_4721.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_18.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 259,
+          "terms": [
+            "function",
+            "number",
+            "don",
+            "proof",
+            "home",
+            "real",
+            "mom",
+            "day"
+          ],
+          "npmi": -0.09163852952367095,
+          "reps": [
+            "math_meme_6522.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_5245.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "NMF",
+      "k": 5,
+      "metric": {
+        "reconstruction_error": 36.309374640717564
+      },
+      "mean_npmi": 0.004100866508618711,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 337,
+          "terms": [
+            "set",
+            "let",
+            "function",
+            "space",
+            "group",
+            "category",
+            "continuity",
+            "topology"
+          ],
+          "npmi": 0.1559795415875568,
+          "reps": [
+            "math_meme_2439.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_9553.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 40,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "want",
+            "cos",
+            "mum",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 201,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "right",
+            "trivial"
+          ],
+          "npmi": -0.03818293449107435,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 28,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "true",
+            "engineer",
+            "ill",
+            "ooo"
+          ],
+          "npmi": 0.1950966971799586,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 777,
+          "terms": [
+            "number",
+            "don",
+            "mathematicians",
+            "end",
+            "sum",
+            "prove",
+            "solve",
+            "complex"
+          ],
+          "npmi": -0.15108833546761083,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8938.jpg",
+            "math_meme_4020.jpg",
+            "math_meme_4579.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LSA",
+      "k": 5,
+      "metric": {
+        "explained_variance": 0.028015459517636527
+      },
+      "mean_npmi": -0.03803114212315032,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1031,
+          "terms": [
+            "set",
+            "proof",
+            "number",
+            "let",
+            "theorem",
+            "function",
+            "don",
+            "group"
+          ],
+          "npmi": 0.11601711663440041,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_3022.jpg",
+            "math_meme_2156.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 35,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "mum",
+            "want",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 73,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "prove",
+            "colorized"
+          ],
+          "npmi": -0.08409512570372321,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 26,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "proof",
+            "theorem",
+            "true",
+            "engineer"
+          ],
+          "npmi": 0.11110405604313851,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 218,
+          "terms": [
+            "number",
+            "don",
+            "mathematicians",
+            "sum",
+            "end",
+            "complex",
+            "mohamed",
+            "prove"
+          ],
+          "npmi": -0.19188112132383064,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8215.jpg",
+            "math_meme_8938.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LDA",
+      "k": 6,
+      "metric": {
+        "heldout_perplexity": 38443.041449941025
+      },
+      "mean_npmi": -0.08714350873044857,
+      "seconds": 5.37,
+      "topics": [
+        {
+          "id": 0,
+          "size": 326,
+          "terms": [
+            "proof",
+            "set",
+            "theorem",
+            "let",
+            "function",
+            "left",
+            "topology",
+            "non"
+          ],
+          "npmi": 0.13548913752082806,
+          "reps": [
+            "math_meme_9683.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_4763.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 192,
+          "terms": [
+            "group",
+            "needs",
+            "solve",
+            "set",
+            "theorem",
+            "good",
+            "picture",
+            "maths"
+          ],
+          "npmi": -0.21092111826050555,
+          "reps": [
+            "math_meme_6523.jpg",
+            "math_meme_8171.jpg",
+            "math_meme_7346.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_5197.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 221,
+          "terms": [
+            "number",
+            "mathematicians",
+            "eee",
+            "don",
+            "says",
+            "did",
+            "free",
+            "field"
+          ],
+          "npmi": -0.013142633283263415,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_9649.jpg",
+            "math_meme_6435.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 204,
+          "terms": [
+            "square",
+            "make",
+            "field",
+            "number",
+            "way",
+            "cos",
+            "real",
+            "want"
+          ],
+          "npmi": -0.2745789664886468,
+          "reps": [
+            "math_meme_7337.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_9647.jpg",
+            "math_meme_7603.jpg",
+            "math_meme_9298.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 208,
+          "terms": [
+            "function",
+            "don",
+            "real",
+            "proof",
+            "space",
+            "theory",
+            "form",
+            "point"
+          ],
+          "npmi": 0.07147790580472266,
+          "reps": [
+            "math_meme_6522.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_2186.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 232,
+          "terms": [
+            "number",
+            "sum",
+            "prove",
+            "mom",
+            "home",
+            "integral",
+            "set",
+            "eee"
+          ],
+          "npmi": -0.2311853776758264,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_6256.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "NMF",
+      "k": 6,
+      "metric": {
+        "reconstruction_error": 36.21612498577777
+      },
+      "mean_npmi": -0.04930387613914425,
+      "seconds": 0.03,
+      "topics": [
+        {
+          "id": 0,
+          "size": 120,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "category",
+            "sin",
+            "lebesgue",
+            "ring",
+            "open_set"
+          ],
+          "npmi": -0.33419695043667996,
+          "reps": [
+            "math_meme_9136.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_2244.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2798.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 28,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "want",
+            "mum",
+            "cos",
+            "global"
+          ],
+          "npmi": -0.14130063626573663,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9111.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9128.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 213,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "right",
+            "trivial"
+          ],
+          "npmi": -0.03818293449107435,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 28,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "true",
+            "engineer",
+            "ill",
+            "ooo"
+          ],
+          "npmi": 0.1950966971799586,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 493,
+          "terms": [
+            "number",
+            "mathematicians",
+            "end",
+            "sum",
+            "complex",
+            "mohamed",
+            "prove",
+            "mathematician"
+          ],
+          "npmi": -0.11341472956505319,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8938.jpg",
+            "math_meme_8157.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 501,
+          "terms": [
+            "let",
+            "function",
+            "don",
+            "continuity",
+            "group",
+            "real",
+            "topology",
+            "space"
+          ],
+          "npmi": 0.13617529674372003,
+          "reps": [
+            "math_meme_2087.jpg",
+            "math_meme_5753.jpg",
+            "math_meme_9553.jpg",
+            "math_meme_5731.jpg",
+            "math_meme_8051.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LSA",
+      "k": 6,
+      "metric": {
+        "explained_variance": 0.03315885420831134
+      },
+      "mean_npmi": -0.07393835758913009,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1014,
+          "terms": [
+            "set",
+            "proof",
+            "number",
+            "let",
+            "theorem",
+            "function",
+            "don",
+            "group"
+          ],
+          "npmi": 0.11601711663440041,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_3022.jpg",
+            "math_meme_2156.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 35,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "mum",
+            "want",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 73,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "prove",
+            "colorized"
+          ],
+          "npmi": -0.08409512570372321,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 26,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "proof",
+            "theorem",
+            "true",
+            "engineer"
+          ],
+          "npmi": 0.11110405604313851,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 218,
+          "terms": [
+            "number",
+            "don",
+            "mathematicians",
+            "sum",
+            "end",
+            "complex",
+            "mohamed",
+            "prove"
+          ],
+          "npmi": -0.19188112132383064,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8215.jpg",
+            "math_meme_8938.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 17,
+          "terms": [
+            "number",
+            "set",
+            "proof",
+            "sin",
+            "complex",
+            "end",
+            "closed",
+            "sum"
+          ],
+          "npmi": -0.25347443491902893,
+          "reps": [
+            "math_meme_1735.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_6064.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_4717.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LDA",
+      "k": 8,
+      "metric": {
+        "heldout_perplexity": 84508.85444723423
+      },
+      "mean_npmi": -0.15258695511956388,
+      "seconds": 5.0,
+      "topics": [
+        {
+          "id": 0,
+          "size": 235,
+          "terms": [
+            "proof",
+            "set",
+            "let",
+            "theorem",
+            "non",
+            "left",
+            "topology",
+            "function"
+          ],
+          "npmi": 0.1354891375208281,
+          "reps": [
+            "math_meme_9626.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_6259.jpg",
+            "math_meme_9502.jpg",
+            "math_meme_2395.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 167,
+          "terms": [
+            "set",
+            "good",
+            "group",
+            "subset",
+            "point",
+            "new",
+            "maths",
+            "problem"
+          ],
+          "npmi": -0.29006904076088286,
+          "reps": [
+            "math_meme_1227.jpg",
+            "math_meme_7928.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_3794.jpg",
+            "math_meme_7480.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 190,
+          "terms": [
+            "eee",
+            "mathematicians",
+            "number",
+            "needs",
+            "field",
+            "cos",
+            "series",
+            "corporate"
+          ],
+          "npmi": -0.48872225924989415,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_3592.jpg",
+            "math_meme_9649.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 164,
+          "terms": [
+            "field",
+            "receive",
+            "possible",
+            "set",
+            "seen",
+            "equation",
+            "real",
+            "power"
+          ],
+          "npmi": -0.3448307494929906,
+          "reps": [
+            "math_meme_7337.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_7540.jpg",
+            "math_meme_2163.jpg",
+            "math_meme_8093.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 172,
+          "terms": [
+            "function",
+            "don",
+            "mom",
+            "space",
+            "form",
+            "theory",
+            "home",
+            "real"
+          ],
+          "npmi": -0.053725372216657706,
+          "reps": [
+            "math_meme_3204.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_2770.jpg",
+            "math_meme_8888.jpg",
+            "math_meme_9657.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 157,
+          "terms": [
+            "number",
+            "mathematician",
+            "ago",
+            "eee",
+            "sum",
+            "day",
+            "going",
+            "infinite"
+          ],
+          "npmi": -0.27933993100961396,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_5245.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 169,
+          "terms": [
+            "theorem",
+            "number",
+            "proof",
+            "don",
+            "problem",
+            "set",
+            "problems",
+            "does"
+          ],
+          "npmi": 0.16318196524852066,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_6522.jpg",
+            "math_meme_5017.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 129,
+          "terms": [
+            "number",
+            "prove",
+            "proof",
+            "boy",
+            "let",
+            "theorem",
+            "end",
+            "theory"
+          ],
+          "npmi": -0.06267939099582064,
+          "reps": [
+            "math_meme_2556.jpg",
+            "math_meme_9273.jpg",
+            "math_meme_5398.jpg",
+            "math_meme_8171.jpg",
+            "math_meme_2186.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "NMF",
+      "k": 8,
+      "metric": {
+        "reconstruction_error": 36.038514979351724
+      },
+      "mean_npmi": -0.12803145017755735,
+      "seconds": 0.03,
+      "topics": [
+        {
+          "id": 0,
+          "size": 103,
+          "terms": [
+            "set",
+            "closed",
+            "category",
+            "open",
+            "lebesgue",
+            "ring",
+            "open_set",
+            "cantor"
+          ],
+          "npmi": -0.2639484081927043,
+          "reps": [
+            "math_meme_9136.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_2244.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2798.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 30,
+          "terms": [
+            "home",
+            "mom",
+            "recursion",
+            "mum",
+            "global",
+            "programming",
+            "want",
+            "bae"
+          ],
+          "npmi": -0.3486066016609542,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg",
+            "math_meme_9128.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 226,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "right",
+            "trivial"
+          ],
+          "npmi": -0.03818293449107435,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 28,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "true",
+            "engineer",
+            "ill",
+            "ooo"
+          ],
+          "npmi": 0.1950966971799586,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 431,
+          "terms": [
+            "number",
+            "mathematicians",
+            "end",
+            "sum",
+            "complex",
+            "mohamed",
+            "prove",
+            "mathematician"
+          ],
+          "npmi": -0.11341472956505319,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8938.jpg",
+            "math_meme_8157.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 323,
+          "terms": [
+            "let",
+            "function",
+            "continuity",
+            "real",
+            "group",
+            "space",
+            "field",
+            "make"
+          ],
+          "npmi": 0.0692593301489444,
+          "reps": [
+            "math_meme_5731.jpg",
+            "math_meme_2087.jpg",
+            "math_meme_5753.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_9553.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 132,
+          "terms": [
+            "don",
+            "topology",
+            "understand",
+            "calculus",
+            "ask",
+            "write",
+            "fuck",
+            "good"
+          ],
+          "npmi": -0.34844836490901215,
+          "reps": [
+            "math_meme_2857.jpg",
+            "math_meme_3100.jpg",
+            "math_meme_4935.jpg",
+            "math_meme_4547.jpg",
+            "math_meme_5596.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 110,
+          "terms": [
+            "sin",
+            "cos",
+            "solve",
+            "expression",
+            "integral",
+            "equivalent",
+            "series",
+            "taylor"
+          ],
+          "npmi": -0.17600658993056345,
+          "reps": [
+            "math_meme_946.jpg",
+            "math_meme_2861.jpg",
+            "math_meme_9176.jpg",
+            "math_meme_4282.jpg",
+            "math_meme_8478.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "model": "LSA",
+      "k": 8,
+      "metric": {
+        "explained_variance": 0.04272373910310709
+      },
+      "mean_npmi": -0.1305192962708639,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 900,
+          "terms": [
+            "set",
+            "proof",
+            "number",
+            "let",
+            "theorem",
+            "function",
+            "don",
+            "group"
+          ],
+          "npmi": 0.11601711663440041,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_3022.jpg",
+            "math_meme_2156.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 28,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "recursion",
+            "cos",
+            "mum",
+            "want",
+            "global"
+          ],
+          "npmi": -0.14130063626573666,
+          "reps": [
+            "math_meme_1639.jpg",
+            "math_meme_9111.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9128.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 72,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "fermat",
+            "prove",
+            "colorized"
+          ],
+          "npmi": -0.08409512570372321,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_512.jpg",
+            "math_meme_5864.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 26,
+          "terms": [
+            "picture",
+            "needs",
+            "corporate",
+            "differences",
+            "proof",
+            "theorem",
+            "true",
+            "engineer"
+          ],
+          "npmi": 0.11110405604313851,
+          "reps": [
+            "math_meme_5985.jpg",
+            "math_meme_7979.jpg",
+            "math_meme_7202.jpg",
+            "math_meme_515.jpg",
+            "math_meme_9191.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 167,
+          "terms": [
+            "number",
+            "don",
+            "mathematicians",
+            "sum",
+            "end",
+            "complex",
+            "mohamed",
+            "prove"
+          ],
+          "npmi": -0.19188112132383064,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8215.jpg",
+            "math_meme_8938.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 13,
+          "terms": [
+            "number",
+            "set",
+            "proof",
+            "sin",
+            "complex",
+            "end",
+            "closed",
+            "sum"
+          ],
+          "npmi": -0.25347443491902893,
+          "reps": [
+            "math_meme_1735.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_6064.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_4717.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 59,
+          "terms": [
+            "don",
+            "sin",
+            "understand",
+            "set",
+            "solve",
+            "cos",
+            "topology",
+            "good"
+          ],
+          "npmi": -0.27547248071491504,
+          "reps": [
+            "math_meme_2857.jpg",
+            "math_meme_4935.jpg",
+            "math_meme_3100.jpg",
+            "math_meme_4547.jpg",
+            "math_meme_5596.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 118,
+          "terms": [
+            "sin",
+            "cos",
+            "solve",
+            "receive",
+            "integral",
+            "expression",
+            "right",
+            "function"
+          ],
+          "npmi": -0.32505174391721575,
+          "reps": [
+            "math_meme_946.jpg",
+            "math_meme_2861.jpg",
+            "math_meme_4282.jpg",
+            "math_meme_9176.jpg",
+            "math_meme_8478.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LDA",
+      "k": 3,
+      "metric": {
+        "heldout_perplexity": 6663.421576945226
+      },
+      "mean_npmi": -0.17471959755869534,
+      "seconds": 5.96,
+      "topics": [
+        {
+          "id": 0,
+          "size": 565,
+          "terms": [
+            "proof",
+            "set",
+            "theorem",
+            "function",
+            "space",
+            "point",
+            "topology",
+            "algebra"
+          ],
+          "npmi": 0.09708233242756659,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_6909.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 337,
+          "terms": [
+            "group",
+            "calculus",
+            "graph",
+            "good",
+            "equation",
+            "set",
+            "new",
+            "functor"
+          ],
+          "npmi": -0.41515796446604913,
+          "reps": [
+            "math_meme_3204.jpg",
+            "math_meme_18.jpg",
+            "math_meme_4287.jpg",
+            "math_meme_9224.jpg",
+            "math_meme_363.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 481,
+          "terms": [
+            "number",
+            "integral",
+            "sum",
+            "infinite",
+            "field",
+            "real",
+            "infinity",
+            "prime"
+          ],
+          "npmi": -0.2060831606376034,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_3592.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_5245.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "NMF",
+      "k": 3,
+      "metric": {
+        "reconstruction_error": 36.22351513073027
+      },
+      "mean_npmi": -0.14246934051801377,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 220,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "analysis",
+            "fermat",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 808,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "category",
+            "point"
+          ],
+          "npmi": 0.13080063224541166,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2439.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_2798.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 355,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "integer",
+            "equation",
+            "mohamed"
+          ],
+          "npmi": -0.2872296719440478,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LSA",
+      "k": 3,
+      "metric": {
+        "explained_variance": 0.03198777214773341
+      },
+      "mean_npmi": -0.11904876401888237,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1256,
+          "terms": [
+            "proof",
+            "set",
+            "number",
+            "theorem",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6190.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_9896.jpg",
+            "math_meme_2156.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 45,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "riemann_hypothesis",
+            "fermat",
+            "analysis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 82,
+          "terms": [
+            "number",
+            "proof",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "mohamed",
+            "digit"
+          ],
+          "npmi": -0.22658485964342182,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LDA",
+      "k": 4,
+      "metric": {
+        "heldout_perplexity": 10445.036698840257
+      },
+      "mean_npmi": -0.11293675005304263,
+      "seconds": 5.82,
+      "topics": [
+        {
+          "id": 0,
+          "size": 443,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "function",
+            "space",
+            "topology",
+            "algebra",
+            "let"
+          ],
+          "npmi": 0.11026216552992951,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_6522.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 282,
+          "terms": [
+            "group",
+            "calculus",
+            "good",
+            "line",
+            "set",
+            "functor",
+            "graph",
+            "point"
+          ],
+          "npmi": -0.21724281294795864,
+          "reps": [
+            "math_meme_3204.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_7480.jpg",
+            "math_meme_6726.jpg",
+            "math_meme_4287.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 350,
+          "terms": [
+            "number",
+            "sum",
+            "integral",
+            "field",
+            "equation",
+            "set",
+            "point",
+            "derivative"
+          ],
+          "npmi": -0.18818253339243057,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_591.jpg",
+            "math_meme_3928.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 308,
+          "terms": [
+            "number",
+            "real",
+            "riemann",
+            "matrix",
+            "analysis",
+            "infinite",
+            "integral",
+            "field"
+          ],
+          "npmi": -0.15658381940171084,
+          "reps": [
+            "math_meme_2377.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_4721.jpg",
+            "math_meme_8888.jpg",
+            "math_meme_9647.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "NMF",
+      "k": 4,
+      "metric": {
+        "reconstruction_error": 36.056354252123285
+      },
+      "mean_npmi": -0.12091686222822567,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 181,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "analysis",
+            "fermat",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 297,
+          "terms": [
+            "set",
+            "group",
+            "category",
+            "closed",
+            "topology",
+            "open",
+            "ring",
+            "finite"
+          ],
+          "npmi": -0.007931971863722949,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 293,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "end",
+            "integer",
+            "equation",
+            "finite"
+          ],
+          "npmi": -0.14188119981022831,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 612,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.06287529538354619,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_8401.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LSA",
+      "k": 4,
+      "metric": {
+        "explained_variance": 0.04075397050789613
+      },
+      "mean_npmi": -0.10500539686004833,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 1051,
+          "terms": [
+            "proof",
+            "set",
+            "number",
+            "theorem",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6190.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_9896.jpg",
+            "math_meme_2156.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 45,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "riemann_hypothesis",
+            "fermat",
+            "analysis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 82,
+          "terms": [
+            "number",
+            "proof",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "mohamed",
+            "digit"
+          ],
+          "npmi": -0.22658485964342182,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 205,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_3802.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LDA",
+      "k": 5,
+      "metric": {
+        "heldout_perplexity": 15661.602267817594
+      },
+      "mean_npmi": -0.09189800794856047,
+      "seconds": 5.42,
+      "topics": [
+        {
+          "id": 0,
+          "size": 348,
+          "terms": [
+            "proof",
+            "set",
+            "theorem",
+            "space",
+            "topology",
+            "let",
+            "finite",
+            "linear"
+          ],
+          "npmi": 0.21239987125506085,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_8891.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 242,
+          "terms": [
+            "group",
+            "axiom",
+            "set",
+            "graph",
+            "good",
+            "solve",
+            "maths",
+            "digit"
+          ],
+          "npmi": -0.32340707220836057,
+          "reps": [
+            "math_meme_2523.jpg",
+            "math_meme_5197.jpg",
+            "math_meme_7480.jpg",
+            "math_meme_9790.jpg",
+            "math_meme_9651.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 292,
+          "terms": [
+            "number",
+            "field",
+            "equation",
+            "series",
+            "sum",
+            "prime",
+            "theorem",
+            "point"
+          ],
+          "npmi": 0.03728991756240101,
+          "reps": [
+            "math_meme_6182.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_9649.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_3592.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 241,
+          "terms": [
+            "number",
+            "riemann",
+            "infinite",
+            "calculus",
+            "analysis",
+            "integral",
+            "matrix",
+            "vector"
+          ],
+          "npmi": -0.18709055782237197,
+          "reps": [
+            "math_meme_2377.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_4721.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_18.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 260,
+          "terms": [
+            "real",
+            "function",
+            "number",
+            "integral",
+            "point",
+            "don",
+            "home",
+            "continuity"
+          ],
+          "npmi": -0.19868219852953167,
+          "reps": [
+            "math_meme_6522.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_2770.jpg",
+            "math_meme_2186.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "NMF",
+      "k": 5,
+      "metric": {
+        "reconstruction_error": 35.90128724484674
+      },
+      "mean_npmi": -0.15110932206244806,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 105,
+          "terms": [
+            "proof",
+            "exercise",
+            "left",
+            "reader",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset"
+          ],
+          "npmi": -0.24898924550066243,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_4655.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_5349.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 279,
+          "terms": [
+            "set",
+            "group",
+            "category",
+            "closed",
+            "topology",
+            "open",
+            "ring",
+            "space"
+          ],
+          "npmi": 0.06120404852499494,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 274,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "integer",
+            "equation",
+            "mohamed"
+          ],
+          "npmi": -0.2872296719440478,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 574,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.06287529538354619,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 151,
+          "terms": [
+            "theorem",
+            "fermat",
+            "problems",
+            "group",
+            "finite",
+            "prove",
+            "incompleteness",
+            "ily"
+          ],
+          "npmi": -0.21765644600897888,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LSA",
+      "k": 5,
+      "metric": {
+        "explained_variance": 0.04917481752337455
+      },
+      "mean_npmi": -0.1235430043625988,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 967,
+          "terms": [
+            "proof",
+            "set",
+            "number",
+            "theorem",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6190.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_9896.jpg",
+            "math_meme_2156.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 39,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "riemann_hypothesis",
+            "fermat",
+            "analysis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 82,
+          "terms": [
+            "number",
+            "proof",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "mohamed",
+            "digit"
+          ],
+          "npmi": -0.22658485964342182,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 204,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_3802.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 91,
+          "terms": [
+            "theorem",
+            "group",
+            "fermat",
+            "problems",
+            "finite",
+            "subgroup",
+            "complex",
+            "special"
+          ],
+          "npmi": -0.19769343437280068,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_6831.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LDA",
+      "k": 6,
+      "metric": {
+        "heldout_perplexity": 23033.324209506296
+      },
+      "mean_npmi": -0.1970662303905679,
+      "seconds": 5.34,
+      "topics": [
+        {
+          "id": 0,
+          "size": 333,
+          "terms": [
+            "proof",
+            "set",
+            "theorem",
+            "topology",
+            "algebra",
+            "category",
+            "open",
+            "space"
+          ],
+          "npmi": -0.01356100844902539,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_1291.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 193,
+          "terms": [
+            "group",
+            "set",
+            "graph",
+            "ring",
+            "good",
+            "axiom",
+            "partial",
+            "needs"
+          ],
+          "npmi": -0.31297649282799356,
+          "reps": [
+            "math_meme_8171.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_5197.jpg",
+            "math_meme_9790.jpg",
+            "math_meme_9651.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 227,
+          "terms": [
+            "number",
+            "equation",
+            "field",
+            "infinite",
+            "sum",
+            "infinity",
+            "series",
+            "category_theory"
+          ],
+          "npmi": -0.35152793185116227,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_591.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 215,
+          "terms": [
+            "analysis",
+            "matrix",
+            "real",
+            "field",
+            "infinite",
+            "complex",
+            "vector",
+            "let"
+          ],
+          "npmi": -0.32451323705305013,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_2377.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_2678.jpg",
+            "math_meme_9298.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 220,
+          "terms": [
+            "function",
+            "real",
+            "space",
+            "point",
+            "integral",
+            "vector",
+            "calculus",
+            "don"
+          ],
+          "npmi": -0.05435993982271591,
+          "reps": [
+            "math_meme_4539.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_2770.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_3204.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 195,
+          "terms": [
+            "number",
+            "prime",
+            "integral",
+            "function",
+            "continuity",
+            "riemann",
+            "limit",
+            "integer"
+          ],
+          "npmi": -0.12545877233945998,
+          "reps": [
+            "math_meme_6642.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_3928.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "NMF",
+      "k": 6,
+      "metric": {
+        "reconstruction_error": 35.748912918245914
+      },
+      "mean_npmi": -0.15935418304474777,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 107,
+          "terms": [
+            "proof",
+            "exercise",
+            "left",
+            "reader",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset"
+          ],
+          "npmi": -0.24898924550066243,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_4655.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_5349.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 202,
+          "terms": [
+            "set",
+            "closed",
+            "category",
+            "open",
+            "ring",
+            "topology",
+            "space",
+            "infinity"
+          ],
+          "npmi": -0.1012391462527009,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 270,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "integer",
+            "equation",
+            "mohamed"
+          ],
+          "npmi": -0.2872296719440478,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 514,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "point"
+          ],
+          "npmi": -0.12560505925942902,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 125,
+          "terms": [
+            "theorem",
+            "fermat",
+            "problems",
+            "finite",
+            "prove",
+            "incompleteness",
+            "open",
+            "ily"
+          ],
+          "npmi": -0.16474094430662964,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 165,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "special",
+            "subgroup",
+            "field",
+            "order",
+            "don"
+          ],
+          "npmi": -0.028321031005016754,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LSA",
+      "k": 6,
+      "metric": {
+        "explained_variance": 0.05715202603753966
+      },
+      "mean_npmi": -0.1083166795445004,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 919,
+          "terms": [
+            "proof",
+            "set",
+            "number",
+            "theorem",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6190.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_9896.jpg",
+            "math_meme_2156.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 39,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "riemann_hypothesis",
+            "fermat",
+            "analysis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 82,
+          "terms": [
+            "number",
+            "proof",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "mohamed",
+            "digit"
+          ],
+          "npmi": -0.22658485964342182,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 198,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_3802.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 54,
+          "terms": [
+            "theorem",
+            "group",
+            "fermat",
+            "problems",
+            "finite",
+            "subgroup",
+            "complex",
+            "special"
+          ],
+          "npmi": -0.19769343437280068,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_6831.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 91,
+          "terms": [
+            "group",
+            "proof",
+            "topology",
+            "field",
+            "axiom",
+            "special",
+            "subgroup",
+            "line"
+          ],
+          "npmi": -0.032185055454008384,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LDA",
+      "k": 8,
+      "metric": {
+        "heldout_perplexity": 42953.93398252089
+      },
+      "mean_npmi": -0.19652787235267813,
+      "seconds": 5.24,
+      "topics": [
+        {
+          "id": 0,
+          "size": 247,
+          "terms": [
+            "proof",
+            "set",
+            "theorem",
+            "topology",
+            "space",
+            "finite",
+            "open",
+            "let"
+          ],
+          "npmi": 0.21254675719825916,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_6259.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 163,
+          "terms": [
+            "group",
+            "set",
+            "good",
+            "solve",
+            "point",
+            "functor",
+            "maths",
+            "graph"
+          ],
+          "npmi": -0.25251055156876423,
+          "reps": [
+            "math_meme_1227.jpg",
+            "math_meme_2523.jpg",
+            "math_meme_363.jpg",
+            "math_meme_7917.jpg",
+            "math_meme_9224.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 172,
+          "terms": [
+            "point",
+            "category",
+            "series",
+            "field",
+            "mathematicians",
+            "category_theory",
+            "eee",
+            "equation"
+          ],
+          "npmi": -0.5169508341413387,
+          "reps": [
+            "math_meme_9649.jpg",
+            "math_meme_3592.jpg",
+            "math_meme_6958.jpg",
+            "math_meme_3683.jpg",
+            "math_meme_7480.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 166,
+          "terms": [
+            "matrix",
+            "field",
+            "calculus",
+            "vector",
+            "infinite",
+            "real",
+            "equation",
+            "receive"
+          ],
+          "npmi": -0.39701079279655127,
+          "reps": [
+            "math_meme_7337.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_2163.jpg",
+            "math_meme_9647.jpg",
+            "math_meme_9651.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 172,
+          "terms": [
+            "function",
+            "real",
+            "integral",
+            "algebra",
+            "space",
+            "point",
+            "continuity",
+            "right"
+          ],
+          "npmi": -0.1582305293384067,
+          "reps": [
+            "math_meme_6523.jpg",
+            "math_meme_5778.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_2770.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 170,
+          "terms": [
+            "number",
+            "integral",
+            "integer",
+            "riemann",
+            "derivative",
+            "sum",
+            "infinite",
+            "prime"
+          ],
+          "npmi": -0.20575302436441603,
+          "reps": [
+            "math_meme_6642.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_3928.jpg",
+            "math_meme_9585.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 158,
+          "terms": [
+            "number",
+            "proof",
+            "theorem",
+            "complex",
+            "analysis",
+            "sum",
+            "set",
+            "axiom"
+          ],
+          "npmi": -0.10130589667455071,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_6522.jpg",
+            "math_meme_1291.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 135,
+          "terms": [
+            "theorem",
+            "number",
+            "proof",
+            "measure",
+            "prove",
+            "prime",
+            "boy",
+            "real_number"
+          ],
+          "npmi": -0.15300810713565657,
+          "reps": [
+            "math_meme_5398.jpg",
+            "math_meme_8171.jpg",
+            "math_meme_9209.jpg",
+            "math_meme_9214.jpg",
+            "math_meme_4710.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "NMF",
+      "k": 8,
+      "metric": {
+        "reconstruction_error": 35.49956092230584
+      },
+      "mean_npmi": -0.17032677562167314,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 96,
+          "terms": [
+            "proof",
+            "exercise",
+            "left",
+            "reader",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset"
+          ],
+          "npmi": -0.24898924550066243,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_4655.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1802.jpg",
+            "math_meme_5349.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 167,
+          "terms": [
+            "set",
+            "closed",
+            "category",
+            "open",
+            "ring",
+            "space",
+            "infinity",
+            "cantor"
+          ],
+          "npmi": -0.18395307615595863,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 226,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "integer",
+            "mohamed",
+            "finite"
+          ],
+          "npmi": -0.19783664344766244,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 307,
+          "terms": [
+            "function",
+            "continuity",
+            "integral",
+            "point",
+            "topology",
+            "space",
+            "algebra",
+            "riemann"
+          ],
+          "npmi": -0.0788779997897778,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 116,
+          "terms": [
+            "theorem",
+            "fermat",
+            "problems",
+            "finite",
+            "prove",
+            "incompleteness",
+            "open",
+            "ily"
+          ],
+          "npmi": -0.16474094430662964,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 138,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "special",
+            "subgroup",
+            "field",
+            "order",
+            "don"
+          ],
+          "npmi": -0.028321031005016754,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 267,
+          "terms": [
+            "real",
+            "field",
+            "vector",
+            "space",
+            "sandwich",
+            "linear",
+            "lim",
+            "equation"
+          ],
+          "npmi": -0.20900452250587293,
+          "reps": [
+            "math_meme_9190.jpg",
+            "math_meme_4105.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_5959.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 66,
+          "terms": [
+            "home",
+            "mom",
+            "sin",
+            "equation",
+            "want",
+            "recursion",
+            "cos",
+            "bae"
+          ],
+          "npmi": -0.2508907422618047,
+          "reps": [
+            "math_meme_974.jpg",
+            "math_meme_1639.jpg",
+            "math_meme_1985.jpg",
+            "math_meme_9128.jpg",
+            "math_meme_9111.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "model": "LSA",
+      "k": 8,
+      "metric": {
+        "explained_variance": 0.07034237758524003
+      },
+      "mean_npmi": -0.1620584259051167,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 814,
+          "terms": [
+            "proof",
+            "set",
+            "number",
+            "theorem",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6190.jpg",
+            "math_meme_6397.jpg",
+            "math_meme_9896.jpg",
+            "math_meme_2156.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 39,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "left",
+            "reader",
+            "riemann_hypothesis",
+            "fermat",
+            "analysis"
+          ],
+          "npmi": -0.2709789818554052,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 75,
+          "terms": [
+            "number",
+            "proof",
+            "sum",
+            "complex",
+            "end",
+            "prime",
+            "mohamed",
+            "digit"
+          ],
+          "npmi": -0.22658485964342182,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 121,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_3802.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 52,
+          "terms": [
+            "theorem",
+            "group",
+            "fermat",
+            "problems",
+            "finite",
+            "subgroup",
+            "complex",
+            "special"
+          ],
+          "npmi": -0.19769343437280068,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_6831.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 90,
+          "terms": [
+            "group",
+            "proof",
+            "topology",
+            "field",
+            "axiom",
+            "special",
+            "subgroup",
+            "line"
+          ],
+          "npmi": -0.032185055454008384,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 77,
+          "terms": [
+            "real",
+            "field",
+            "home",
+            "set",
+            "vector",
+            "sandwich",
+            "lim",
+            "equation"
+          ],
+          "npmi": -0.3101187015480325,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_9190.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_5959.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 115,
+          "terms": [
+            "home",
+            "mom",
+            "integral",
+            "sin",
+            "algebra",
+            "equation",
+            "cos",
+            "want"
+          ],
+          "npmi": -0.33644862842589884,
+          "reps": [
+            "math_meme_1985.jpg",
+            "math_meme_1639.jpg",
+            "math_meme_974.jpg",
+            "math_meme_9111.jpg",
+            "math_meme_9128.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LDA",
+      "k": 3,
+      "metric": {
+        "heldout_perplexity": 4768.692319141516
+      },
+      "mean_npmi": -0.09111241586600906,
+      "seconds": 5.98,
+      "topics": [
+        {
+          "id": 0,
+          "size": 509,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "function",
+            "space",
+            "topology",
+            "algebra",
+            "vector"
+          ],
+          "npmi": 0.05972389670776812,
+          "reps": [
+            "math_meme_5017.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_6259.jpg",
+            "math_meme_5778.jpg",
+            "math_meme_6522.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 347,
+          "terms": [
+            "group",
+            "equation",
+            "calculus",
+            "graph",
+            "matrix",
+            "set",
+            "axiom",
+            "analysis"
+          ],
+          "npmi": -0.280591784292853,
+          "reps": [
+            "math_meme_3204.jpg",
+            "math_meme_18.jpg",
+            "math_meme_4287.jpg",
+            "math_meme_363.jpg",
+            "math_meme_4675.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 527,
+          "terms": [
+            "number",
+            "integral",
+            "infinite",
+            "sum",
+            "point",
+            "field",
+            "real",
+            "prime"
+          ],
+          "npmi": -0.05246936001294232,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_591.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "NMF",
+      "k": 3,
+      "metric": {
+        "reconstruction_error": 35.96976943706841
+      },
+      "mean_npmi": -0.06662356565950577,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 220,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "analysis",
+            "line",
+            "riemann_hypothesis",
+            "left",
+            "reader"
+          ],
+          "npmi": -0.18879012941370066,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg",
+            "math_meme_2924.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 320,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "finite",
+            "end",
+            "equation",
+            "integer"
+          ],
+          "npmi": -0.14188119981022831,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 843,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "point",
+            "category"
+          ],
+          "npmi": 0.13080063224541164,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2798.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LSA",
+      "k": 3,
+      "metric": {
+        "explained_variance": 0.04467774012962197
+      },
+      "mean_npmi": 0.06916110460389419,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 927,
+          "terms": [
+            "proof",
+            "number",
+            "theorem",
+            "set",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_6190.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_6397.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 101,
+          "terms": [
+            "number",
+            "set",
+            "sum",
+            "complex",
+            "finite",
+            "infinity",
+            "prime",
+            "field"
+          ],
+          "npmi": -0.07890475475928506,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_2465.jpg",
+            "math_meme_3251.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 355,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "category",
+            "algebra"
+          ],
+          "npmi": 0.14597051912878772,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2439.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LDA",
+      "k": 4,
+      "metric": {
+        "heldout_perplexity": 7110.378284137131
+      },
+      "mean_npmi": -0.14582803645630468,
+      "seconds": 5.86,
+      "topics": [
+        {
+          "id": 0,
+          "size": 422,
+          "terms": [
+            "proof",
+            "set",
+            "theorem",
+            "function",
+            "space",
+            "topology",
+            "algebra",
+            "open"
+          ],
+          "npmi": 0.07366266830857546,
+          "reps": [
+            "math_meme_5017.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_6522.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_6259.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 280,
+          "terms": [
+            "group",
+            "calculus",
+            "graph",
+            "set",
+            "line",
+            "probability",
+            "functor",
+            "good"
+          ],
+          "npmi": -0.4201968724196165,
+          "reps": [
+            "math_meme_8171.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_363.jpg",
+            "math_meme_4287.jpg",
+            "math_meme_4675.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 352,
+          "terms": [
+            "integral",
+            "number",
+            "sum",
+            "equation",
+            "point",
+            "field",
+            "series",
+            "prime"
+          ],
+          "npmi": -0.10800258544607837,
+          "reps": [
+            "math_meme_5245.jpg",
+            "math_meme_9214.jpg",
+            "math_meme_9209.jpg",
+            "math_meme_9657.jpg",
+            "math_meme_4269.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 329,
+          "terms": [
+            "number",
+            "real",
+            "infinite",
+            "riemann",
+            "matrix",
+            "analysis",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.1287753562680993,
+          "reps": [
+            "math_meme_4721.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_8888.jpg",
+            "math_meme_3061.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "NMF",
+      "k": 4,
+      "metric": {
+        "reconstruction_error": 35.74622110153655
+      },
+      "mean_npmi": -0.08308564402062005,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 195,
+          "terms": [
+            "proof",
+            "theorem",
+            "exercise",
+            "analysis",
+            "line",
+            "riemann_hypothesis",
+            "left",
+            "reader"
+          ],
+          "npmi": -0.18879012941370066,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_4760.jpg",
+            "math_meme_2924.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 290,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "finite",
+            "end",
+            "equation",
+            "integer"
+          ],
+          "npmi": -0.14188119981022831,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 338,
+          "terms": [
+            "set",
+            "group",
+            "topology",
+            "category",
+            "ring",
+            "closed",
+            "space",
+            "open"
+          ],
+          "npmi": 0.06120404852499495,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9013.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 560,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.06287529538354619,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6316.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_6989.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LSA",
+      "k": 4,
+      "metric": {
+        "explained_variance": 0.0563318176339546
+      },
+      "mean_npmi": 0.03615200460703409,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 816,
+          "terms": [
+            "proof",
+            "number",
+            "theorem",
+            "set",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_6190.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_6397.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 99,
+          "terms": [
+            "number",
+            "set",
+            "sum",
+            "complex",
+            "finite",
+            "infinity",
+            "prime",
+            "field"
+          ],
+          "npmi": -0.07890475475928506,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_2465.jpg",
+            "math_meme_3251.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 251,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "category",
+            "algebra"
+          ],
+          "npmi": 0.14597051912878772,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2439.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 217,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6989.jpg",
+            "math_meme_3802.jpg",
+            "math_meme_6316.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LDA",
+      "k": 5,
+      "metric": {
+        "heldout_perplexity": 10052.503169038468
+      },
+      "mean_npmi": -0.1512030410529993,
+      "seconds": 5.53,
+      "topics": [
+        {
+          "id": 0,
+          "size": 337,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "space",
+            "topology",
+            "algebra",
+            "finite",
+            "open"
+          ],
+          "npmi": 0.047063446592814646,
+          "reps": [
+            "math_meme_5017.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_6259.jpg",
+            "math_meme_6217.jpg",
+            "math_meme_4763.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 255,
+          "terms": [
+            "group",
+            "calculus",
+            "graph",
+            "axiom",
+            "set",
+            "good",
+            "ring",
+            "functor"
+          ],
+          "npmi": -0.3383711585479596,
+          "reps": [
+            "math_meme_8171.jpg",
+            "math_meme_363.jpg",
+            "math_meme_9651.jpg",
+            "math_meme_4287.jpg",
+            "math_meme_4675.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 275,
+          "terms": [
+            "sum",
+            "point",
+            "equation",
+            "number",
+            "series",
+            "field",
+            "prime",
+            "category"
+          ],
+          "npmi": -0.10244304916068,
+          "reps": [
+            "math_meme_9649.jpg",
+            "math_meme_3692.jpg",
+            "math_meme_3592.jpg",
+            "math_meme_2163.jpg",
+            "math_meme_6332.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 269,
+          "terms": [
+            "number",
+            "integral",
+            "infinite",
+            "matrix",
+            "set",
+            "analysis",
+            "infinity",
+            "vector"
+          ],
+          "npmi": -0.2121538436124781,
+          "reps": [
+            "math_meme_4721.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_6219.jpg",
+            "math_meme_2231.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 247,
+          "terms": [
+            "function",
+            "real",
+            "number",
+            "continuity",
+            "riemann",
+            "limit",
+            "integral",
+            "line"
+          ],
+          "npmi": -0.15011060053669345,
+          "reps": [
+            "math_meme_9701.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_3204.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "NMF",
+      "k": 5,
+      "metric": {
+        "reconstruction_error": 35.52539634420581
+      },
+      "mean_npmi": -0.08525132748297738,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 121,
+          "terms": [
+            "proof",
+            "exercise",
+            "analysis",
+            "riemann_hypothesis",
+            "left",
+            "line",
+            "reader",
+            "subset"
+          ],
+          "npmi": -0.24898924550066243,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_4655.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1802.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 267,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "finite",
+            "end",
+            "equation",
+            "integer"
+          ],
+          "npmi": -0.14188119981022831,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 318,
+          "terms": [
+            "set",
+            "group",
+            "topology",
+            "category",
+            "ring",
+            "closed",
+            "space",
+            "open"
+          ],
+          "npmi": 0.06120404852499495,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9013.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 527,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.06287529538354619,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6316.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_6989.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 150,
+          "terms": [
+            "theorem",
+            "fermat",
+            "group",
+            "problems",
+            "finite",
+            "open",
+            "incompleteness",
+            "prime"
+          ],
+          "npmi": -0.0337149452454449,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg",
+            "math_meme_7686.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LSA",
+      "k": 5,
+      "metric": {
+        "explained_variance": 0.06811439080593135
+      },
+      "mean_npmi": 0.004009879509654144,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 767,
+          "terms": [
+            "proof",
+            "number",
+            "theorem",
+            "set",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_6190.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_6397.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 99,
+          "terms": [
+            "number",
+            "set",
+            "sum",
+            "complex",
+            "finite",
+            "infinity",
+            "prime",
+            "field"
+          ],
+          "npmi": -0.07890475475928506,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_2465.jpg",
+            "math_meme_3251.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 238,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "category",
+            "algebra"
+          ],
+          "npmi": 0.14597051912878772,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2439.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 217,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6989.jpg",
+            "math_meme_3802.jpg",
+            "math_meme_6316.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 62,
+          "terms": [
+            "theorem",
+            "group",
+            "finite",
+            "fermat",
+            "problems",
+            "complex",
+            "prime",
+            "incompleteness"
+          ],
+          "npmi": -0.12455862087986565,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg",
+            "math_meme_9376.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LDA",
+      "k": 6,
+      "metric": {
+        "heldout_perplexity": 13534.661833261152
+      },
+      "mean_npmi": -0.19662383385704343,
+      "seconds": 5.49,
+      "topics": [
+        {
+          "id": 0,
+          "size": 322,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "topology",
+            "open",
+            "space",
+            "linear",
+            "algebra"
+          ],
+          "npmi": 0.07780424663363746,
+          "reps": [
+            "math_meme_5017.jpg",
+            "math_meme_9170.jpg",
+            "math_meme_1291.jpg",
+            "math_meme_4763.jpg",
+            "math_meme_8093.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 199,
+          "terms": [
+            "group",
+            "ring",
+            "graph",
+            "set",
+            "integer",
+            "axiom",
+            "partial",
+            "calculus"
+          ],
+          "npmi": -0.5100035131481391,
+          "reps": [
+            "math_meme_8171.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_363.jpg",
+            "math_meme_9651.jpg",
+            "math_meme_4675.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 221,
+          "terms": [
+            "field",
+            "equation",
+            "series",
+            "category",
+            "element",
+            "point",
+            "category_theory",
+            "set"
+          ],
+          "npmi": -0.2840228676667071,
+          "reps": [
+            "math_meme_9649.jpg",
+            "math_meme_3034.jpg",
+            "math_meme_2163.jpg",
+            "math_meme_3683.jpg",
+            "math_meme_4442.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 194,
+          "terms": [
+            "matrix",
+            "analysis",
+            "infinite",
+            "complex",
+            "vector",
+            "line",
+            "differential",
+            "geometry"
+          ],
+          "npmi": -0.28432683625287847,
+          "reps": [
+            "math_meme_6219.jpg",
+            "math_meme_9298.jpg",
+            "math_meme_4219.jpg",
+            "math_meme_9933.jpg",
+            "math_meme_9647.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 224,
+          "terms": [
+            "function",
+            "real",
+            "point",
+            "space",
+            "vector",
+            "algebra",
+            "continuity",
+            "don"
+          ],
+          "npmi": -0.06933580989899521,
+          "reps": [
+            "math_meme_2770.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_4497.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 223,
+          "terms": [
+            "number",
+            "integral",
+            "sum",
+            "limit",
+            "prime",
+            "finite",
+            "riemann",
+            "integer"
+          ],
+          "npmi": -0.10985822280917848,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_3928.jpg",
+            "math_meme_6256.jpg",
+            "math_meme_6611.jpg",
+            "math_meme_6179.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "NMF",
+      "k": 6,
+      "metric": {
+        "reconstruction_error": 35.319782964961945
+      },
+      "mean_npmi": -0.1347879415691957,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 117,
+          "terms": [
+            "proof",
+            "exercise",
+            "analysis",
+            "riemann_hypothesis",
+            "left",
+            "line",
+            "reader",
+            "subset"
+          ],
+          "npmi": -0.24898924550066243,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_4655.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1802.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 260,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "finite",
+            "end",
+            "equation",
+            "integer"
+          ],
+          "npmi": -0.14188119981022831,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 206,
+          "terms": [
+            "set",
+            "category",
+            "closed",
+            "open",
+            "ring",
+            "topology",
+            "space",
+            "infinity"
+          ],
+          "npmi": -0.10123914625270092,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9013.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 493,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "point"
+          ],
+          "npmi": -0.12560505925942902,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6316.jpg",
+            "math_meme_4804.jpg",
+            "math_meme_6989.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 139,
+          "terms": [
+            "theorem",
+            "fermat",
+            "problems",
+            "finite",
+            "open",
+            "closed",
+            "incompleteness",
+            "prime"
+          ],
+          "npmi": -0.11190647688059562,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg",
+            "math_meme_7686.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 168,
+          "terms": [
+            "group",
+            "topology",
+            "field",
+            "axiom",
+            "special",
+            "subgroup",
+            "element",
+            "line"
+          ],
+          "npmi": -0.07910652171155798,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LSA",
+      "k": 6,
+      "metric": {
+        "explained_variance": 0.07880648603012047
+      },
+      "mean_npmi": -0.0020226096509562788,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 726,
+          "terms": [
+            "proof",
+            "number",
+            "theorem",
+            "set",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_6190.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_6397.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 97,
+          "terms": [
+            "number",
+            "set",
+            "sum",
+            "complex",
+            "finite",
+            "infinity",
+            "prime",
+            "field"
+          ],
+          "npmi": -0.07890475475928506,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_2465.jpg",
+            "math_meme_3251.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 202,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "category",
+            "algebra"
+          ],
+          "npmi": 0.14597051912878772,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2439.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 209,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6989.jpg",
+            "math_meme_3802.jpg",
+            "math_meme_6316.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 48,
+          "terms": [
+            "theorem",
+            "group",
+            "finite",
+            "fermat",
+            "problems",
+            "complex",
+            "prime",
+            "incompleteness"
+          ],
+          "npmi": -0.12455862087986565,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg",
+            "math_meme_9376.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 101,
+          "terms": [
+            "group",
+            "proof",
+            "topology",
+            "field",
+            "axiom",
+            "line",
+            "special",
+            "subgroup"
+          ],
+          "npmi": -0.03218505545400839,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LDA",
+      "k": 8,
+      "metric": {
+        "heldout_perplexity": 22928.03923156767
+      },
+      "mean_npmi": -0.1966268474444992,
+      "seconds": 5.13,
+      "topics": [
+        {
+          "id": 0,
+          "size": 236,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "topology",
+            "open",
+            "space",
+            "subset",
+            "algebra"
+          ],
+          "npmi": 0.0162818039767629,
+          "reps": [
+            "math_meme_8891.jpg",
+            "math_meme_4763.jpg",
+            "math_meme_2253.jpg",
+            "math_meme_8093.jpg",
+            "math_meme_7138.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 161,
+          "terms": [
+            "group",
+            "graph",
+            "functor",
+            "calculus",
+            "set",
+            "ring",
+            "digit",
+            "good"
+          ],
+          "npmi": -0.46864772758049583,
+          "reps": [
+            "math_meme_9790.jpg",
+            "math_meme_363.jpg",
+            "math_meme_4675.jpg",
+            "math_meme_9340.jpg",
+            "math_meme_4855.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 170,
+          "terms": [
+            "equation",
+            "series",
+            "prime",
+            "field",
+            "category",
+            "point",
+            "category_theory",
+            "element"
+          ],
+          "npmi": -0.3148488300445991,
+          "reps": [
+            "math_meme_3592.jpg",
+            "math_meme_3683.jpg",
+            "math_meme_4442.jpg",
+            "math_meme_2193.jpg",
+            "math_meme_6332.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 163,
+          "terms": [
+            "matrix",
+            "field",
+            "infinite",
+            "cantor",
+            "vector",
+            "set",
+            "calculus",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.3484899072343771,
+          "reps": [
+            "math_meme_6219.jpg",
+            "math_meme_2163.jpg",
+            "math_meme_4219.jpg",
+            "math_meme_9933.jpg",
+            "math_meme_9647.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 171,
+          "terms": [
+            "real",
+            "function",
+            "point",
+            "space",
+            "line",
+            "vector",
+            "algebra",
+            "geometry"
+          ],
+          "npmi": 0.16771220753815244,
+          "reps": [
+            "math_meme_6523.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_3204.jpg",
+            "math_meme_4497.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 177,
+          "terms": [
+            "integral",
+            "number",
+            "function",
+            "finite",
+            "continuity",
+            "derivative",
+            "integer",
+            "limit"
+          ],
+          "npmi": -0.05612740076713113,
+          "reps": [
+            "math_meme_6256.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_6611.jpg",
+            "math_meme_6179.jpg",
+            "math_meme_3856.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 179,
+          "terms": [
+            "number",
+            "infinity",
+            "axiom",
+            "set",
+            "sum",
+            "analysis",
+            "complex",
+            "natural_number"
+          ],
+          "npmi": -0.16641787809029654,
+          "reps": [
+            "math_meme_6182.jpg",
+            "math_meme_6522.jpg",
+            "math_meme_4131.jpg",
+            "math_meme_4721.jpg",
+            "math_meme_591.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 126,
+          "terms": [
+            "number",
+            "measure",
+            "analysis",
+            "real_number",
+            "partial",
+            "end",
+            "prove",
+            "probability"
+          ],
+          "npmi": -0.40247704735400935,
+          "reps": [
+            "math_meme_8171.jpg",
+            "math_meme_9209.jpg",
+            "math_meme_9214.jpg",
+            "math_meme_3061.jpg",
+            "math_meme_4269.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "NMF",
+      "k": 8,
+      "metric": {
+        "reconstruction_error": 34.98849957271016
+      },
+      "mean_npmi": -0.17186348919110336,
+      "seconds": 0.02,
+      "topics": [
+        {
+          "id": 0,
+          "size": 96,
+          "terms": [
+            "proof",
+            "exercise",
+            "analysis",
+            "riemann_hypothesis",
+            "left",
+            "line",
+            "reader",
+            "subset"
+          ],
+          "npmi": -0.24898924550066243,
+          "reps": [
+            "math_meme_5868.jpg",
+            "math_meme_4655.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1802.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 209,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "finite",
+            "end",
+            "equation",
+            "integer"
+          ],
+          "npmi": -0.14188119981022831,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_3251.jpg",
+            "math_meme_2465.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 148,
+          "terms": [
+            "set",
+            "category",
+            "closed",
+            "ring",
+            "open",
+            "infinity",
+            "space",
+            "cantor"
+          ],
+          "npmi": -0.18395307615595863,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_9013.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 240,
+          "terms": [
+            "function",
+            "continuity",
+            "space",
+            "point",
+            "topology",
+            "algebra",
+            "riemann",
+            "category"
+          ],
+          "npmi": 0.009211812290857673,
+          "reps": [
+            "math_meme_4804.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 114,
+          "terms": [
+            "theorem",
+            "fermat",
+            "problems",
+            "finite",
+            "open",
+            "closed",
+            "incompleteness",
+            "prime"
+          ],
+          "npmi": -0.11190647688059562,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg",
+            "math_meme_7686.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 136,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "field",
+            "special",
+            "subgroup",
+            "element",
+            "line"
+          ],
+          "npmi": -0.07910652171155798,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 216,
+          "terms": [
+            "real",
+            "field",
+            "vector",
+            "equation",
+            "sandwich",
+            "space",
+            "linear",
+            "riemann"
+          ],
+          "npmi": -0.1010126771112858,
+          "reps": [
+            "math_meme_9190.jpg",
+            "math_meme_4105.jpg",
+            "math_meme_4933.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_3042.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 224,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "infinite",
+            "solve",
+            "limit",
+            "cos"
+          ],
+          "npmi": -0.5172705286493958,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_9430.jpg",
+            "math_meme_9152.jpg",
+            "math_meme_3605.jpg",
+            "math_meme_1363.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "model": "LSA",
+      "k": 8,
+      "metric": {
+        "explained_variance": 0.09635253253679
+      },
+      "mean_npmi": -0.080613687670543,
+      "seconds": 0.01,
+      "topics": [
+        {
+          "id": 0,
+          "size": 676,
+          "terms": [
+            "proof",
+            "number",
+            "theorem",
+            "set",
+            "function",
+            "group",
+            "real",
+            "space"
+          ],
+          "npmi": 0.1404175494421799,
+          "reps": [
+            "math_meme_6190.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_8931.jpg",
+            "math_meme_6397.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 91,
+          "terms": [
+            "number",
+            "set",
+            "sum",
+            "complex",
+            "finite",
+            "infinity",
+            "prime",
+            "field"
+          ],
+          "npmi": -0.07890475475928506,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_4579.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_2465.jpg",
+            "math_meme_3251.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 189,
+          "terms": [
+            "set",
+            "function",
+            "group",
+            "real",
+            "space",
+            "topology",
+            "category",
+            "algebra"
+          ],
+          "npmi": 0.14597051912878772,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg",
+            "math_meme_2439.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 119,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "space",
+            "field",
+            "vector"
+          ],
+          "npmi": -0.06287529538354618,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6989.jpg",
+            "math_meme_3802.jpg",
+            "math_meme_6316.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 46,
+          "terms": [
+            "theorem",
+            "group",
+            "finite",
+            "fermat",
+            "problems",
+            "complex",
+            "prime",
+            "incompleteness"
+          ],
+          "npmi": -0.12455862087986565,
+          "reps": [
+            "math_meme_8017.jpg",
+            "math_meme_9295.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_961.jpg",
+            "math_meme_9376.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 94,
+          "terms": [
+            "group",
+            "proof",
+            "topology",
+            "field",
+            "axiom",
+            "line",
+            "special",
+            "subgroup"
+          ],
+          "npmi": -0.03218505545400839,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_2477.jpg",
+            "math_meme_5630.jpg",
+            "math_meme_8246.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 62,
+          "terms": [
+            "real",
+            "field",
+            "set",
+            "vector",
+            "sandwich",
+            "equation",
+            "lim",
+            "number_theory"
+          ],
+          "npmi": -0.30185047957785394,
+          "reps": [
+            "math_meme_9190.jpg",
+            "math_meme_4105.jpg",
+            "math_meme_4933.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_229.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 106,
+          "terms": [
+            "integral",
+            "real",
+            "riemann",
+            "group",
+            "set",
+            "measure",
+            "solve",
+            "cos"
+          ],
+          "npmi": -0.33092336388075244,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_9430.jpg",
+            "math_meme_3605.jpg",
+            "math_meme_9152.jpg",
+            "math_meme_1363.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

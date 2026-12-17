@@ -1,0 +1,16 @@
+OCR 1993 prose docs 1383 math docs 410
+loaded 0.94
+processed 32 of 410 seconds 1.74
+processed 64 of 410 seconds 2.08
+processed 96 of 410 seconds 2.46
+processed 128 of 410 seconds 2.14
+processed 160 of 410 seconds 1.6
+processed 192 of 410 seconds 1.98
+processed 224 of 410 seconds 2.51
+processed 256 of 410 seconds 3.72
+processed 288 of 410 seconds 1.74
+processed 320 of 410 seconds 1.4
+processed 352 of 410 seconds 1.51
+processed 384 of 410 seconds 2.04
+processed 410 of 410 seconds 1.67
+done {'numbers, primes, or sums': 202, 'functions and calculus': 46, 'proofs and theorems': 105, 'sets, groups, or topology': 57} high 132 multi 95 seconds 27.55

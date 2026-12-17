@@ -1,0 +1,4 @@
+OCR 1993 prose docs 1383 math docs 410
+NMF seed AMI to seed42 [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)] mean 1.0
+LSA+KMeans seed AMI to seed42 [np.float64(0.64), np.float64(0.804), np.float64(0.796), np.float64(0.544)] mean 0.696
+LDA seed AMI to seed42 [np.float64(0.102), np.float64(0.045), np.float64(0.047), np.float64(0.063)] mean 0.064

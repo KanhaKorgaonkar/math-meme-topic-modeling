@@ -1,0 +1,997 @@
+{
+  "sample_usable_with_features": 1625,
+  "vocabulary_size": 2171,
+  "runs": [
+    {
+      "k": 3,
+      "inertia": 2932.0947265625,
+      "silhouette": 0.0030086973894288237,
+      "sizes": [
+        1092,
+        285,
+        248
+      ]
+    },
+    {
+      "k": 4,
+      "inertia": 2908.42578125,
+      "silhouette": 0.0035988909291732795,
+      "sizes": [
+        1152,
+        233,
+        94,
+        146
+      ]
+    },
+    {
+      "k": 5,
+      "inertia": 2879.389404296875,
+      "silhouette": 0.004919834790649093,
+      "sizes": [
+        888,
+        253,
+        219,
+        85,
+        180
+      ]
+    },
+    {
+      "k": 6,
+      "inertia": 2859.07568359375,
+      "silhouette": 0.00577096090621605,
+      "sizes": [
+        873,
+        204,
+        202,
+        73,
+        106,
+        167
+      ]
+    },
+    {
+      "k": 7,
+      "inertia": 2833.43359375,
+      "silhouette": 0.0069293240842115,
+      "sizes": [
+        666,
+        176,
+        181,
+        60,
+        60,
+        138,
+        344
+      ]
+    },
+    {
+      "k": 8,
+      "inertia": 2810.476806640625,
+      "silhouette": 0.00791234370986062,
+      "sizes": [
+        826,
+        177,
+        53,
+        151,
+        112,
+        30,
+        142,
+        134
+      ]
+    },
+    {
+      "k": 9,
+      "inertia": 2793.01806640625,
+      "silhouette": 0.007978824488644252,
+      "sizes": [
+        603,
+        139,
+        146,
+        64,
+        53,
+        124,
+        263,
+        99,
+        134
+      ]
+    },
+    {
+      "k": 10,
+      "inertia": 2773.765869140625,
+      "silhouette": 0.009229315379518736,
+      "sizes": [
+        727,
+        167,
+        51,
+        108,
+        101,
+        27,
+        119,
+        124,
+        124,
+        77
+      ]
+    }
+  ],
+  "chosen_k_by_sampled_silhouette": 10,
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 727,
+      "top_terms": [
+        "see",
+        "com",
+        "know",
+        "eee",
+        "let",
+        "cos",
+        "don",
+        "theory",
+        "sin",
+        "right",
+        "any",
+        "because",
+        "solve",
+        "want",
+        "group",
+        "sum",
+        "matrix",
+        "eae",
+        "look",
+        "say"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_7234.jpg",
+          "ocr": "08:27 7 . — > = aa @ thoughts.sushant-kumar.com @ “category theory is basically group theory.” let's see who this “category theory” really|is_. ) j —_ | \\ om i rs it) at) sr",
+          "similarity": 0.2540861964225769
+        },
+        {
+          "file": "math_meme_8311.jpg",
+          "ocr": "- mdoatt knewawir wy, += seine h = you: “shoula= (aegan « o.see7an>",
+          "similarity": 0.2323656678199768
+        },
+        {
+          "file": "math_meme_5731.jpg",
+          "ocr": "gpllplliox let the torture commence. gy a) \\_) [lll lll a _ 7 & (a! oe oe as 2_semitones completelyseriouscomics.com",
+          "similarity": 0.22250200808048248
+        },
+        {
+          "file": "math_meme_5910.jpg",
+          "ocr": "see v4 | @ dy ya el un see [al wait no we don't ery digit sequen appears in pi eo 'know that yet ad \\e [ es",
+          "similarity": 0.2213268131017685
+        },
+        {
+          "file": "math_meme_9783.jpg",
+          "ocr": "> = el wee ee eee fin 259 wendy thee 2 ~ ( 3.04 ff) ese 2.14 a control sum: the number of such collections is 14. 2.15 by this point, you must already know everything needed ing this problem, so solve it on your own. please, don’t be lazy. 3.1 certainly not! a topological structure is determined by ",
+          "similarity": 0.20278412103652954
+        },
+        {
+          "file": "math_meme_9459.jpg",
+          "ocr": "when people ask me if | know who keeps trying to popularize category theory through the use of memes: a 4 ke vee —\\well} of course | know him. he:s{me¥",
+          "similarity": 0.20259028673171997
+        },
+        {
+          "file": "math_meme_487.jpg",
+          "ocr": "see ee 3g ese eee",
+          "similarity": 0.1981062889099121
+        },
+        {
+          "file": "math_meme_2556.jpg",
+          "ocr": "well, let's try to subtract (1) from both sides of the equation: ixte= 4 1 1=0 again we have an unbalanced and unequal result, an uneven equation that we cannot call finished: (1=0)? 1 can never be (=) equal to a (0), a no thing? (3=2)? nor can a (3) be equal to a (2). okay, let us simply apply the ",
+          "similarity": 0.1968015432357788
+        },
+        {
+          "file": "math_meme_4547.jpg",
+          "ocr": "people really write on chalkboards like this and bont see any issue aga oo dae eb 78 meges: een 2 & are, fuge a see is yi) 1 ay fis ey e pv zh a mi re",
+          "similarity": 0.19501227140426636
+        },
+        {
+          "file": "math_meme_6333.jpg",
+          "ocr": "when you don't know how to solve trig integrals in the reals so you rely on complex analysis to have your back i",
+          "similarity": 0.18832743167877197
+        },
+        {
+          "file": "math_meme_9157.jpg",
+          "ocr": "suppose you want to publish something that is as simple as 1+1=2 (1) this is not a very impressive. if you want your article to be accepted by ieee reviewers, you have to be more abstract. so, you could complicate the left hand side of the expression by using 1 =in(e) and 1 = sin? x + cos? x the rig",
+          "similarity": 0.1863623857498169
+        },
+        {
+          "file": "math_meme_2857.jpg",
+          "ocr": "they don't know ls that i'm bayesian and i can achieve their wildest fantasies —, ie oo po",
+          "similarity": 0.18302631378173828
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "size": 167,
+      "top_terms": [
+        "set",
+        "every",
+        "mathematicians",
+        "open",
+        "choice",
+        "space",
+        "ring",
+        "cat",
+        "finite",
+        "infinity",
+        "vector",
+        "axiom_choice",
+        "axiom",
+        "sets",
+        "true",
+        "sequence",
+        "love",
+        "closed",
+        "field",
+        "exists"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_5483.jpg",
+          "ocr": "cantor set theory mental gymnastics a set is a set % [fi a ee | zfc “set theory” mental gymnastics and there's no universal set every ectorspace e banach-tarski hai basis theorem is true a a setis a set n but restricted sceneenataian (",
+          "similarity": 0.40755942463874817
+        },
+        {
+          "file": "math_meme_9155.jpg",
+          "ocr": "mn theakiom orchoice theaxiom orineinity, ac choice and infinity, the axi butreiecting set -~ <",
+          "similarity": 0.39620304107666016
+        },
+        {
+          "file": "math_meme_9030.jpg",
+          "ocr": "i) \\* ) °? sed) os i fil | it's topology. they work ona set, morty. they have the empty set, the whole set, they're closed under finite intersections and abritrary unions, all the open sets. y that just sounds like set theory with extra steps. =~ = , €—-",
+          "similarity": 0.395776629447937
+        },
+        {
+          "file": "math_meme_5321.jpg",
+          "ocr": "my plans: c:1-—-> cat 2020: constg :c > set",
+          "similarity": 0.3920830488204956
+        },
+        {
+          "file": "math_meme_9136.jpg",
+          "ocr": "v a closed set is a set whose complement is an open set a clopen set is a set which is both open and closed",
+          "similarity": 0.3886803984642029
+        },
+        {
+          "file": "math_meme_2798.jpg",
+          "ocr": "=e open \\c! ose set ae set y i r% ez @@memessett * rs set pen bb) tan rey ey) fia: q",
+          "similarity": 0.37598368525505066
+        },
+        {
+          "file": "math_meme_5022.jpg",
+          "ocr": "ba early 1900’s mathematicians }! yy hy do you pick an lelement from every set lof an arbitrary family? a zeremelo",
+          "similarity": 0.3700621724128723
+        },
+        {
+          "file": "math_meme_9771.jpg",
+          "ocr": "a function is continuous if and only if every the or» inverse image of every ~ se open set is open. undergraduate a subset is compact if peor os ¥ ° = ma and only if every open > cover has a finite subcover. what iread what | expected what! got",
+          "similarity": 0.36826321482658386
+        },
+        {
+          "file": "math_meme_1249.jpg",
+          "ocr": "the set of intelligent students in a class is fa) a null set (b) a singleton set a finite set (©) (d) not a well-defined collection a",
+          "similarity": 0.3419692814350128
+        },
+        {
+          "file": "math_meme_4122.jpg",
+          "ocr": "a ‘lebesgue a nila bi vitali's set | \\| i il ui iw i | ut me in. 3 = vitalis set are.",
+          "similarity": 0.3410349488258362
+        },
+        {
+          "file": "math_meme_6217.jpg",
+          "ocr": "in set” a truth-value is trivial. - in the category set, a truth-value is an element of ~ b = {true, false}. for any n € nin set\", a truth-value is an element of b\", —_ for a monoid (m, *, e) ss ies de in set!) 9 truth- value is a left ideal. i for any preorder (p, <), in set!?=), wa a truth-value i",
+          "similarity": 0.3219525218009949
+        },
+        {
+          "file": "math_meme_6064.jpg",
+          "ocr": "ell halodine oh so you like math? name every number b gayhex set of complex numbers ip thatidomagir! { ou did it oulcrazy son of a bitch. vou did it",
+          "similarity": 0.32115858793258667
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 51,
+      "top_terms": [
+        "teacher",
+        "final",
+        "sts",
+        "nice",
+        "tournament",
+        "tao",
+        "fraction",
+        "third",
+        "ate",
+        "dee",
+        "abe",
+        "klyver",
+        "french",
+        "youtube",
+        "numberphile",
+        "markus",
+        "third_tournament",
+        "mega",
+        "semifinal",
+        "giga"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_2510.jpg",
+          "ocr": "teacher: convert this fraction to a decimal. 1/8 me: 3.5 teacher: th wis > <4",
+          "similarity": 0.46733561158180237
+        },
+        {
+          "file": "math_meme_9884.jpg",
+          "ocr": "«> monk sab of 4 7 ps os ti - laat ae ~ ot st ds scores in ev th > loco fest te a i a as * eee av * pome -_- \\ a ia + da — ty —— _— oe lt i se — a 7d a ia 2 > 1 dee oy ae oe — as we = vate - sts «a 7 6 mim. ho) — te s. -f ee? —yomel the teacher ta’ a ate wr — - “oe \"| gh yout bac ae es",
+          "similarity": 0.46149545907974243
+        },
+        {
+          "file": "math_meme_2684.jpg",
+          "ocr": "teacher: what is 117 + 3? me: 5! teacher: yes, that is correct. *teacher *me \\",
+          "similarity": 0.4610229432582855
+        },
+        {
+          "file": "math_meme_9222.jpg",
+          "ocr": "third mathematical mathematics memes tournament championship terence tao maryam mirzakhani \\ ~2 ss giga final ancient hamp loser loser mega final mega sfi sf2 champ final semifinal 1 semifinal 2 9 iy a = ference — markus peau terre ma tao klyver te aa seba! kad nm ebtutcc be) cen 3b1b",
+          "similarity": 0.4557979106903076
+        },
+        {
+          "file": "math_meme_4275.jpg",
+          "ocr": "third mathematical mathematics memes tournament championship jean-pierre serre maryam mirzakhani \\ 7 4 ~2 ss giga final ancient imp loser loser mega final sfi sf2 mega champ final semifinal 1 semifinal 2 a gp. ference — markus peau terre ma tao klyver wwayem grg0r) eeruroo noether mini, 3b1b",
+          "similarity": 0.4491497874259949
+        },
+        {
+          "file": "math_meme_4287.jpg",
+          "ocr": "third mathematical mathemati tournament champion. emmy noether et a ey 4) fy i ae 1 | ay a yd <p [> <= e giga final 3rd place decider protohuman who first counted mega final bd ob duel king galois e=myeet final @ semifinal 2 eo 9 eka terence markus jean-pierre ma tao klyver serre mirzakhani oat ebtu",
+          "similarity": 0.4281575083732605
+        },
+        {
+          "file": "math_meme_9224.jpg",
+          "ocr": "third mathematical mathematics memes tournament ces mpionship £ v (es otohumaniwho irsticounted} >< a giga final 3rd place decider protohuman who first counted mega final bd a. galois final e=myeet* @ eo v eb) i> i erence tao klyver us jean-pierre maryam mirzakhani p: gi jort nm ebtutcc noether 3bib",
+          "similarity": 0.42269498109817505
+        },
+        {
+          "file": "math_meme_4305.jpg",
+          "ocr": "third mathematical mathematics memes tournament championship ta no » aatatas, a a. yaa var iou.e y ff |< 3 >< * gi 3rd place decider final ancient mp mega final ¥ duel king final e=myeet* 7 3 semifinal 1 semifinal 2 zy tao * klyver jean-pierre mai serre te ad pcrigont 3bib",
+          "similarity": 0.4142627716064453
+        },
+        {
+          "file": "math_meme_882.jpg",
+          "ocr": "french teacher: how do you pronounce eu | er ? me: _ rn “st.",
+          "similarity": 0.4013904929161072
+        },
+        {
+          "file": "math_meme_7131.jpg",
+          "ocr": "when you solve a math problem for the teacher without using her method teacher: pry well ye s, ou lillegal",
+          "similarity": 0.3693235218524933
+        },
+        {
+          "file": "math_meme_9214.jpg",
+          "ocr": "third mathematical mathematics memes tournament qualifier tournament ed \"galaxy brain\" witten markus \"meme machine\" klyver ae i os €.8.t.u.t.c.c ca wiven markus peter klyver scholze yy john urschel & konteavich rey bally vote uhlenbeck karen &. riehl proceed to championship ia brown lettuce matholog",
+          "similarity": 0.3252570927143097
+        },
+        {
+          "file": "math_meme_3231.jpg",
+          "ocr": "maths teacher: *makes a joke* me:",
+          "similarity": 0.3250422775745392
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 108,
+      "top_terms": [
+        "real",
+        "continuous",
+        "function",
+        "lim",
+        "functions",
+        "aad",
+        "eet",
+        "space",
+        "let",
+        "lim_lim",
+        "integral",
+        "les",
+        "continuous_functions",
+        "said",
+        "sis",
+        "eal",
+        "said_real",
+        "innocent",
+        "min",
+        "wor"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_5948.jpg",
+          "ocr": "hen you're a continuous function 4 n lim f(xn f (lim xn) = ay ¥ i x",
+          "similarity": 0.49084630608558655
+        },
+        {
+          "file": "math_meme_8051.jpg",
+          "ocr": "function: *is a limit of continuous functions* freshmen: >. wouldnitthatimake you continuous?",
+          "similarity": 0.46556273102760315
+        },
+        {
+          "file": "math_meme_3835.jpg",
+          "ocr": "give me real sandwich les> _. @ a wee i said real sandwich g(x) < (x) < h( and ppose that lim g(x) = lim h(x) l then lim f(x) l riect",
+          "similarity": 0.41387438774108887
+        },
+        {
+          "file": "math_meme_8401.jpg",
+          "ocr": "the weierstrass function is continuous and yet nowhere differentiable. the somewhere differentiable continuous functions form a meager subset of the banach space of continuous functions",
+          "similarity": 0.38373416662216187
+        },
+        {
+          "file": "math_meme_6875.jpg",
+          "ocr": "ei /tlovemathematics91 g(x) < f(z) < h(x) and also suppose that za lim g(x) = lim h(x) = give me real then lim f(x) l sandwich fk<h g are abelian groups a and k + z°,g = z* for some a>0 then h = z° i said real sandwich given any n measureable sets in r” there exists an n — 1 dimensional hyperplane b",
+          "similarity": 0.37800151109695435
+        },
+        {
+          "file": "math_meme_2087.jpg",
+          "ocr": "let f be continuous on [a,b] then sapo at = fx) o yesn't",
+          "similarity": 0.3582754135131836
+        },
+        {
+          "file": "math_meme_5753.jpg",
+          "ocr": "let f bea real biective function (e.g. the identity i function). take f°(c-1) [flyour agen | be )) i” | ee >i ) that'svour age!» }",
+          "similarity": 0.3573700189590454
+        },
+        {
+          "file": "math_meme_4105.jpg",
+          "ocr": "give me real sandwich ff a. es ao | — a, i said real sandwich g(x) < f(x) < h(x) and also suppose that then lim f(x) = l. perfect",
+          "similarity": 0.3319137990474701
+        },
+        {
+          "file": "math_meme_3042.jpg",
+          "ocr": "ow me the real hamilton . = = aa, = —_ ss — ames da said the real hamilton no! ar ntrol and h bi eq asymptotic stability",
+          "similarity": 0.33088964223861694
+        },
+        {
+          "file": "math_meme_9532.jpg",
+          "ocr": "oh wow score! this is a continuous function. you can tell it’s a continuous ineton because of the way it is. ny * fe) ri cole st ag ee | made with meriatic",
+          "similarity": 0.3300892114639282
+        },
+        {
+          "file": "math_meme_9886.jpg",
+          "ocr": "j j fadu lim lim fndp",
+          "similarity": 0.32522347569465637
+        },
+        {
+          "file": "math_meme_3856.jpg",
+          "ocr": "184 chapter 17: weak convergence 17.4).. and so on. if we put n; = n(i,?), then we shall have: h(c) := lim fy,(c) exists for every c in c. obviously, 0 < h < 1, and h is non-decreasing on c. for x € r, define the ‘||’ signifying that c decreases strictly to z through c. (in particular, f(c) need not",
+          "similarity": 0.3176846206188202
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "size": 101,
+      "top_terms": [
+        "riemann",
+        "always",
+        "been",
+        "hypothesis",
+        "always_been",
+        "wait",
+        "ing",
+        "riemann_hypothesis",
+        "wrong",
+        "again",
+        "incomplete",
+        "wie",
+        "mean",
+        "ape",
+        "hilbert",
+        "integration",
+        "mas",
+        "proof",
+        "being",
+        "making"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_2346.jpg",
+          "ocr": "always has been p vs np nn hy pothesis —y wie sity of 7 worm wait, it's all unprovable? co) 4 y",
+          "similarity": 0.41572481393814087
+        },
+        {
+          "file": "math_meme_1164.jpg",
+          "ocr": "nurse: sir, you have been sleeping for 1000 years david hilbert: oh boy, | can't wait to see the proof of the riemann hypothesis! ‘2 ee imgflip",
+          "similarity": 0.3978991210460663
+        },
+        {
+          "file": "math_meme_7770.jpg",
+          "ocr": "it always hasn't been likeyt at ¢0 wait, it's all ummmdbders /haveyaniend shitty memes e> e+ uler.on “boiler",
+          "similarity": 0.3878345489501953
+        },
+        {
+          "file": "math_meme_2458.jpg",
+          "ocr": "always have been a —s a uchy-schwai 1z? cc ~ 7) a7. - ua i ) 4",
+          "similarity": 0.3809548318386078
+        },
+        {
+          "file": "math_meme_6627.jpg",
+          "ocr": "i ne ri oy alon dye, are formulating a proof of the riemann hypothesis 161 views",
+          "similarity": 0.38027191162109375
+        },
+        {
+          "file": "math_meme_7301.jpg",
+          "ocr": "always has been oo ~, ar all complex exponentials? a e> ss lier {",
+          "similarity": 0.3651037812232971
+        },
+        {
+          "file": "math_meme_615.jpg",
+          "ocr": "always has been wait is all (co)ends? — ?( ce",
+          "similarity": 0.3637832999229431
+        },
+        {
+          "file": "math_meme_5355.jpg",
+          "ocr": "always has been ——3 = wait it's all 1? toy » st ~",
+          "similarity": 0.3637832701206207
+        },
+        {
+          "file": "math_meme_4307.jpg",
+          "ocr": "2 awe * - . _ r any, there is ne easte there is no tooth fairy, oy —_ and there is no _ proof of the riemann hypothesis",
+          "similarity": 0.3625065088272095
+        },
+        {
+          "file": "math_meme_9330.jpg",
+          "ocr": "riemann integration x sana) ee ss [chesgue i ae \\ ingegracion",
+          "similarity": 0.35351234674453735
+        },
+        {
+          "file": "math_meme_8853.jpg",
+          "ocr": "when you supposedly prove the riemann hypothesis vr y ay l «{ ’ a“ 53 phd 38° .. fodd |",
+          "similarity": 0.3507181704044342
+        },
+        {
+          "file": "math_meme_8850.jpg",
+          "ocr": "ee 4 © =) breaking news riemann announces riemann hypothesis 2.0 5\"",
+          "similarity": 0.3499521017074585
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "size": 27,
+      "top_terms": [
+        "home",
+        "mom",
+        "already",
+        "ery",
+        "mum",
+        "see",
+        "come",
+        "mother",
+        "recursion",
+        "vie",
+        "programming",
+        "diagrams",
+        "mon",
+        "questions",
+        "global",
+        "sin",
+        "convergence",
+        "language",
+        "ray",
+        "parents"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_1639.jpg",
+          "ocr": "me: mom, can we get cryptography mom: no, we have cryptography at home cryptography at home: 218218",
+          "similarity": 0.9339991807937622
+        },
+        {
+          "file": "math_meme_974.jpg",
+          "ocr": "me: mom, can we get a martingale? mom: we have a martingale at home *martingale at home:* {x ren} st o vren",
+          "similarity": 0.9339991807937622
+        },
+        {
+          "file": "math_meme_1985.jpg",
+          "ocr": "me: mom, can we get subsets of g? mom: no, we have subsets at home. subsets at home: g, {}",
+          "similarity": 0.9339991807937622
+        },
+        {
+          "file": "math_meme_9128.jpg",
+          "ocr": "me: mom, can we get some projections? mom: no, we have projections at home. *projections at home:* oznav)> in",
+          "similarity": 0.9339991807937622
+        },
+        {
+          "file": "math_meme_9111.jpg",
+          "ocr": "me: mom, can we get some ultrafilters? mom: no, we have ultrafilters at home. ultrafilters at home: f={acx|zreea}",
+          "similarity": 0.9339991807937622
+        },
+        {
+          "file": "math_meme_4172.jpg",
+          "ocr": "me: mom | want some donuts mom: we have donuts at home donuts at home:",
+          "similarity": 0.8848836421966553
+        },
+        {
+          "file": "math_meme_5010.jpg",
+          "ocr": "mom, can we go to the zoo to see zebras? no, we have zebras at home. zebras at home: (2|",
+          "similarity": 0.8771021962165833
+        },
+        {
+          "file": "math_meme_2039.jpg",
+          "ocr": "me (a mathematician): mom can we get sin(x)? mom(an engineer): no, we already have sin(x) at home. sin(x) at home: x",
+          "similarity": 0.6875618696212769
+        },
+        {
+          "file": "math_meme_9117.jpg",
+          "ocr": "me: can we have recursion? mom: we have recursion at home. recursion at home: me: can we have recursion? mom: we have recursion at home. recursion at home: me: can we have recursion? mom: we have recursion at home. recursion at home: me: can we have recureinn? mom: we have recursion at home recursio",
+          "similarity": 0.653708815574646
+        },
+        {
+          "file": "math_meme_976.jpg",
+          "ocr": "me: mom, can we have a global flow? mom: we already have global flows at home. global flows at home: {the unique flow on r° }",
+          "similarity": 0.5974593162536621
+        },
+        {
+          "file": "math_meme_967.jpg",
+          "ocr": "me: can we go programming? mom: no, we have a programming language at home programming language at home: matlab:",
+          "similarity": 0.5292953252792358
+        },
+        {
+          "file": "math_meme_6068.jpg",
+          "ocr": "me: mom, can we get a single- element field? mom: no",
+          "similarity": 0.4793020784854889
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 119,
+      "top_terms": [
+        "new",
+        "twitter",
+        "likes",
+        "professor",
+        "zero",
+        "multiplication",
+        "retweets",
+        "means",
+        "iphone",
+        "woe",
+        "idea",
+        "android",
+        "twitter_android",
+        "web",
+        "world",
+        "product",
+        "society",
+        "ser",
+        "wea",
+        "mar"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_7589.jpg",
+          "ocr": "daniel litt “y @littmath explaining to the referee that in my paper “wlog” means *with* loss of generality 9:52 am - 20 nov 20 - twitter for iphone 7 retweets 1 quote tweet 147 likes >) td @ %",
+          "similarity": 0.3449626564979553
+        },
+        {
+          "file": "math_meme_9492.jpg",
+          "ocr": "mannigfaltigkeitsbegeisteter brendan ... © @knotbrendan algebraists be like i | | be. analysts be like canst thou draw out leviathan with an hook? or his tongue with a cord which thou lettest down? 3:38 a.m. * 23 jun. 20 - twitter for android 6 retweets 36 likes",
+          "similarity": 0.3343699276447296
+        },
+        {
+          "file": "math_meme_5604.jpg",
+          "ocr": "andrew wea ms @andrewsnotfunny y=mx+b jokes are great but at some point we'll have to draw the line 11:26 am - feb 26, 2021 - twitter for android 13k retweets 567 quote tweets 119.6k likes",
+          "similarity": 0.31884798407554626
+        },
+        {
+          "file": "math_meme_1355.jpg",
+          "ocr": "quarantine ‘em h: @qntm there's a really great joke about non-constructive proofs 1:40 am - 06 jul 20 - twitter web app 30 retweets 101 likes 9° td ~ —",
+          "similarity": 0.31220579147338867
+        },
+        {
+          "file": "math_meme_7490.jpg",
+          "ocr": "donald j. trump @ @realdonaldtrump 7 stop the count! 8:12 am - 05 nov 20 - twitter for iphone 44.2k retweets 103k quote tweets",
+          "similarity": 0.3019331097602844
+        },
+        {
+          "file": "math_meme_4699.jpg",
+          "ocr": "a at&t > 11:57 am vt 79% | ~ casein enc tee ~ got of navier stokes existence and umoothness ea = 8:03 am - 4/30/20 : twitter web app 443 retweets 1,627 likes o td 9g a + marcus shepheard @mshephea 3h replying to @mathematicsucl f what if this approach works? t o3 ty oss [ ~ ucl department of porcine",
+          "similarity": 0.2948543131351471
+        },
+        {
+          "file": "math_meme_669.jpg",
+          "ocr": "marco rubio © @marcorubio & number theory divides numbers into either one class of numbers or another, calls for the understanding of a “integer” theory & then seizes proven theorems in the name of “mathematics” the old number theory used divisibility to divide numbers the new theory uses ramificati",
+          "similarity": 0.29380160570144653
+        },
+        {
+          "file": "math_meme_3128.jpg",
+          "ocr": "anton hilado @anton_hilado \"field with one element\" ae a e\\ } yj i if) a! ® ; 5:44 am - 01 mar 21 - twitter for android",
+          "similarity": 0.2936442792415619
+        },
+        {
+          "file": "math_meme_4701.jpg",
+          "ocr": "existential comics @existentialcoms the greatest trick capitalist propaganda ever pulled was convincing people that freedom\" meant something like \"being able to choose between 27 different flavors of ice cream\", and not having all your vectors linearly indipendent 8:38 pm - 4/18/20 - twitter web app",
+          "similarity": 0.2921990752220154
+        },
+        {
+          "file": "math_meme_7841.jpg",
+          "ocr": "+s ——— ue) professor explaining writing down everythi on the board but not a new concept nding anything \\f —a=— ©",
+          "similarity": 0.2892456352710724
+        },
+        {
+          "file": "math_meme_3498.jpg",
+          "ocr": "michael kinyon @profkinyon - 8/19/20 e confessions that can get your mathematician card revoked © 149 tt 405 © 451 ld ~ brian van der bijl ® @peikos replying to @profkinyon in the spirit of compromise, we will define n to start at 0.5. 5:10 pm - 8/19/20 - twitter for android 1retweet 24 likes",
+          "similarity": 0.2678966224193573
+        },
+        {
+          "file": "math_meme_5603.jpg",
+          "ocr": "gneurshk = @ha_ka_tu | read this joke about the feigenbaum constant. it left me in splits! 10:00 pm - mar 1, 2021 - twitter web app",
+          "similarity": 0.2602396011352539
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "size": 124,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "fermat",
+        "answer",
+        "exercise",
+        "question",
+        "fermat_last",
+        "last_theorem",
+        "left",
+        "last",
+        "too",
+        "fact",
+        "after",
+        "reader",
+        "left_exercise",
+        "let",
+        "power",
+        "polynomial",
+        "any",
+        "true"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_4154.jpg",
+          "ocr": "when you use fermat’s last theorem to proof 2‘(1/3) is irrational a | \\h aye =s ay }/ rs fe rh al wn of s =",
+          "similarity": 0.49617788195610046
+        },
+        {
+          "file": "math_meme_8017.jpg",
+          "ocr": "or there's no answer for my offense, just like the polythagorean theorem — shaquille q'meal — ee azquotes",
+          "similarity": 0.44712167978286743
+        },
+        {
+          "file": "math_meme_5864.jpg",
+          "ocr": "kenneth appel and wolfgang haken’s proof of the four color theorem (1976, colorized)",
+          "similarity": 0.445274293422699
+        },
+        {
+          "file": "math_meme_9295.jpg",
+          "ocr": "disproving fermat’s last theorem. fermat's last theorem hy) x pyt x\" 2) ne + ny ~ nz by the yeet theorem 3) atyfz since n > 2 and by actual math 4) 14+243 by letting « = 1, y = 2, and z=3 but 3=3 ba arithmetic fermat w: vrong,",
+          "similarity": 0.41837209463119507
+        },
+        {
+          "file": "math_meme_4785.jpg",
+          "ocr": "wt. a 7 fermat's last theorem >. sh sq om : »* he f t ge yi ay ae b uge af . 4 ae > hy",
+          "similarity": 0.40921610593795776
+        },
+        {
+          "file": "math_meme_6190.jpg",
+          "ocr": "eee oe ooo fermat’s last theorem simple proof by s.haridas yes, but is there a general proof for flt? this is actually a full proof. still for clarity we will have a few more lines fermat thought of a marvelous proof which a margin was not enough to contain. but this proof need only two sanskrit wor",
+          "similarity": 0.38141870498657227
+        },
+        {
+          "file": "math_meme_4760.jpg",
+          "ocr": "theorem followed by 2-page proof 6 pages of - <= lemmas, followed by theorem, ' 4, followed by 3-line proof",
+          "similarity": 0.37742215394973755
+        },
+        {
+          "file": "math_meme_5868.jpg",
+          "ocr": "\\newcommand{\\proofexercise}{\\begin{proof} the proof is left as an exercise. \\end{proof}}",
+          "similarity": 0.3746541440486908
+        },
+        {
+          "file": "math_meme_5050.jpg",
+          "ocr": "the extra \"degree of freedom\" to prove: the bowl of fruit theorem an apple, a pear and a banana can be equally divided by a single knife-cut. proof exercise.",
+          "similarity": 0.37019699811935425
+        },
+        {
+          "file": "math_meme_5349.jpg",
+          "ocr": "‘math trying t( fer mat s proof: > ‘, me mk sh \\ ‘gu’ (> a fermat, didnt) z actually, have a proof:",
+          "similarity": 0.3689861297607422
+        },
+        {
+          "file": "math_meme_1892.jpg",
+          "ocr": ": i += nh suppose that ¥ @ =prie, @+¢ which contradicts fermat's last theorem v2 is irrational fo ae",
+          "similarity": 0.3680484890937805
+        },
+        {
+          "file": "math_meme_1368.jpg",
+          "ocr": "when you leave a proof as when a proof has been left as an exercise to the reader an exercise to you, the reader a 4, i~ ff ~~. =",
+          "similarity": 0.3447185158729553
+        }
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 124,
+      "top_terms": [
+        "time",
+        "first",
+        "bad",
+        "second",
+        "newton",
+        "dimensions",
+        "derivative",
+        "rule",
+        "pure",
+        "ask",
+        "male",
+        "prove",
+        "year",
+        "groups",
+        "calculating",
+        "turn",
+        "uniform",
+        "order",
+        "sad",
+        "equation"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_8280.jpg",
+          "ocr": "i'm losing dimensions! — time",
+          "similarity": 0.36342108249664307
+        },
+        {
+          "file": "math_meme_1907.jpg",
+          "ocr": "every poopoo time is peepee time but not every peepee time is poopoo time poopoo — peepee ~~ a",
+          "similarity": 0.3629865050315857
+        },
+        {
+          "file": "math_meme_5657.jpg",
+          "ocr": "me after seeing einstein notation for the first time ie re ————— gt hr ( but why, athe sumigone?",
+          "similarity": 0.3376759886741638
+        },
+        {
+          "file": "math_meme_7231.jpg",
+          "ocr": "fj time spent doing actual math [ij time spent choosing the right notation",
+          "similarity": 0.31978529691696167
+        },
+        {
+          "file": "math_meme_2212.jpg",
+          "ocr": "recursively ue first rule of@ defined arithmetic club : s ~ % ne ae iis p is the first ®* recursively defended slay",
+          "similarity": 0.3150363564491272
+        },
+        {
+          "file": "math_meme_8377.jpg",
+          "ocr": "when you get intrest at infinitesimally small time increments ¥ uk si § ey =) ms x",
+          "similarity": 0.30170637369155884
+        },
+        {
+          "file": "math_meme_833.jpg",
+          "ocr": "| live mausoteu im es © riemann back, announces new hypothesis pei) ¥0se: §=declares he got it wrong the first time |\"atiyah can suck it\" - said classtools-net",
+          "similarity": 0.27398931980133057
+        },
+        {
+          "file": "math_meme_4175.jpg",
+          "ocr": "steven strogatz @ ' @stevenstrogatz 3 my daughter just calculated her first derivative! —=— <a. \\hs ¥/ dy { \\e/7¥, a wik e'y pie & _ waget a",
+          "similarity": 0.2674636244773865
+        },
+        {
+          "file": "math_meme_2179.jpg",
+          "ocr": "when you define a metric to yon r” but don't use the euclidean metric for the first time —— 1 eal ae ee “lvehever s@6m open balls li",
+          "similarity": 0.26167184114456177
+        },
+        {
+          "file": "math_meme_5961.jpg",
+          "ocr": "fucking normies: something cannot be 69 and 420 at the same time meanwhile mathematics: is55 a 60 ‘a — . - =. | e",
+          "similarity": 0.2559717297554016
+        },
+        {
+          "file": "math_meme_1211.jpg",
+          "ocr": "the remaimder of this section details my implementation of an algorithm for mam- taining a dt among moving, kinetic points. first proposed for two dimensions by gold [85,86] in 1990, further developed by mostfavafi [68,69] a decade later, then extended to three dimensions by ledoux [65] in 2008, the",
+          "similarity": 0.25380027294158936
+        },
+        {
+          "file": "math_meme_2115.jpg",
+          "ocr": "a pplied fella, first summer course in pure mathematics",
+          "similarity": 0.2524167597293854
+        }
+      ]
+    },
+    {
+      "cluster": 9,
+      "size": 77,
+      "top_terms": [
+        "someone",
+        "better",
+        "nobody",
+        "analysts",
+        "perfect",
+        "ain",
+        "uses",
+        "instead",
+        "sometimes",
+        "calculator",
+        "looks",
+        "asks",
+        "someone_asks",
+        "stay",
+        "perfectly",
+        "things",
+        "powers",
+        "starts",
+        "typing",
+        "square"
+      ],
+      "representatives": [
+        {
+          "file": "math_meme_3069.jpg",
+          "ocr": "her: i'm not perfect. you derserve someone better. meanwhile her:",
+          "similarity": 0.445819616317749
+        },
+        {
+          "file": "math_meme_8025.jpg",
+          "ocr": "when someone asks me what the = square root of -1 is on] ee ab —-— —_ — 5 \\ ss ll",
+          "similarity": 0.3516158163547516
+        },
+        {
+          "file": "math_meme_2323.jpg",
+          "ocr": "when someone uses r instead of € or 6 abs ? why r —>— z g —_—",
+          "similarity": 0.3440650701522827
+        },
+        {
+          "file": "math_meme_5092.jpg",
+          "ocr": "when someone asks to use your phone and starts typing ”p” in the searchbar atl mint lt 12:06 a+ qhp ll pi irrational p",
+          "similarity": 0.32839566469192505
+        },
+        {
+          "file": "math_meme_5254.jpg",
+          "ocr": "when someone asks you what the rilliog field is ce we i. of ( or oe: s on bq) lxg oy vxy + vy x, =0",
+          "similarity": 0.31021958589553833
+        },
+        {
+          "file": "math_meme_5063.jpg",
+          "ocr": "ain't nobody fresher than my muh'tuckin’ ye me rih i",
+          "similarity": 0.2853602170944214
+        },
+        {
+          "file": "math_meme_3826.jpg",
+          "ocr": "—— “ 4 i. ay when someone asks i a o/draw a planar k7 one shall simply ator",
+          "similarity": 0.26887282729148865
+        },
+        {
+          "file": "math_meme_5419.jpg",
+          "ocr": ": analysts and applied mathe i ong like 2 better woba al number categ us alelehicts bs wu theorist pe ) hg >» 6 “> i ~~ <a ae (",
+          "similarity": 0.2633879780769348
+        },
+        {
+          "file": "math_meme_8537.jpg",
+          "ocr": "‘>|. a (edy i xx a rez — \\) » 4 y but better.",
+          "similarity": 0.2587144672870636
+        },
+        {
+          "file": "math_meme_4437.jpg",
+          "ocr": "sometimes\\theiside(chick@tm ~ a g2 eo we 0 ie ge ow _ny wi i ain't evenia cuiek. it’s",
+          "similarity": 0.23760122060775757
+        },
+        {
+          "file": "math_meme_2836.jpg",
+          "ocr": "when someone uses the term “canonical” to describe everything in their paper = | cy pure mathematicians physicists",
+          "similarity": 0.2367417961359024
+        },
+        {
+          "file": "math_meme_3182.jpg",
+          "ocr": "@ boarbarktree uses adobe animate recibié una respuesta boarbarktree uses adobe animate i've officially started packing | a & ae keith millar looks to me like you've officially finished packing e",
+          "similarity": 0.2306991070508957
+        }
+      ]
+    }
+  ]
+}

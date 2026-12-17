@@ -1,0 +1,6 @@
+OCR 1993 prose docs 1383 math docs 410
+embeddings (410, 384) seconds 2.19
+min_size 8 topics 18 outliers 86 secs 5.86
+min_size 15 topics 12 outliers 104 secs 0.65
+min_size 25 topics 7 outliers 136 secs 0.65
+min_size 40 topics 2 outliers 110 secs 0.64

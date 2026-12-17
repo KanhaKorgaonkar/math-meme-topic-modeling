@@ -1,0 +1,43 @@
+{
+  "rubric": {
+    "clear_joke": "yes if the image has an identifiable visual or textual punchline; no for ordinary articles, textbook pages, or reference lists",
+    "topic_fit": "yes if the central mathematical idea matches at least one of the assigned topic's five leading terms; unclear for multi-topic collages or very broad expressions",
+    "method": "One highest-posterior and one seeded random assigned image per topic; unblinded qualitative review of 34 images. Ratings are judgments, not ground truth."
+  },
+  "ratings": [
+    [2,0,"top_probability","math_meme_6676.jpg","yes","unclear","multi-topic collage"],
+    [2,0,"random","math_meme_9134.jpg","yes","no","Mersenne-prime joke in proof topic"],
+    [2,1,"top_probability","math_meme_8891.jpg","no","no","arXiv article screenshot"],
+    [2,1,"random","math_meme_2770.jpg","no","yes","fractional-derivative textbook excerpt"],
+    [3,0,"top_probability","math_meme_6676.jpg","yes","unclear","multi-topic collage"],
+    [3,0,"random","math_meme_9295.jpg","yes","yes","false Fermat proof joke"],
+    [3,1,"top_probability","math_meme_6584.jpg","no","yes","long Cantor/infinity explanation"],
+    [3,1,"random","math_meme_492.jpg","yes","no","graph-theorist joke in set/group topic"],
+    [3,2,"top_probability","math_meme_8891.jpg","no","no","arXiv article screenshot"],
+    [3,2,"random","math_meme_8135.jpg","yes","no","financial-math joke in set/function topic"],
+    [12,0,"top_probability","math_meme_9509.jpg","no","yes","Fourier-theorem textbook excerpt"],
+    [12,0,"random","math_meme_5050.jpg","yes","yes","bowl-of-fruit theorem proof joke"],
+    [12,1,"top_probability","math_meme_6343.jpg","no","no","zeta-function reference list"],
+    [12,1,"random","math_meme_9371.jpg","no","no","textbook number-factorization excerpt"],
+    [12,2,"top_probability","math_meme_6676.jpg","yes","unclear","multi-topic collage"],
+    [12,2,"random","math_meme_7010.jpg","yes","yes","Cantor/set-theory reaction meme"],
+    [12,3,"top_probability","math_meme_6397.jpg","yes","yes","36 proof-method jokes"],
+    [12,3,"random","math_meme_7234.jpg","yes","no","category/group theory rather than proof"],
+    [12,4,"top_probability","math_meme_2556.jpg","yes","yes","false arithmetic proof"],
+    [12,4,"random","math_meme_1364.jpg","yes","yes","number expressions applied to fiction"],
+    [12,5,"top_probability","math_meme_7337.jpg","yes","no","platonic-solids personality chart"],
+    [12,5,"random","math_meme_8401.jpg","yes","yes","Weierstrass-function joke"],
+    [12,6,"top_probability","math_meme_2946.jpg","no","yes","Riemann-hypothesis pseudo-proof webpage"],
+    [12,6,"random","math_meme_9340.jpg","yes","unclear","multi-concept emoji math image"],
+    [12,7,"top_probability","math_meme_6584.jpg","no","yes","long Cantor/infinity explanation"],
+    [12,7,"random","math_meme_2186.jpg","yes","no","textbook-exercise joke"],
+    [12,8,"top_probability","math_meme_7540.jpg","yes","yes","Riemann-hypothesis comic"],
+    [12,8,"random","math_meme_9843.jpg","yes","yes","integration reaction meme"],
+    [12,9,"top_probability","math_meme_3956.jpg","no","unclear","arXiv article screenshot"],
+    [12,9,"random","math_meme_2797.jpg","yes","no","SpongeBob topology joke"],
+    [12,10,"top_probability","math_meme_9683.jpg","no","unclear","long quantum-system prose"],
+    [12,10,"random","math_meme_9771.jpg","yes","yes","topology versus expectation meme"],
+    [12,11,"top_probability","math_meme_3022.jpg","yes","yes","birthday proof chart"],
+    [12,11,"random","math_meme_5483.jpg","yes","yes","Cantor/set-theory gymnastics meme"]
+  ]
+}

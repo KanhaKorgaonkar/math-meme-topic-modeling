@@ -1,0 +1,5573 @@
+{
+  "n_documents": 410,
+  "model": "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+  "candidate_labels": [
+    "proofs and theorems",
+    "sets, groups, or topology",
+    "functions and calculus",
+    "numbers, primes, or sums"
+  ],
+  "hypothesis_template": "This mathematics meme is about {}.",
+  "multi_label": true,
+  "top_label_counts": {
+    "numbers, primes, or sums": 202,
+    "functions and calculus": 46,
+    "proofs and theorems": 105,
+    "sets, groups, or topology": 57
+  },
+  "top_score_at_least_0_8": 132,
+  "two_or_more_labels_at_least_0_5": 95,
+  "runtime_seconds": 27.54,
+  "records": [
+    {
+      "file": "math_meme_110.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5257423520088196,
+        "functions and calculus": 0.19093231856822968,
+        "sets, groups, or topology": 0.1205374076962471,
+        "proofs and theorems": 0.06800182163715363
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5257423520088196,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1132.jpg",
+      "scores": {
+        "functions and calculus": 0.8098700046539307,
+        "proofs and theorems": 0.5718511939048767,
+        "numbers, primes, or sums": 0.5294909477233887,
+        "sets, groups, or topology": 0.025341656059026718
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8098700046539307,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1144.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4750394821166992,
+        "functions and calculus": 0.13171593844890594,
+        "sets, groups, or topology": 0.11474430561065674,
+        "proofs and theorems": 0.03697291389107704
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4750394821166992,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1164.jpg",
+      "scores": {
+        "proofs and theorems": 0.7066208720207214,
+        "numbers, primes, or sums": 0.3286273181438446,
+        "sets, groups, or topology": 0.09949073940515518,
+        "functions and calculus": 0.008454879745841026
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7066208720207214,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_1191.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.18880532681941986,
+        "functions and calculus": 0.12322137504816055,
+        "proofs and theorems": 0.03625582531094551,
+        "sets, groups, or topology": 0.010786622762680054
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.18880532681941986,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1211.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.055587414652109146,
+        "functions and calculus": 0.04642751067876816,
+        "sets, groups, or topology": 0.012642279267311096,
+        "proofs and theorems": 0.0029023531824350357
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.055587414652109146,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1227.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.11669322848320007,
+        "numbers, primes, or sums": 0.052745405584573746,
+        "functions and calculus": 0.018889155238866806,
+        "proofs and theorems": 0.005442540626972914
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.11669322848320007,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1249.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.44895368814468384,
+        "sets, groups, or topology": 0.3269973695278168,
+        "proofs and theorems": 0.038610782474279404,
+        "functions and calculus": 0.011458332650363445
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.44895368814468384,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1283.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.12300259619951248,
+        "proofs and theorems": 0.015290691517293453,
+        "sets, groups, or topology": 0.014540142379701138,
+        "functions and calculus": 0.002752229105681181
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.12300259619951248,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1291.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7129115462303162,
+        "proofs and theorems": 0.31226083636283875,
+        "sets, groups, or topology": 0.22610950469970703,
+        "functions and calculus": 0.126609668135643
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7129115462303162,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1301.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.04853181540966034,
+        "sets, groups, or topology": 0.005684466101229191,
+        "proofs and theorems": 0.002897353144362569,
+        "functions and calculus": 0.0025855684652924538
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.04853181540966034,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1329.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7151650190353394,
+        "sets, groups, or topology": 0.46012765169143677,
+        "functions and calculus": 0.05800066143274307,
+        "proofs and theorems": 0.022684819996356964
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7151650190353394,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1363.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8214051723480225,
+        "functions and calculus": 0.6750327944755554,
+        "proofs and theorems": 0.5839856863021851,
+        "sets, groups, or topology": 0.19095490872859955
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8214051723480225,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_1364.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3968626856803894,
+        "sets, groups, or topology": 0.056828293949365616,
+        "functions and calculus": 0.0053829168900847435,
+        "proofs and theorems": 0.003639397444203496
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3968626856803894,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1368.jpg",
+      "scores": {
+        "proofs and theorems": 0.7459307909011841,
+        "numbers, primes, or sums": 0.5774509906768799,
+        "sets, groups, or topology": 0.07104384899139404,
+        "functions and calculus": 0.01269757654517889
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7459307909011841,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1373.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8780075907707214,
+        "functions and calculus": 0.1931939274072647,
+        "sets, groups, or topology": 0.1321077197790146,
+        "proofs and theorems": 0.11286088079214096
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8780075907707214,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1375.jpg",
+      "scores": {
+        "functions and calculus": 0.6999760270118713,
+        "numbers, primes, or sums": 0.35211876034736633,
+        "proofs and theorems": 0.14725179970264435,
+        "sets, groups, or topology": 0.026928186416625977
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6999760270118713,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_1401.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.9058608412742615,
+        "numbers, primes, or sums": 0.8211442232131958,
+        "functions and calculus": 0.4542408287525177,
+        "proofs and theorems": 0.08560580015182495
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.9058608412742615,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_141.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5278394818305969,
+        "sets, groups, or topology": 0.10653679817914963,
+        "proofs and theorems": 0.029808394610881805,
+        "functions and calculus": 0.010275947861373425
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5278394818305969,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1452.jpg",
+      "scores": {
+        "functions and calculus": 0.6503879427909851,
+        "numbers, primes, or sums": 0.4066367447376251,
+        "proofs and theorems": 0.14324180781841278,
+        "sets, groups, or topology": 0.050818681716918945
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6503879427909851,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_1487.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.48983415961265564,
+        "proofs and theorems": 0.16227596998214722,
+        "sets, groups, or topology": 0.08567185699939728,
+        "functions and calculus": 0.05468830093741417
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.48983415961265564,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1524.jpg",
+      "scores": {
+        "proofs and theorems": 0.8862701654434204,
+        "numbers, primes, or sums": 0.5134864449501038,
+        "sets, groups, or topology": 0.098625548183918,
+        "functions and calculus": 0.01070780586451292
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8862701654434204,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1534.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.7258299589157104,
+        "numbers, primes, or sums": 0.17679481208324432,
+        "functions and calculus": 0.03452792763710022,
+        "proofs and theorems": 0.016264472156763077
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.7258299589157104,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_160.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.41770464181900024,
+        "sets, groups, or topology": 0.11631123721599579,
+        "functions and calculus": 0.03875979408621788,
+        "proofs and theorems": 0.02624017558991909
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.41770464181900024,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1673.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6951989531517029,
+        "numbers, primes, or sums": 0.5568742156028748,
+        "proofs and theorems": 0.14291653037071228,
+        "functions and calculus": 0.10410423576831818
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6951989531517029,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_169.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4934348165988922,
+        "proofs and theorems": 0.06312866508960724,
+        "sets, groups, or topology": 0.020972831174731255,
+        "functions and calculus": 0.0046872664242982864
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4934348165988922,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_17.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6333639025688171,
+        "proofs and theorems": 0.5821985602378845,
+        "numbers, primes, or sums": 0.49916306138038635,
+        "functions and calculus": 0.40921729803085327
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6333639025688171,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_1735.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.540988564491272,
+        "sets, groups, or topology": 0.29437294602394104,
+        "proofs and theorems": 0.06286565214395523,
+        "functions and calculus": 0.04201246798038483
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.540988564491272,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1740.jpg",
+      "scores": {
+        "proofs and theorems": 0.9891047477722168,
+        "numbers, primes, or sums": 0.3548591732978821,
+        "sets, groups, or topology": 0.10660106688737869,
+        "functions and calculus": 0.021246908232569695
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9891047477722168,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_1786.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5778396725654602,
+        "proofs and theorems": 0.057019464671611786,
+        "sets, groups, or topology": 0.030500726774334908,
+        "functions and calculus": 0.01371479406952858
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5778396725654602,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_1834.jpg",
+      "scores": {
+        "proofs and theorems": 0.9193497896194458,
+        "numbers, primes, or sums": 0.18671663105487823,
+        "functions and calculus": 0.12382623553276062,
+        "sets, groups, or topology": 0.02325400337576866
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9193497896194458,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_186.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.911952555179596,
+        "proofs and theorems": 0.5124127864837646,
+        "functions and calculus": 0.06985840946435928,
+        "sets, groups, or topology": 0.04610629007220268
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.911952555179596,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_188.jpg",
+      "scores": {
+        "proofs and theorems": 0.9672852158546448,
+        "numbers, primes, or sums": 0.2108704000711441,
+        "functions and calculus": 0.02237541787326336,
+        "sets, groups, or topology": 0.014317383989691734
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9672852158546448,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_1925.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2916313707828522,
+        "sets, groups, or topology": 0.09304135292768478,
+        "proofs and theorems": 0.03445179760456085,
+        "functions and calculus": 0.011765819974243641
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2916313707828522,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_1932.jpg",
+      "scores": {
+        "proofs and theorems": 0.9746294021606445,
+        "numbers, primes, or sums": 0.6368581652641296,
+        "functions and calculus": 0.3221992552280426,
+        "sets, groups, or topology": 0.03913633152842522
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9746294021606445,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2041.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.37890323996543884,
+        "proofs and theorems": 0.2049059271812439,
+        "sets, groups, or topology": 0.08942879736423492,
+        "functions and calculus": 0.028911706060171127
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.37890323996543884,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2084.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.23970583081245422,
+        "sets, groups, or topology": 0.18816280364990234,
+        "proofs and theorems": 0.03294006362557411,
+        "functions and calculus": 0.0031970932614058256
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.23970583081245422,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2093.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6200925707817078,
+        "functions and calculus": 0.2684381604194641,
+        "sets, groups, or topology": 0.10785187780857086,
+        "proofs and theorems": 0.07288054376840591
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6200925707817078,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2156.jpg",
+      "scores": {
+        "proofs and theorems": 0.9435880780220032,
+        "numbers, primes, or sums": 0.3235371708869934,
+        "sets, groups, or topology": 0.05683821439743042,
+        "functions and calculus": 0.02379821054637432
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9435880780220032,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2159.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.4543253779411316,
+        "numbers, primes, or sums": 0.4508821964263916,
+        "proofs and theorems": 0.11624369025230408,
+        "functions and calculus": 0.10085693746805191
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.4543253779411316,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2163.jpg",
+      "scores": {
+        "functions and calculus": 0.5225200057029724,
+        "numbers, primes, or sums": 0.25304895639419556,
+        "proofs and theorems": 0.05471942573785782,
+        "sets, groups, or topology": 0.047854941338300705
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.5225200057029724,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_2171.jpg",
+      "scores": {
+        "functions and calculus": 0.9435251951217651,
+        "proofs and theorems": 0.9172654151916504,
+        "numbers, primes, or sums": 0.8433947563171387,
+        "sets, groups, or topology": 0.06503204256296158
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.9435251951217651,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2175.jpg",
+      "scores": {
+        "proofs and theorems": 0.41930925846099854,
+        "numbers, primes, or sums": 0.18372267484664917,
+        "sets, groups, or topology": 0.05445154011249542,
+        "functions and calculus": 0.00629412941634655
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.41930925846099854,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2179.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6786928176879883,
+        "numbers, primes, or sums": 0.23264551162719727,
+        "proofs and theorems": 0.07092882692813873,
+        "functions and calculus": 0.02138352207839489
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6786928176879883,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_2186.jpg",
+      "scores": {
+        "functions and calculus": 0.29713982343673706,
+        "numbers, primes, or sums": 0.19037455320358276,
+        "sets, groups, or topology": 0.029318422079086304,
+        "proofs and theorems": 0.01306415256112814
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.29713982343673706,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2192.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8072553277015686,
+        "functions and calculus": 0.6768779158592224,
+        "sets, groups, or topology": 0.25423464179039,
+        "proofs and theorems": 0.0694221705198288
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8072553277015686,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_2193.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9580631256103516,
+        "functions and calculus": 0.2160094976425171,
+        "proofs and theorems": 0.20114143192768097,
+        "sets, groups, or topology": 0.06913408637046814
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9580631256103516,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2197.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.31462717056274414,
+        "sets, groups, or topology": 0.07985533773899078,
+        "functions and calculus": 0.07226712256669998,
+        "proofs and theorems": 0.042397670447826385
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.31462717056274414,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2199.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5852567553520203,
+        "functions and calculus": 0.05295918509364128,
+        "sets, groups, or topology": 0.028116965666413307,
+        "proofs and theorems": 0.027457470074295998
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5852567553520203,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2231.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.0837741270661354,
+        "sets, groups, or topology": 0.022369084879755974,
+        "proofs and theorems": 0.006753811612725258,
+        "functions and calculus": 0.00593932718038559
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.0837741270661354,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2244.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5250318646430969,
+        "sets, groups, or topology": 0.44247156381607056,
+        "proofs and theorems": 0.09351462870836258,
+        "functions and calculus": 0.06760185956954956
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5250318646430969,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2253.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8841195702552795,
+        "numbers, primes, or sums": 0.383680522441864,
+        "functions and calculus": 0.22097615897655487,
+        "proofs and theorems": 0.05297150835394859
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8841195702552795,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_2326.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.572211742401123,
+        "functions and calculus": 0.28002044558525085,
+        "proofs and theorems": 0.05755746364593506,
+        "sets, groups, or topology": 0.05095694214105606
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.572211742401123,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_234.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9094251394271851,
+        "sets, groups, or topology": 0.10780118405818939,
+        "functions and calculus": 0.09854521602392197,
+        "proofs and theorems": 0.052209895104169846
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9094251394271851,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2348.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3285463750362396,
+        "sets, groups, or topology": 0.18927405774593353,
+        "proofs and theorems": 0.02242737077176571,
+        "functions and calculus": 0.009911567904055119
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3285463750362396,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2356.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.19499942660331726,
+        "functions and calculus": 0.0506783127784729,
+        "sets, groups, or topology": 0.038377221673727036,
+        "proofs and theorems": 0.024767490103840828
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.19499942660331726,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2362.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6017223596572876,
+        "proofs and theorems": 0.14950776100158691,
+        "functions and calculus": 0.1251993328332901,
+        "sets, groups, or topology": 0.0536089688539505
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6017223596572876,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2367.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8385460376739502,
+        "sets, groups, or topology": 0.6259397268295288,
+        "proofs and theorems": 0.09445320069789886,
+        "functions and calculus": 0.04868772253394127
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8385460376739502,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_2370.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3359541893005371,
+        "sets, groups, or topology": 0.3010345995426178,
+        "proofs and theorems": 0.035513825714588165,
+        "functions and calculus": 0.004307183437049389
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3359541893005371,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2377.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2644909620285034,
+        "functions and calculus": 0.06184346228837967,
+        "sets, groups, or topology": 0.05203484743833542,
+        "proofs and theorems": 0.010904613882303238
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2644909620285034,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2395.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.5367235541343689,
+        "functions and calculus": 0.40733397006988525,
+        "numbers, primes, or sums": 0.15236727893352509,
+        "proofs and theorems": 0.13108864426612854
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.5367235541343689,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_2439.jpg",
+      "scores": {
+        "functions and calculus": 0.6675182580947876,
+        "numbers, primes, or sums": 0.5369665622711182,
+        "sets, groups, or topology": 0.2221028357744217,
+        "proofs and theorems": 0.10139837861061096
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6675182580947876,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2457.jpg",
+      "scores": {
+        "functions and calculus": 0.2255699336528778,
+        "numbers, primes, or sums": 0.05820315331220627,
+        "sets, groups, or topology": 0.01808752305805683,
+        "proofs and theorems": 0.010442434810101986
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.2255699336528778,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2487.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2725459039211273,
+        "sets, groups, or topology": 0.08036574721336365,
+        "proofs and theorems": 0.06517377495765686,
+        "functions and calculus": 0.04510761797428131
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2725459039211273,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2537.jpg",
+      "scores": {
+        "proofs and theorems": 0.9476661086082458,
+        "functions and calculus": 0.5891321897506714,
+        "numbers, primes, or sums": 0.40523457527160645,
+        "sets, groups, or topology": 0.12258020043373108
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9476661086082458,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_2556.jpg",
+      "scores": {
+        "functions and calculus": 0.6423855423927307,
+        "numbers, primes, or sums": 0.3862098753452301,
+        "proofs and theorems": 0.14095021784305573,
+        "sets, groups, or topology": 0.0223428625613451
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6423855423927307,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_2611.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.747138500213623,
+        "proofs and theorems": 0.3099408447742462,
+        "functions and calculus": 0.20865683257579803,
+        "sets, groups, or topology": 0.028069883584976196
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.747138500213623,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2616.jpg",
+      "scores": {
+        "proofs and theorems": 0.9666011929512024,
+        "numbers, primes, or sums": 0.4908272922039032,
+        "sets, groups, or topology": 0.2811400294303894,
+        "functions and calculus": 0.07885263860225677
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9666011929512024,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2637.jpg",
+      "scores": {
+        "proofs and theorems": 0.521390974521637,
+        "numbers, primes, or sums": 0.13438788056373596,
+        "sets, groups, or topology": 0.06305307149887085,
+        "functions and calculus": 0.017409468069672585
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.521390974521637,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2671.jpg",
+      "scores": {
+        "functions and calculus": 0.45090174674987793,
+        "numbers, primes, or sums": 0.35476332902908325,
+        "proofs and theorems": 0.06735999137163162,
+        "sets, groups, or topology": 0.019360100850462914
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.45090174674987793,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2678.jpg",
+      "scores": {
+        "functions and calculus": 0.3227587044239044,
+        "numbers, primes, or sums": 0.2469262033700943,
+        "proofs and theorems": 0.1482381671667099,
+        "sets, groups, or topology": 0.058027371764183044
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.3227587044239044,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2704.jpg",
+      "scores": {
+        "proofs and theorems": 0.9175443053245544,
+        "numbers, primes, or sums": 0.4083547592163086,
+        "sets, groups, or topology": 0.06179538741707802,
+        "functions and calculus": 0.014998180791735649
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9175443053245544,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2715.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.47195544838905334,
+        "numbers, primes, or sums": 0.2899821102619171,
+        "functions and calculus": 0.1969076693058014,
+        "proofs and theorems": 0.04804578050971031
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.47195544838905334,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2758.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5033283233642578,
+        "functions and calculus": 0.27206581830978394,
+        "sets, groups, or topology": 0.08161661028862,
+        "proofs and theorems": 0.06572074443101883
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5033283233642578,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2770.jpg",
+      "scores": {
+        "functions and calculus": 0.9653095006942749,
+        "numbers, primes, or sums": 0.6433800458908081,
+        "proofs and theorems": 0.3153916001319885,
+        "sets, groups, or topology": 0.021641843020915985
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.9653095006942749,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2792.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7120805978775024,
+        "functions and calculus": 0.19882015883922577,
+        "sets, groups, or topology": 0.033616241067647934,
+        "proofs and theorems": 0.01326244417577982
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7120805978775024,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2797.jpg",
+      "scores": {
+        "functions and calculus": 0.88881915807724,
+        "sets, groups, or topology": 0.7367983460426331,
+        "numbers, primes, or sums": 0.4141865372657776,
+        "proofs and theorems": 0.20577837526798248
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.88881915807724,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_2798.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.30774956941604614,
+        "numbers, primes, or sums": 0.29646918177604675,
+        "proofs and theorems": 0.032315682619810104,
+        "functions and calculus": 0.026828080415725708
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.30774956941604614,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_288.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.18298453092575073,
+        "sets, groups, or topology": 0.07987859845161438,
+        "proofs and theorems": 0.03138936683535576,
+        "functions and calculus": 0.006448301021009684
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.18298453092575073,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2909.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7867216467857361,
+        "functions and calculus": 0.07139848917722702,
+        "proofs and theorems": 0.04049590229988098,
+        "sets, groups, or topology": 0.037824396044015884
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7867216467857361,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2913.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.9767025709152222,
+        "numbers, primes, or sums": 0.5531225204467773,
+        "proofs and theorems": 0.05082756280899048,
+        "functions and calculus": 0.007555583491921425
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.9767025709152222,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_2924.jpg",
+      "scores": {
+        "proofs and theorems": 0.974091112613678,
+        "numbers, primes, or sums": 0.23326340317726135,
+        "sets, groups, or topology": 0.02323884144425392,
+        "functions and calculus": 0.01569734513759613
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.974091112613678,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2946.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8563085198402405,
+        "proofs and theorems": 0.8494493365287781,
+        "functions and calculus": 0.43165791034698486,
+        "sets, groups, or topology": 0.15137703716754913
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8563085198402405,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2962.jpg",
+      "scores": {
+        "proofs and theorems": 0.8332725763320923,
+        "numbers, primes, or sums": 0.24999092519283295,
+        "sets, groups, or topology": 0.04084273427724838,
+        "functions and calculus": 0.028563493862748146
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8332725763320923,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_2968.jpg",
+      "scores": {
+        "proofs and theorems": 0.4795066714286804,
+        "numbers, primes, or sums": 0.30703824758529663,
+        "functions and calculus": 0.10396959632635117,
+        "sets, groups, or topology": 0.05187739431858063
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.4795066714286804,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_2996.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.41753089427948,
+        "sets, groups, or topology": 0.15345527231693268,
+        "proofs and theorems": 0.07217953354120255,
+        "functions and calculus": 0.04894781485199928
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.41753089427948,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3010.jpg",
+      "scores": {
+        "proofs and theorems": 0.9582915306091309,
+        "numbers, primes, or sums": 0.2334967404603958,
+        "functions and calculus": 0.028031568974256516,
+        "sets, groups, or topology": 0.025690902024507523
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9582915306091309,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_3022.jpg",
+      "scores": {
+        "proofs and theorems": 0.9718289971351624,
+        "sets, groups, or topology": 0.9275888204574585,
+        "numbers, primes, or sums": 0.9184826016426086,
+        "functions and calculus": 0.8518158793449402
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9718289971351624,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "sets, groups, or topology",
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_3034.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.956497848033905,
+        "functions and calculus": 0.9083079695701599,
+        "sets, groups, or topology": 0.21449466049671173,
+        "proofs and theorems": 0.12071315199136734
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.956497848033905,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_3042.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3538651168346405,
+        "proofs and theorems": 0.10040562599897385,
+        "sets, groups, or topology": 0.09322544187307358,
+        "functions and calculus": 0.048766911029815674
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3538651168346405,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3061.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5604001879692078,
+        "proofs and theorems": 0.041897863149642944,
+        "sets, groups, or topology": 0.03321698307991028,
+        "functions and calculus": 0.0105798514559865
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5604001879692078,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3104.jpg",
+      "scores": {
+        "proofs and theorems": 0.9132382869720459,
+        "numbers, primes, or sums": 0.7775461077690125,
+        "sets, groups, or topology": 0.10556063801050186,
+        "functions and calculus": 0.06422793865203857
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9132382869720459,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3128.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5634477138519287,
+        "functions and calculus": 0.4535495936870575,
+        "sets, groups, or topology": 0.23241406679153442,
+        "proofs and theorems": 0.1625286489725113
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5634477138519287,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3134.jpg",
+      "scores": {
+        "functions and calculus": 0.7293494343757629,
+        "numbers, primes, or sums": 0.5921473503112793,
+        "proofs and theorems": 0.09257090836763382,
+        "sets, groups, or topology": 0.0780520960688591
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.7293494343757629,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3186.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.36039188504219055,
+        "sets, groups, or topology": 0.1561136543750763,
+        "proofs and theorems": 0.07079506665468216,
+        "functions and calculus": 0.024301854893565178
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.36039188504219055,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3193.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.33477115631103516,
+        "sets, groups, or topology": 0.0459434799849987,
+        "proofs and theorems": 0.026118427515029907,
+        "functions and calculus": 0.015026099048554897
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.33477115631103516,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3238.jpg",
+      "scores": {
+        "proofs and theorems": 0.8672202825546265,
+        "numbers, primes, or sums": 0.4729324281215668,
+        "sets, groups, or topology": 0.05190451070666313,
+        "functions and calculus": 0.03055449388921261
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8672202825546265,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_3250.jpg",
+      "scores": {
+        "functions and calculus": 0.3955715000629425,
+        "numbers, primes, or sums": 0.3384726345539093,
+        "sets, groups, or topology": 0.07502374053001404,
+        "proofs and theorems": 0.0526113323867321
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.3955715000629425,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3325.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2002137303352356,
+        "sets, groups, or topology": 0.06393253058195114,
+        "proofs and theorems": 0.03706200420856476,
+        "functions and calculus": 0.015686342492699623
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2002137303352356,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3377.jpg",
+      "scores": {
+        "proofs and theorems": 0.8547543287277222,
+        "numbers, primes, or sums": 0.7440320253372192,
+        "sets, groups, or topology": 0.09094666689634323,
+        "functions and calculus": 0.049670569598674774
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8547543287277222,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3393.jpg",
+      "scores": {
+        "proofs and theorems": 0.8920261263847351,
+        "numbers, primes, or sums": 0.5260528922080994,
+        "sets, groups, or topology": 0.2067105770111084,
+        "functions and calculus": 0.0813329741358757
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8920261263847351,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3448.jpg",
+      "scores": {
+        "proofs and theorems": 0.6168032288551331,
+        "sets, groups, or topology": 0.5826611518859863,
+        "numbers, primes, or sums": 0.45168498158454895,
+        "functions and calculus": 0.22284579277038574
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6168032288551331,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_3475.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9512187838554382,
+        "proofs and theorems": 0.9194841384887695,
+        "functions and calculus": 0.34541478753089905,
+        "sets, groups, or topology": 0.062479808926582336
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9512187838554382,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_3585.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.963763415813446,
+        "numbers, primes, or sums": 0.5817314982414246,
+        "proofs and theorems": 0.15954653918743134,
+        "functions and calculus": 0.13089519739151
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.963763415813446,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_363.jpg",
+      "scores": {
+        "functions and calculus": 0.40923720598220825,
+        "numbers, primes, or sums": 0.3336813747882843,
+        "sets, groups, or topology": 0.26631027460098267,
+        "proofs and theorems": 0.04077644646167755
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.40923720598220825,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3640.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.46229904890060425,
+        "functions and calculus": 0.16843684017658234,
+        "proofs and theorems": 0.05060617998242378,
+        "sets, groups, or topology": 0.04490232095122337
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.46229904890060425,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3683.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2758457660675049,
+        "sets, groups, or topology": 0.19082091748714447,
+        "proofs and theorems": 0.08964188396930695,
+        "functions and calculus": 0.037814248353242874
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2758457660675049,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3692.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9771896004676819,
+        "functions and calculus": 0.09109258651733398,
+        "sets, groups, or topology": 0.05708774924278259,
+        "proofs and theorems": 0.03278437256813049
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9771896004676819,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3739.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5155560970306396,
+        "sets, groups, or topology": 0.05651981756091118,
+        "proofs and theorems": 0.037736792117357254,
+        "functions and calculus": 0.02318652532994747
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5155560970306396,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3794.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.893011212348938,
+        "sets, groups, or topology": 0.45664411783218384,
+        "functions and calculus": 0.2940289378166199,
+        "proofs and theorems": 0.10981453955173492
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.893011212348938,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3796.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.3992808759212494,
+        "numbers, primes, or sums": 0.2659843862056732,
+        "proofs and theorems": 0.06429409980773926,
+        "functions and calculus": 0.007748745381832123
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.3992808759212494,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_380.jpg",
+      "scores": {
+        "proofs and theorems": 0.7173410654067993,
+        "numbers, primes, or sums": 0.40799328684806824,
+        "sets, groups, or topology": 0.07254273444414139,
+        "functions and calculus": 0.017978167161345482
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7173410654067993,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_3802.jpg",
+      "scores": {
+        "proofs and theorems": 0.8527041077613831,
+        "numbers, primes, or sums": 0.7290259599685669,
+        "functions and calculus": 0.5468320250511169,
+        "sets, groups, or topology": 0.10498146712779999
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8527041077613831,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_3835.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.26025277376174927,
+        "sets, groups, or topology": 0.07897492498159409,
+        "proofs and theorems": 0.07566619664430618,
+        "functions and calculus": 0.008486115373671055
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.26025277376174927,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3856.jpg",
+      "scores": {
+        "proofs and theorems": 0.5761744379997253,
+        "functions and calculus": 0.33507898449897766,
+        "numbers, primes, or sums": 0.23906323313713074,
+        "sets, groups, or topology": 0.049119528383016586
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.5761744379997253,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_3862.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.23638339340686798,
+        "sets, groups, or topology": 0.04429516941308975,
+        "proofs and theorems": 0.03702108561992645,
+        "functions and calculus": 0.015255465172231197
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.23638339340686798,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_3928.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7786546349525452,
+        "functions and calculus": 0.2898244261741638,
+        "sets, groups, or topology": 0.12666121125221252,
+        "proofs and theorems": 0.02754104696214199
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7786546349525452,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_3956.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.28763410449028015,
+        "numbers, primes, or sums": 0.18237057328224182,
+        "functions and calculus": 0.06428825110197067,
+        "proofs and theorems": 0.012412688694894314
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.28763410449028015,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4002.jpg",
+      "scores": {
+        "proofs and theorems": 0.8397362232208252,
+        "sets, groups, or topology": 0.6661766767501831,
+        "numbers, primes, or sums": 0.4494250416755676,
+        "functions and calculus": 0.040906816720962524
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8397362232208252,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_4020.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3577410578727722,
+        "sets, groups, or topology": 0.026031143963336945,
+        "proofs and theorems": 0.013492092490196228,
+        "functions and calculus": 0.007229756563901901
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3577410578727722,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4092.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.236550435423851,
+        "proofs and theorems": 0.09501340985298157,
+        "sets, groups, or topology": 0.08754866570234299,
+        "functions and calculus": 0.03573286905884743
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.236550435423851,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4105.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.33886483311653137,
+        "sets, groups, or topology": 0.10297834873199463,
+        "proofs and theorems": 0.0677805244922638,
+        "functions and calculus": 0.006034165620803833
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.33886483311653137,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4118.jpg",
+      "scores": {
+        "proofs and theorems": 0.6026517748832703,
+        "numbers, primes, or sums": 0.5504620671272278,
+        "sets, groups, or topology": 0.17289257049560547,
+        "functions and calculus": 0.06676512956619263
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6026517748832703,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4122.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.7740505337715149,
+        "numbers, primes, or sums": 0.7350410223007202,
+        "proofs and theorems": 0.1948801428079605,
+        "functions and calculus": 0.17693060636520386
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.7740505337715149,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4131.jpg",
+      "scores": {
+        "functions and calculus": 0.9016639590263367,
+        "proofs and theorems": 0.6489038467407227,
+        "numbers, primes, or sums": 0.43222084641456604,
+        "sets, groups, or topology": 0.26162126660346985
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.9016639590263367,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4138.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.43553847074508667,
+        "functions and calculus": 0.11212307214736938,
+        "sets, groups, or topology": 0.11096450686454773,
+        "proofs and theorems": 0.052663370966911316
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.43553847074508667,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4153.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.24768881499767303,
+        "functions and calculus": 0.12451289594173431,
+        "proofs and theorems": 0.04979124665260315,
+        "sets, groups, or topology": 0.018778983503580093
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.24768881499767303,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4154.jpg",
+      "scores": {
+        "proofs and theorems": 0.9642313718795776,
+        "numbers, primes, or sums": 0.45854827761650085,
+        "sets, groups, or topology": 0.12517370283603668,
+        "functions and calculus": 0.030093129724264145
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9642313718795776,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4186.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6219792366027832,
+        "proofs and theorems": 0.13624931871891022,
+        "functions and calculus": 0.04209084063768387,
+        "sets, groups, or topology": 0.028249623253941536
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6219792366027832,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4204.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8133698105812073,
+        "numbers, primes, or sums": 0.25977569818496704,
+        "proofs and theorems": 0.05942649021744728,
+        "functions and calculus": 0.010661771520972252
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8133698105812073,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_4209.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9350784420967102,
+        "functions and calculus": 0.9153289794921875,
+        "sets, groups, or topology": 0.2570996582508087,
+        "proofs and theorems": 0.14601187407970428
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9350784420967102,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_4219.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.22195559740066528,
+        "sets, groups, or topology": 0.08520106226205826,
+        "proofs and theorems": 0.01849537529051304,
+        "functions and calculus": 0.012133165262639523
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.22195559740066528,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4221.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5533424019813538,
+        "functions and calculus": 0.3381749391555786,
+        "sets, groups, or topology": 0.07244256138801575,
+        "proofs and theorems": 0.03887319564819336
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5533424019813538,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4242.jpg",
+      "scores": {
+        "functions and calculus": 0.8001168370246887,
+        "sets, groups, or topology": 0.7138894200325012,
+        "numbers, primes, or sums": 0.3112546503543854,
+        "proofs and theorems": 0.1425149142742157
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8001168370246887,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_4261.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9459754824638367,
+        "functions and calculus": 0.3852018117904663,
+        "proofs and theorems": 0.11563004553318024,
+        "sets, groups, or topology": 0.06951939314603806
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9459754824638367,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4300.jpg",
+      "scores": {
+        "proofs and theorems": 0.30506402254104614,
+        "numbers, primes, or sums": 0.1425093412399292,
+        "sets, groups, or topology": 0.008460707031190395,
+        "functions and calculus": 0.003573646303266287
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.30506402254104614,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4307.jpg",
+      "scores": {
+        "proofs and theorems": 0.7978992462158203,
+        "numbers, primes, or sums": 0.37870895862579346,
+        "sets, groups, or topology": 0.13821475207805634,
+        "functions and calculus": 0.011870689690113068
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7978992462158203,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4315.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.7406837940216064,
+        "numbers, primes, or sums": 0.24796094000339508,
+        "functions and calculus": 0.1821153163909912,
+        "proofs and theorems": 0.03940129652619362
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.7406837940216064,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_4364.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.2601769268512726,
+        "numbers, primes, or sums": 0.2331458479166031,
+        "proofs and theorems": 0.029373804107308388,
+        "functions and calculus": 0.009927493520081043
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.2601769268512726,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4366.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.9339665174484253,
+        "numbers, primes, or sums": 0.48351240158081055,
+        "proofs and theorems": 0.11211562901735306,
+        "functions and calculus": 0.03388848155736923
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.9339665174484253,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_4442.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1323775351047516,
+        "sets, groups, or topology": 0.05646909773349762,
+        "proofs and theorems": 0.01619798317551613,
+        "functions and calculus": 0.009881599806249142
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1323775351047516,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4445.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.42994365096092224,
+        "sets, groups, or topology": 0.2607218623161316,
+        "functions and calculus": 0.016384761780500412,
+        "proofs and theorems": 0.014404715970158577
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.42994365096092224,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4477.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5643434524536133,
+        "functions and calculus": 0.3022738993167877,
+        "proofs and theorems": 0.10999967157840729,
+        "sets, groups, or topology": 0.043568164110183716
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5643434524536133,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4497.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.17875024676322937,
+        "functions and calculus": 0.1773291379213333,
+        "proofs and theorems": 0.05074901878833771,
+        "sets, groups, or topology": 0.01457500271499157
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.17875024676322937,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4503.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4503098428249359,
+        "proofs and theorems": 0.39772820472717285,
+        "functions and calculus": 0.03878559172153473,
+        "sets, groups, or topology": 0.03779800608754158
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4503098428249359,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4521.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.237741157412529,
+        "sets, groups, or topology": 0.01341345626860857,
+        "proofs and theorems": 0.004515247419476509,
+        "functions and calculus": 0.0024529823567718267
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.237741157412529,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4531.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.41342803835868835,
+        "functions and calculus": 0.10808264464139938,
+        "sets, groups, or topology": 0.07135367393493652,
+        "proofs and theorems": 0.05928180366754532
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.41342803835868835,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4539.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.11262296885251999,
+        "sets, groups, or topology": 0.016406310722231865,
+        "proofs and theorems": 0.013750167563557625,
+        "functions and calculus": 0.008660512045025826
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.11262296885251999,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4587.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.38569140434265137,
+        "sets, groups, or topology": 0.15217635035514832,
+        "functions and calculus": 0.07390446215867996,
+        "proofs and theorems": 0.030461115762591362
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.38569140434265137,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4593.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.270729660987854,
+        "sets, groups, or topology": 0.1905905306339264,
+        "proofs and theorems": 0.08387451618909836,
+        "functions and calculus": 0.0318618044257164
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.270729660987854,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4598.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9565401673316956,
+        "functions and calculus": 0.3563861548900604,
+        "sets, groups, or topology": 0.2642040550708771,
+        "proofs and theorems": 0.024820169433951378
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9565401673316956,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4605.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.08573992550373077,
+        "numbers, primes, or sums": 0.05571895092725754,
+        "functions and calculus": 0.012264125049114227,
+        "proofs and theorems": 0.010268611833453178
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.08573992550373077,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4661.jpg",
+      "scores": {
+        "proofs and theorems": 0.9789704084396362,
+        "numbers, primes, or sums": 0.5524448752403259,
+        "sets, groups, or topology": 0.39147570729255676,
+        "functions and calculus": 0.0775005891919136
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9789704084396362,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4669.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7993665337562561,
+        "functions and calculus": 0.5124131441116333,
+        "sets, groups, or topology": 0.15981753170490265,
+        "proofs and theorems": 0.15936379134655
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7993665337562561,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_4672.jpg",
+      "scores": {
+        "proofs and theorems": 0.8753430247306824,
+        "numbers, primes, or sums": 0.41852617263793945,
+        "functions and calculus": 0.11345698684453964,
+        "sets, groups, or topology": 0.057098839432001114
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8753430247306824,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4675.jpg",
+      "scores": {
+        "functions and calculus": 0.6492825150489807,
+        "numbers, primes, or sums": 0.3559785783290863,
+        "sets, groups, or topology": 0.18950767815113068,
+        "proofs and theorems": 0.027026811614632607
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6492825150489807,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_4710.jpg",
+      "scores": {
+        "proofs and theorems": 0.17420902848243713,
+        "numbers, primes, or sums": 0.045520536601543427,
+        "sets, groups, or topology": 0.01833345554769039,
+        "functions and calculus": 0.002359077101573348
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.17420902848243713,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4717.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.3210281431674957,
+        "numbers, primes, or sums": 0.12089180201292038,
+        "proofs and theorems": 0.006551343947649002,
+        "functions and calculus": 0.004087129142135382
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.3210281431674957,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4721.jpg",
+      "scores": {
+        "proofs and theorems": 0.3346957862377167,
+        "numbers, primes, or sums": 0.1594526171684265,
+        "sets, groups, or topology": 0.03687393665313721,
+        "functions and calculus": 0.010827433317899704
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.3346957862377167,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4760.jpg",
+      "scores": {
+        "proofs and theorems": 0.9851419925689697,
+        "numbers, primes, or sums": 0.21523119509220123,
+        "functions and calculus": 0.05966809764504433,
+        "sets, groups, or topology": 0.028243185952305794
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9851419925689697,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4774.jpg",
+      "scores": {
+        "proofs and theorems": 0.6436401009559631,
+        "numbers, primes, or sums": 0.3799428939819336,
+        "sets, groups, or topology": 0.046544622629880905,
+        "functions and calculus": 0.01696973666548729
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6436401009559631,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4790.jpg",
+      "scores": {
+        "proofs and theorems": 0.5050109624862671,
+        "numbers, primes, or sums": 0.21582046151161194,
+        "sets, groups, or topology": 0.04042813181877136,
+        "functions and calculus": 0.0034486891236156225
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.5050109624862671,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4817.jpg",
+      "scores": {
+        "proofs and theorems": 0.8151108026504517,
+        "numbers, primes, or sums": 0.47722533345222473,
+        "sets, groups, or topology": 0.11178411543369293,
+        "functions and calculus": 0.047277212142944336
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8151108026504517,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_4824.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.04801732674241066,
+        "sets, groups, or topology": 0.007920396514236927,
+        "proofs and theorems": 0.0018618495669215918,
+        "functions and calculus": 0.000706216786056757
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.04801732674241066,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4840.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3244697153568268,
+        "functions and calculus": 0.04864940792322159,
+        "proofs and theorems": 0.02910575270652771,
+        "sets, groups, or topology": 0.026789244264364243
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3244697153568268,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4855.jpg",
+      "scores": {
+        "functions and calculus": 0.6184147000312805,
+        "numbers, primes, or sums": 0.3489161431789398,
+        "proofs and theorems": 0.05654489994049072,
+        "sets, groups, or topology": 0.0182309839874506
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6184147000312805,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_4895.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9695382714271545,
+        "proofs and theorems": 0.17944347858428955,
+        "functions and calculus": 0.1301649808883667,
+        "sets, groups, or topology": 0.07308249920606613
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9695382714271545,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_4898.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3468131422996521,
+        "proofs and theorems": 0.17102693021297455,
+        "functions and calculus": 0.1467152237892151,
+        "sets, groups, or topology": 0.09768036752939224
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3468131422996521,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_492.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.10265392065048218,
+        "functions and calculus": 0.04072049632668495,
+        "sets, groups, or topology": 0.027165452018380165,
+        "proofs and theorems": 0.009210791438817978
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.10265392065048218,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_4928.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5694671273231506,
+        "sets, groups, or topology": 0.37769177556037903,
+        "proofs and theorems": 0.12094693630933762,
+        "functions and calculus": 0.03831711411476135
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5694671273231506,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5017.jpg",
+      "scores": {
+        "proofs and theorems": 0.9923670291900635,
+        "functions and calculus": 0.9695576429367065,
+        "numbers, primes, or sums": 0.9029709696769714,
+        "sets, groups, or topology": 0.10858647525310516
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9923670291900635,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5050.jpg",
+      "scores": {
+        "proofs and theorems": 0.9780964255332947,
+        "numbers, primes, or sums": 0.4191940724849701,
+        "sets, groups, or topology": 0.20856469869613647,
+        "functions and calculus": 0.1041460707783699
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9780964255332947,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_5069.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2872375547885895,
+        "functions and calculus": 0.15382574498653412,
+        "sets, groups, or topology": 0.04889671131968498,
+        "proofs and theorems": 0.037820812314748764
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2872375547885895,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5104.jpg",
+      "scores": {
+        "proofs and theorems": 0.425483763217926,
+        "numbers, primes, or sums": 0.19956067204475403,
+        "sets, groups, or topology": 0.11918827891349792,
+        "functions and calculus": 0.00530301034450531
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.425483763217926,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5145.jpg",
+      "scores": {
+        "proofs and theorems": 0.6904292106628418,
+        "numbers, primes, or sums": 0.455427348613739,
+        "functions and calculus": 0.0550960898399353,
+        "sets, groups, or topology": 0.04428730905056
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6904292106628418,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_5197.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6393218040466309,
+        "functions and calculus": 0.45479679107666016,
+        "proofs and theorems": 0.04486518353223801,
+        "sets, groups, or topology": 0.013654613867402077
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6393218040466309,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5200.jpg",
+      "scores": {
+        "functions and calculus": 0.43793851137161255,
+        "numbers, primes, or sums": 0.1728721261024475,
+        "proofs and theorems": 0.050803907215595245,
+        "sets, groups, or topology": 0.0434228889644146
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.43793851137161255,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5242.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9408495426177979,
+        "functions and calculus": 0.5289640426635742,
+        "sets, groups, or topology": 0.0692049190402031,
+        "proofs and theorems": 0.044214729219675064
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9408495426177979,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_5263.jpg",
+      "scores": {
+        "functions and calculus": 0.8007528185844421,
+        "numbers, primes, or sums": 0.6395659446716309,
+        "sets, groups, or topology": 0.06432927399873734,
+        "proofs and theorems": 0.0394471138715744
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8007528185844421,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5318.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.23264090716838837,
+        "sets, groups, or topology": 0.0832807645201683,
+        "proofs and theorems": 0.05664503946900368,
+        "functions and calculus": 0.018506566062569618
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.23264090716838837,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5320.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8169783353805542,
+        "numbers, primes, or sums": 0.20093609392642975,
+        "proofs and theorems": 0.12473645061254501,
+        "functions and calculus": 0.06927461177110672
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8169783353805542,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_5349.jpg",
+      "scores": {
+        "proofs and theorems": 0.548373281955719,
+        "numbers, primes, or sums": 0.23617027699947357,
+        "sets, groups, or topology": 0.06197984516620636,
+        "functions and calculus": 0.02286345697939396
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.548373281955719,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_538.jpg",
+      "scores": {
+        "proofs and theorems": 0.17263711988925934,
+        "numbers, primes, or sums": 0.057996489107608795,
+        "sets, groups, or topology": 0.029190294444561005,
+        "functions and calculus": 0.006653269752860069
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.17263711988925934,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5381.jpg",
+      "scores": {
+        "functions and calculus": 0.45937663316726685,
+        "numbers, primes, or sums": 0.11039441078901291,
+        "sets, groups, or topology": 0.014996500685811043,
+        "proofs and theorems": 0.008926677517592907
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.45937663316726685,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5398.jpg",
+      "scores": {
+        "proofs and theorems": 0.9538310170173645,
+        "sets, groups, or topology": 0.49236491322517395,
+        "numbers, primes, or sums": 0.38982972502708435,
+        "functions and calculus": 0.17333118617534637
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9538310170173645,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_5410.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1677917093038559,
+        "sets, groups, or topology": 0.04770541936159134,
+        "proofs and theorems": 0.026266150176525116,
+        "functions and calculus": 0.008192344568669796
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1677917093038559,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_544.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.30267655849456787,
+        "sets, groups, or topology": 0.09035319089889526,
+        "functions and calculus": 0.017594249919056892,
+        "proofs and theorems": 0.009573416784405708
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.30267655849456787,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5465.jpg",
+      "scores": {
+        "functions and calculus": 0.6413149833679199,
+        "numbers, primes, or sums": 0.4956735074520111,
+        "proofs and theorems": 0.08520525693893433,
+        "sets, groups, or topology": 0.03637063503265381
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6413149833679199,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_5483.jpg",
+      "scores": {
+        "proofs and theorems": 0.8844113349914551,
+        "sets, groups, or topology": 0.5854604840278625,
+        "numbers, primes, or sums": 0.359428346157074,
+        "functions and calculus": 0.015545863658189774
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8844113349914551,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_5499.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8400023579597473,
+        "sets, groups, or topology": 0.23264870047569275,
+        "functions and calculus": 0.015859542414546013,
+        "proofs and theorems": 0.005145486444234848
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8400023579597473,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5515.jpg",
+      "scores": {
+        "functions and calculus": 0.6948549747467041,
+        "numbers, primes, or sums": 0.30177178978919983,
+        "sets, groups, or topology": 0.039900172501802444,
+        "proofs and theorems": 0.02948627807199955
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6948549747467041,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_555.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.10250649601221085,
+        "numbers, primes, or sums": 0.08223646134138107,
+        "functions and calculus": 0.07904627174139023,
+        "proofs and theorems": 0.008586611598730087
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.10250649601221085,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5578.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.18783320486545563,
+        "sets, groups, or topology": 0.0989580973982811,
+        "proofs and theorems": 0.016304533928632736,
+        "functions and calculus": 0.007660732604563236
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.18783320486545563,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5604.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.06258712708950043,
+        "sets, groups, or topology": 0.011893781833350658,
+        "proofs and theorems": 0.008327296935021877,
+        "functions and calculus": 0.0025438081938773394
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.06258712708950043,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5633.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8913159966468811,
+        "functions and calculus": 0.7665315270423889,
+        "sets, groups, or topology": 0.6663559675216675,
+        "proofs and theorems": 0.027130404487252235
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8913159966468811,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_5688.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9471921920776367,
+        "functions and calculus": 0.12508884072303772,
+        "sets, groups, or topology": 0.06704244017601013,
+        "proofs and theorems": 0.06044452637434006
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9471921920776367,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5703.jpg",
+      "scores": {
+        "functions and calculus": 0.6483427286148071,
+        "numbers, primes, or sums": 0.4878721535205841,
+        "proofs and theorems": 0.11166603863239288,
+        "sets, groups, or topology": 0.10770705342292786
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6483427286148071,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_5753.jpg",
+      "scores": {
+        "functions and calculus": 0.6765913963317871,
+        "numbers, primes, or sums": 0.5456218719482422,
+        "proofs and theorems": 0.17481668293476105,
+        "sets, groups, or topology": 0.04898903891444206
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6765913963317871,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_577.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.30603983998298645,
+        "numbers, primes, or sums": 0.12047237902879715,
+        "proofs and theorems": 0.008298888802528381,
+        "functions and calculus": 0.0046892911195755005
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.30603983998298645,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5778.jpg",
+      "scores": {
+        "proofs and theorems": 0.8897528052330017,
+        "numbers, primes, or sums": 0.7466179728507996,
+        "functions and calculus": 0.7247210144996643,
+        "sets, groups, or topology": 0.09417866915464401
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8897528052330017,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_5815.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.39842575788497925,
+        "sets, groups, or topology": 0.16817249357700348,
+        "proofs and theorems": 0.04562803730368614,
+        "functions and calculus": 0.020828939974308014
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.39842575788497925,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5829.jpg",
+      "scores": {
+        "proofs and theorems": 0.9402973055839539,
+        "numbers, primes, or sums": 0.5143359899520874,
+        "functions and calculus": 0.25570353865623474,
+        "sets, groups, or topology": 0.13447166979312897
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9402973055839539,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5836.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8990142941474915,
+        "proofs and theorems": 0.5568775534629822,
+        "sets, groups, or topology": 0.027286307886242867,
+        "functions and calculus": 0.0101679852232337
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8990142941474915,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_5864.jpg",
+      "scores": {
+        "proofs and theorems": 0.9786911010742188,
+        "numbers, primes, or sums": 0.4470244348049164,
+        "sets, groups, or topology": 0.1521327793598175,
+        "functions and calculus": 0.054808251559734344
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9786911010742188,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_5868.jpg",
+      "scores": {
+        "proofs and theorems": 0.9019980430603027,
+        "numbers, primes, or sums": 0.2283293455839157,
+        "sets, groups, or topology": 0.022637667134404182,
+        "functions and calculus": 0.0071640233509242535
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9019980430603027,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_591.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7007313370704651,
+        "sets, groups, or topology": 0.31340688467025757,
+        "functions and calculus": 0.048829756677150726,
+        "proofs and theorems": 0.01739548146724701
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7007313370704651,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_5959.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.40123799443244934,
+        "sets, groups, or topology": 0.1740475744009018,
+        "proofs and theorems": 0.14238449931144714,
+        "functions and calculus": 0.03449825569987297
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.40123799443244934,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_5963.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6483169198036194,
+        "sets, groups, or topology": 0.05062595382332802,
+        "proofs and theorems": 0.033718280494213104,
+        "functions and calculus": 0.00832791905850172
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6483169198036194,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6005.jpg",
+      "scores": {
+        "functions and calculus": 0.8198738098144531,
+        "proofs and theorems": 0.7187972068786621,
+        "numbers, primes, or sums": 0.46458953619003296,
+        "sets, groups, or topology": 0.03639243170619011
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8198738098144531,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6019.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6598597764968872,
+        "sets, groups, or topology": 0.6014689803123474,
+        "functions and calculus": 0.2813758850097656,
+        "proofs and theorems": 0.127632737159729
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6598597764968872,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_6033.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.395109087228775,
+        "sets, groups, or topology": 0.06774508208036423,
+        "proofs and theorems": 0.04722123220562935,
+        "functions and calculus": 0.03234512358903885
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.395109087228775,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6064.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6877362132072449,
+        "sets, groups, or topology": 0.4832524359226227,
+        "proofs and theorems": 0.06369553506374359,
+        "functions and calculus": 0.048029713332653046
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6877362132072449,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6068.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.13334298133850098,
+        "sets, groups, or topology": 0.08696875721216202,
+        "functions and calculus": 0.05152976140379906,
+        "proofs and theorems": 0.017139462754130363
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.13334298133850098,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6085.jpg",
+      "scores": {
+        "proofs and theorems": 0.8687136173248291,
+        "numbers, primes, or sums": 0.39002057909965515,
+        "sets, groups, or topology": 0.2528212070465088,
+        "functions and calculus": 0.02704143151640892
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8687136173248291,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6155.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9568440318107605,
+        "proofs and theorems": 0.1196993738412857,
+        "sets, groups, or topology": 0.05959140136837959,
+        "functions and calculus": 0.027157248929142952
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9568440318107605,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6172.jpg",
+      "scores": {
+        "proofs and theorems": 0.9848318099975586,
+        "functions and calculus": 0.895523726940155,
+        "numbers, primes, or sums": 0.3593341112136841,
+        "sets, groups, or topology": 0.027891293168067932
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9848318099975586,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_6179.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9286813735961914,
+        "functions and calculus": 0.20548781752586365,
+        "proofs and theorems": 0.12459130585193634,
+        "sets, groups, or topology": 0.08343864977359772
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9286813735961914,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6182.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6587384343147278,
+        "sets, groups, or topology": 0.09523104131221771,
+        "functions and calculus": 0.048020150512456894,
+        "proofs and theorems": 0.030729463323950768
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6587384343147278,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6190.jpg",
+      "scores": {
+        "proofs and theorems": 0.9947511553764343,
+        "numbers, primes, or sums": 0.5618242621421814,
+        "functions and calculus": 0.18836361169815063,
+        "sets, groups, or topology": 0.07794541865587234
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9947511553764343,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6194.jpg",
+      "scores": {
+        "proofs and theorems": 0.4542500674724579,
+        "numbers, primes, or sums": 0.40464118123054504,
+        "sets, groups, or topology": 0.2959371507167816,
+        "functions and calculus": 0.01759221777319908
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.4542500674724579,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6217.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.906872570514679,
+        "numbers, primes, or sums": 0.5220997333526611,
+        "proofs and theorems": 0.3227763772010803,
+        "functions and calculus": 0.10473325103521347
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.906872570514679,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6227.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.31428200006484985,
+        "sets, groups, or topology": 0.04459356889128685,
+        "proofs and theorems": 0.014515763148665428,
+        "functions and calculus": 0.00478168623521924
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.31428200006484985,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6259.jpg",
+      "scores": {
+        "proofs and theorems": 0.9178673624992371,
+        "functions and calculus": 0.6863654255867004,
+        "numbers, primes, or sums": 0.5021551847457886,
+        "sets, groups, or topology": 0.09484747052192688
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9178673624992371,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6284.jpg",
+      "scores": {
+        "proofs and theorems": 0.9936341643333435,
+        "numbers, primes, or sums": 0.5870522260665894,
+        "sets, groups, or topology": 0.141396626830101,
+        "functions and calculus": 0.08619114011526108
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9936341643333435,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6311.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.7349809408187866,
+        "proofs and theorems": 0.6519604921340942,
+        "numbers, primes, or sums": 0.502106249332428,
+        "functions and calculus": 0.02790498547255993
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.7349809408187866,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6316.jpg",
+      "scores": {
+        "proofs and theorems": 0.9795416593551636,
+        "functions and calculus": 0.7420428395271301,
+        "numbers, primes, or sums": 0.4270508289337158,
+        "sets, groups, or topology": 0.12055296450853348
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9795416593551636,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_6328.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8096378445625305,
+        "numbers, primes, or sums": 0.575420081615448,
+        "functions and calculus": 0.14670425653457642,
+        "proofs and theorems": 0.04445821791887283
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8096378445625305,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6330.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3768657147884369,
+        "sets, groups, or topology": 0.14937764406204224,
+        "functions and calculus": 0.1171974316239357,
+        "proofs and theorems": 0.06419779360294342
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3768657147884369,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6333.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4511067271232605,
+        "functions and calculus": 0.21749812364578247,
+        "proofs and theorems": 0.06473903357982635,
+        "sets, groups, or topology": 0.06395524740219116
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4511067271232605,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6335.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8425372838973999,
+        "sets, groups, or topology": 0.7883560657501221,
+        "functions and calculus": 0.3311530649662018,
+        "proofs and theorems": 0.31265363097190857
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8425372838973999,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_6343.jpg",
+      "scores": {
+        "functions and calculus": 0.9819114208221436,
+        "numbers, primes, or sums": 0.9799307584762573,
+        "sets, groups, or topology": 0.734856367111206,
+        "proofs and theorems": 0.3062293231487274
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.9819114208221436,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_6372.jpg",
+      "scores": {
+        "functions and calculus": 0.8616196513175964,
+        "numbers, primes, or sums": 0.5872085094451904,
+        "proofs and theorems": 0.10698806494474411,
+        "sets, groups, or topology": 0.10221347212791443
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8616196513175964,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6397.jpg",
+      "scores": {
+        "proofs and theorems": 0.9693585634231567,
+        "functions and calculus": 0.5949802398681641,
+        "numbers, primes, or sums": 0.4671296775341034,
+        "sets, groups, or topology": 0.06808281689882278
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9693585634231567,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_6411.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3024185001850128,
+        "functions and calculus": 0.0737801045179367,
+        "sets, groups, or topology": 0.035897206515073776,
+        "proofs and theorems": 0.011027046479284763
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3024185001850128,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6434.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.7838860750198364,
+        "numbers, primes, or sums": 0.6007697582244873,
+        "proofs and theorems": 0.05714283883571625,
+        "functions and calculus": 0.01532641239464283
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.7838860750198364,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6435.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.05614848807454109,
+        "functions and calculus": 0.035955436527729034,
+        "sets, groups, or topology": 0.012879615649580956,
+        "proofs and theorems": 0.002193002961575985
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.05614848807454109,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_646.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.30104872584342957,
+        "sets, groups, or topology": 0.15560737252235413,
+        "proofs and theorems": 0.07826725393533707,
+        "functions and calculus": 0.04803405702114105
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.30104872584342957,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6490.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.27150532603263855,
+        "sets, groups, or topology": 0.12935075163841248,
+        "functions and calculus": 0.05150806903839111,
+        "proofs and theorems": 0.034818343818187714
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.27150532603263855,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6493.jpg",
+      "scores": {
+        "proofs and theorems": 0.685133159160614,
+        "numbers, primes, or sums": 0.4682798683643341,
+        "functions and calculus": 0.10461454093456268,
+        "sets, groups, or topology": 0.052673161029815674
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.685133159160614,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6514.jpg",
+      "scores": {
+        "proofs and theorems": 0.8853625059127808,
+        "numbers, primes, or sums": 0.5037016272544861,
+        "functions and calculus": 0.21353840827941895,
+        "sets, groups, or topology": 0.15285354852676392
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8853625059127808,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6522.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.08005288988351822,
+        "numbers, primes, or sums": 0.03203534334897995,
+        "functions and calculus": 0.00552141759544611,
+        "proofs and theorems": 0.0043093301355838776
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.08005288988351822,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6523.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.09003156423568726,
+        "sets, groups, or topology": 0.04626983031630516,
+        "functions and calculus": 0.01269584707915783,
+        "proofs and theorems": 0.006993315182626247
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.09003156423568726,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_655.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4406300485134125,
+        "proofs and theorems": 0.11126995086669922,
+        "sets, groups, or topology": 0.029970424249768257,
+        "functions and calculus": 0.01412147469818592
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4406300485134125,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6584.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8860907554626465,
+        "sets, groups, or topology": 0.7659052014350891,
+        "functions and calculus": 0.6908112168312073,
+        "proofs and theorems": 0.22208073735237122
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8860907554626465,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_660.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.15806354582309723,
+        "functions and calculus": 0.029574591666460037,
+        "sets, groups, or topology": 0.02345159277319908,
+        "proofs and theorems": 0.01796000450849533
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.15806354582309723,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6611.jpg",
+      "scores": {
+        "functions and calculus": 0.8865713477134705,
+        "numbers, primes, or sums": 0.7777923345565796,
+        "proofs and theorems": 0.1432836949825287,
+        "sets, groups, or topology": 0.015260354615747929
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8865713477134705,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6613.jpg",
+      "scores": {
+        "proofs and theorems": 0.9273102879524231,
+        "numbers, primes, or sums": 0.39609867334365845,
+        "sets, groups, or topology": 0.05874822661280632,
+        "functions and calculus": 0.014443154446780682
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9273102879524231,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6621.jpg",
+      "scores": {
+        "proofs and theorems": 0.9123858213424683,
+        "numbers, primes, or sums": 0.49228399991989136,
+        "sets, groups, or topology": 0.09872599691152573,
+        "functions and calculus": 0.03693647310137749
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9123858213424683,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6627.jpg",
+      "scores": {
+        "proofs and theorems": 0.7395182251930237,
+        "numbers, primes, or sums": 0.2840794324874878,
+        "sets, groups, or topology": 0.06533627957105637,
+        "functions and calculus": 0.004787110723555088
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7395182251930237,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6640.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5550714731216431,
+        "sets, groups, or topology": 0.25163373351097107,
+        "functions and calculus": 0.24508780241012573,
+        "proofs and theorems": 0.1442057192325592
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5550714731216431,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6642.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.7617559432983398,
+        "numbers, primes, or sums": 0.435577392578125,
+        "proofs and theorems": 0.059582896530628204,
+        "functions and calculus": 0.0520409531891346
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.7617559432983398,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_6651.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.4056802988052368,
+        "numbers, primes, or sums": 0.36327260732650757,
+        "functions and calculus": 0.1396353393793106,
+        "proofs and theorems": 0.09552725404500961
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.4056802988052368,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_667.jpg",
+      "scores": {
+        "proofs and theorems": 0.6402111053466797,
+        "numbers, primes, or sums": 0.4705183506011963,
+        "sets, groups, or topology": 0.24469450116157532,
+        "functions and calculus": 0.051164910197257996
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6402111053466797,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6676.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.014143132604658604,
+        "sets, groups, or topology": 0.005766875110566616,
+        "functions and calculus": 0.0032997613307088614,
+        "proofs and theorems": 0.0021243030205368996
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.014143132604658604,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_669.jpg",
+      "scores": {
+        "proofs and theorems": 0.9503023624420166,
+        "numbers, primes, or sums": 0.8393263816833496,
+        "functions and calculus": 0.09166041016578674,
+        "sets, groups, or topology": 0.08000513911247253
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9503023624420166,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6726.jpg",
+      "scores": {
+        "proofs and theorems": 0.9563554525375366,
+        "numbers, primes, or sums": 0.6942660808563232,
+        "functions and calculus": 0.035512275993824005,
+        "sets, groups, or topology": 0.026621799916028976
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9563554525375366,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6752.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.664048433303833,
+        "functions and calculus": 0.2763633131980896,
+        "sets, groups, or topology": 0.06672247499227524,
+        "proofs and theorems": 0.06563030928373337
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.664048433303833,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6805.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6840920448303223,
+        "sets, groups, or topology": 0.5929983258247375,
+        "functions and calculus": 0.5902407169342041,
+        "proofs and theorems": 0.10790793597698212
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6840920448303223,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_6831.jpg",
+      "scores": {
+        "proofs and theorems": 0.704221248626709,
+        "numbers, primes, or sums": 0.22395126521587372,
+        "sets, groups, or topology": 0.15435545146465302,
+        "functions and calculus": 0.008658579550683498
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.704221248626709,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6865.jpg",
+      "scores": {
+        "proofs and theorems": 0.8793020248413086,
+        "numbers, primes, or sums": 0.4350028336048126,
+        "sets, groups, or topology": 0.10498151928186417,
+        "functions and calculus": 0.032305747270584106
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8793020248413086,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6868.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.35931962728500366,
+        "numbers, primes, or sums": 0.3105778992176056,
+        "proofs and theorems": 0.02991604059934616,
+        "functions and calculus": 0.0032936478964984417
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.35931962728500366,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6870.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.42903023958206177,
+        "sets, groups, or topology": 0.12820231914520264,
+        "proofs and theorems": 0.055643800646066666,
+        "functions and calculus": 0.022649060934782028
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.42903023958206177,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6875.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8909174203872681,
+        "numbers, primes, or sums": 0.6338695883750916,
+        "functions and calculus": 0.5923883318901062,
+        "proofs and theorems": 0.19896245002746582
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8909174203872681,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_689.jpg",
+      "scores": {
+        "proofs and theorems": 0.7640636563301086,
+        "numbers, primes, or sums": 0.46001219749450684,
+        "sets, groups, or topology": 0.11368593573570251,
+        "functions and calculus": 0.10701481252908707
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7640636563301086,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_6909.jpg",
+      "scores": {
+        "proofs and theorems": 0.9056549668312073,
+        "functions and calculus": 0.900647759437561,
+        "numbers, primes, or sums": 0.5870359539985657,
+        "sets, groups, or topology": 0.08608958125114441
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9056549668312073,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_6958.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.431104451417923,
+        "numbers, primes, or sums": 0.36272454261779785,
+        "functions and calculus": 0.2520851790904999,
+        "proofs and theorems": 0.20440885424613953
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.431104451417923,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_6989.jpg",
+      "scores": {
+        "functions and calculus": 0.34259656071662903,
+        "numbers, primes, or sums": 0.09535007178783417,
+        "sets, groups, or topology": 0.012696204707026482,
+        "proofs and theorems": 0.0016896469751372933
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.34259656071662903,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7009.jpg",
+      "scores": {
+        "functions and calculus": 0.6231626868247986,
+        "numbers, primes, or sums": 0.3036534786224365,
+        "proofs and theorems": 0.08227242529392242,
+        "sets, groups, or topology": 0.05998905003070831
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6231626868247986,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_7010.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.47698545455932617,
+        "sets, groups, or topology": 0.16622509062290192,
+        "proofs and theorems": 0.041630350053310394,
+        "functions and calculus": 0.007570040412247181
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.47698545455932617,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7126.jpg",
+      "scores": {
+        "proofs and theorems": 0.6541052460670471,
+        "numbers, primes, or sums": 0.6208576560020447,
+        "functions and calculus": 0.29482850432395935,
+        "sets, groups, or topology": 0.04269632324576378
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6541052460670471,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7138.jpg",
+      "scores": {
+        "proofs and theorems": 0.9485530257225037,
+        "numbers, primes, or sums": 0.20575937628746033,
+        "sets, groups, or topology": 0.11194459348917007,
+        "functions and calculus": 0.09838062524795532
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9485530257225037,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7154.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.698859691619873,
+        "numbers, primes, or sums": 0.6059380769729614,
+        "proofs and theorems": 0.09031465649604797,
+        "functions and calculus": 0.0127855921164155
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.698859691619873,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7177.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6755320429801941,
+        "numbers, primes, or sums": 0.5549526810646057,
+        "proofs and theorems": 0.08563342690467834,
+        "functions and calculus": 0.06382420659065247
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6755320429801941,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7181.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9706689119338989,
+        "proofs and theorems": 0.15159007906913757,
+        "sets, groups, or topology": 0.0947650894522667,
+        "functions and calculus": 0.05927140638232231
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9706689119338989,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7232.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3461223542690277,
+        "sets, groups, or topology": 0.07105519622564316,
+        "proofs and theorems": 0.04861569032073021,
+        "functions and calculus": 0.029286840930581093
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3461223542690277,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7234.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6326736211776733,
+        "numbers, primes, or sums": 0.36267000436782837,
+        "proofs and theorems": 0.1468440592288971,
+        "functions and calculus": 0.03086288832128048
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6326736211776733,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_7248.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6528035998344421,
+        "sets, groups, or topology": 0.21553774178028107,
+        "proofs and theorems": 0.10303359478712082,
+        "functions and calculus": 0.056213922798633575
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6528035998344421,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7251.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8592367172241211,
+        "sets, groups, or topology": 0.2340214103460312,
+        "functions and calculus": 0.13340669870376587,
+        "proofs and theorems": 0.028126144781708717
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8592367172241211,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7312.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5493085980415344,
+        "sets, groups, or topology": 0.17323075234889984,
+        "proofs and theorems": 0.057265378534793854,
+        "functions and calculus": 0.029698815196752548
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5493085980415344,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7315.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7005227208137512,
+        "sets, groups, or topology": 0.5086448788642883,
+        "proofs and theorems": 0.18325014412403107,
+        "functions and calculus": 0.14178575575351715
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7005227208137512,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_7324.jpg",
+      "scores": {
+        "proofs and theorems": 0.9319618344306946,
+        "numbers, primes, or sums": 0.4541735351085663,
+        "sets, groups, or topology": 0.4082866609096527,
+        "functions and calculus": 0.16184915602207184
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9319618344306946,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7337.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3473812937736511,
+        "sets, groups, or topology": 0.22214579582214355,
+        "functions and calculus": 0.08196820318698883,
+        "proofs and theorems": 0.010155651718378067
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3473812937736511,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7346.jpg",
+      "scores": {
+        "proofs and theorems": 0.9586614370346069,
+        "numbers, primes, or sums": 0.5741446018218994,
+        "sets, groups, or topology": 0.38337886333465576,
+        "functions and calculus": 0.20894767343997955
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9586614370346069,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7351.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.58297199010849,
+        "functions and calculus": 0.3832409977912903,
+        "proofs and theorems": 0.026810526847839355,
+        "sets, groups, or topology": 0.025051435455679893
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.58297199010849,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7366.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.19311730563640594,
+        "proofs and theorems": 0.043636299669742584,
+        "functions and calculus": 0.028350992128252983,
+        "sets, groups, or topology": 0.02310587838292122
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.19311730563640594,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7375.jpg",
+      "scores": {
+        "proofs and theorems": 0.7404327392578125,
+        "numbers, primes, or sums": 0.485553503036499,
+        "functions and calculus": 0.08323616534471512,
+        "sets, groups, or topology": 0.03627766668796539
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7404327392578125,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_742.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5690283179283142,
+        "sets, groups, or topology": 0.5425588488578796,
+        "functions and calculus": 0.24619141221046448,
+        "proofs and theorems": 0.05524659529328346
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5690283179283142,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_7425.jpg",
+      "scores": {
+        "proofs and theorems": 0.9567714333534241,
+        "sets, groups, or topology": 0.9007660150527954,
+        "numbers, primes, or sums": 0.6904908418655396,
+        "functions and calculus": 0.09628694504499435
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9567714333534241,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7439.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.09045901149511337,
+        "sets, groups, or topology": 0.03352475166320801,
+        "functions and calculus": 0.01598644070327282,
+        "proofs and theorems": 0.011681511998176575
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.09045901149511337,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7475.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.32915985584259033,
+        "sets, groups, or topology": 0.026965761557221413,
+        "proofs and theorems": 0.025412777438759804,
+        "functions and calculus": 0.0027779480442404747
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.32915985584259033,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7478.jpg",
+      "scores": {
+        "proofs and theorems": 0.9841723442077637,
+        "numbers, primes, or sums": 0.4229799509048462,
+        "sets, groups, or topology": 0.04931754991412163,
+        "functions and calculus": 0.04167526587843895
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9841723442077637,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7509.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6783391237258911,
+        "numbers, primes, or sums": 0.4769399166107178,
+        "proofs and theorems": 0.08549898117780685,
+        "functions and calculus": 0.056541796773672104
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6783391237258911,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_7529.jpg",
+      "scores": {
+        "proofs and theorems": 0.9525810480117798,
+        "numbers, primes, or sums": 0.4895438551902771,
+        "sets, groups, or topology": 0.10426316410303116,
+        "functions and calculus": 0.029209567233920097
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9525810480117798,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7540.jpg",
+      "scores": {
+        "proofs and theorems": 0.9010887742042542,
+        "numbers, primes, or sums": 0.1250971108675003,
+        "functions and calculus": 0.07721563428640366,
+        "sets, groups, or topology": 0.03648432716727257
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9010887742042542,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7545.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.18733565509319305,
+        "sets, groups, or topology": 0.025334516540169716,
+        "functions and calculus": 0.006075170822441578,
+        "proofs and theorems": 0.00602950481697917
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.18733565509319305,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7570.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4849506914615631,
+        "sets, groups, or topology": 0.16585475206375122,
+        "proofs and theorems": 0.03139083832502365,
+        "functions and calculus": 0.00937825907021761
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4849506914615631,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7580.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8998703956604004,
+        "proofs and theorems": 0.8269855976104736,
+        "functions and calculus": 0.6384669542312622,
+        "sets, groups, or topology": 0.07836692780256271
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8998703956604004,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "proofs and theorems",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_7615.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5830526351928711,
+        "proofs and theorems": 0.35946357250213623,
+        "functions and calculus": 0.03536587208509445,
+        "sets, groups, or topology": 0.029092442244291306
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5830526351928711,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7620.jpg",
+      "scores": {
+        "proofs and theorems": 0.8278049826622009,
+        "numbers, primes, or sums": 0.061131954193115234,
+        "sets, groups, or topology": 0.015761151909828186,
+        "functions and calculus": 0.00510859489440918
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8278049826622009,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7621.jpg",
+      "scores": {
+        "functions and calculus": 0.6050074100494385,
+        "numbers, primes, or sums": 0.3998103141784668,
+        "proofs and theorems": 0.0647774487733841,
+        "sets, groups, or topology": 0.03307533636689186
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6050074100494385,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_7685.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6900859475135803,
+        "sets, groups, or topology": 0.07369881868362427,
+        "functions and calculus": 0.07076593488454819,
+        "proofs and theorems": 0.04401562362909317
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6900859475135803,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7686.jpg",
+      "scores": {
+        "proofs and theorems": 0.974108099937439,
+        "numbers, primes, or sums": 0.31419849395751953,
+        "functions and calculus": 0.023824037984013557,
+        "sets, groups, or topology": 0.015980901196599007
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.974108099937439,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_7744.jpg",
+      "scores": {
+        "functions and calculus": 0.5988725423812866,
+        "numbers, primes, or sums": 0.5611665844917297,
+        "sets, groups, or topology": 0.1214696392416954,
+        "proofs and theorems": 0.07095440477132797
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.5988725423812866,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7837.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3228543698787689,
+        "sets, groups, or topology": 0.0988144725561142,
+        "proofs and theorems": 0.01462341845035553,
+        "functions and calculus": 0.010782688856124878
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3228543698787689,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_7846.jpg",
+      "scores": {
+        "proofs and theorems": 0.9586507081985474,
+        "sets, groups, or topology": 0.9141203165054321,
+        "functions and calculus": 0.6158602833747864,
+        "numbers, primes, or sums": 0.6123839020729065
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9586507081985474,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "sets, groups, or topology",
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_7928.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.83905029296875,
+        "proofs and theorems": 0.8048396110534668,
+        "functions and calculus": 0.792658269405365,
+        "sets, groups, or topology": 0.7072450518608093
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.83905029296875,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "proofs and theorems",
+        "functions and calculus",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_8051.jpg",
+      "scores": {
+        "functions and calculus": 0.3982027769088745,
+        "numbers, primes, or sums": 0.266055166721344,
+        "sets, groups, or topology": 0.05597473308444023,
+        "proofs and theorems": 0.0376545712351799
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.3982027769088745,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8093.jpg",
+      "scores": {
+        "proofs and theorems": 0.7052097320556641,
+        "sets, groups, or topology": 0.448682576417923,
+        "numbers, primes, or sums": 0.3453625440597534,
+        "functions and calculus": 0.06789530813694
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7052097320556641,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_811.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3589937388896942,
+        "sets, groups, or topology": 0.037484508007764816,
+        "proofs and theorems": 0.033111970871686935,
+        "functions and calculus": 0.007440239656716585
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3589937388896942,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8135.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1338724046945572,
+        "sets, groups, or topology": 0.008783487603068352,
+        "proofs and theorems": 0.002735631773248315,
+        "functions and calculus": 0.0012642624787986279
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1338724046945572,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8140.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6953616738319397,
+        "sets, groups, or topology": 0.0430845282971859,
+        "functions and calculus": 0.04197270795702934,
+        "proofs and theorems": 0.009176664054393768
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6953616738319397,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8157.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7005904316902161,
+        "sets, groups, or topology": 0.43440955877304077,
+        "proofs and theorems": 0.09714093804359436,
+        "functions and calculus": 0.07604696601629257
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7005904316902161,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8171.jpg",
+      "scores": {
+        "functions and calculus": 0.6097299456596375,
+        "sets, groups, or topology": 0.10951030254364014,
+        "numbers, primes, or sums": 0.0989731028676033,
+        "proofs and theorems": 0.0691826343536377
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6097299456596375,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_820.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.843110978603363,
+        "numbers, primes, or sums": 0.5273585319519043,
+        "proofs and theorems": 0.15320077538490295,
+        "functions and calculus": 0.12451482564210892
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.843110978603363,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8215.jpg",
+      "scores": {
+        "proofs and theorems": 0.5969353914260864,
+        "numbers, primes, or sums": 0.4931868016719818,
+        "sets, groups, or topology": 0.03689001500606537,
+        "functions and calculus": 0.005945529788732529
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.5969353914260864,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_8223.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.22627419233322144,
+        "proofs and theorems": 0.054889582097530365,
+        "sets, groups, or topology": 0.04430488869547844,
+        "functions and calculus": 0.007257129065692425
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.22627419233322144,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8233.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3411155939102173,
+        "sets, groups, or topology": 0.04801629111170769,
+        "proofs and theorems": 0.026982080191373825,
+        "functions and calculus": 0.005678936373442411
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3411155939102173,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8285.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5722116827964783,
+        "functions and calculus": 0.28002065420150757,
+        "proofs and theorems": 0.05755746364593506,
+        "sets, groups, or topology": 0.05095694214105606
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5722116827964783,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_833.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1851806640625,
+        "proofs and theorems": 0.030641816556453705,
+        "sets, groups, or topology": 0.021477816626429558,
+        "functions and calculus": 0.004327917005866766
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1851806640625,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8339.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1270541101694107,
+        "sets, groups, or topology": 0.00974835455417633,
+        "proofs and theorems": 0.0029498704243451357,
+        "functions and calculus": 0.0022941837087273598
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1270541101694107,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8346.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6293813586235046,
+        "functions and calculus": 0.5989038348197937,
+        "proofs and theorems": 0.15136423707008362,
+        "sets, groups, or topology": 0.07193735241889954
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6293813586235046,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_8357.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2654708921909332,
+        "sets, groups, or topology": 0.05292527377605438,
+        "proofs and theorems": 0.01922003924846649,
+        "functions and calculus": 0.004692462272942066
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2654708921909332,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8366.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3939754068851471,
+        "sets, groups, or topology": 0.052874498069286346,
+        "proofs and theorems": 0.025867104530334473,
+        "functions and calculus": 0.008220622316002846
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3939754068851471,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8372.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4865248501300812,
+        "sets, groups, or topology": 0.08607222139835358,
+        "proofs and theorems": 0.04751798138022423,
+        "functions and calculus": 0.0052147661335766315
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4865248501300812,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8398.jpg",
+      "scores": {
+        "proofs and theorems": 0.4936913549900055,
+        "numbers, primes, or sums": 0.4571349024772644,
+        "functions and calculus": 0.050314079970121384,
+        "sets, groups, or topology": 0.04792587086558342
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.4936913549900055,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8401.jpg",
+      "scores": {
+        "functions and calculus": 0.9638064503669739,
+        "numbers, primes, or sums": 0.42849329113960266,
+        "sets, groups, or topology": 0.1688791811466217,
+        "proofs and theorems": 0.12028108537197113
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.9638064503669739,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_841.jpg",
+      "scores": {
+        "functions and calculus": 0.6841242909431458,
+        "numbers, primes, or sums": 0.4562358856201172,
+        "sets, groups, or topology": 0.04585729166865349,
+        "proofs and theorems": 0.029998458921909332
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6841242909431458,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_8439.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.29522067308425903,
+        "numbers, primes, or sums": 0.25775083899497986,
+        "proofs and theorems": 0.016106851398944855,
+        "functions and calculus": 0.00615649251267314
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.29522067308425903,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8456.jpg",
+      "scores": {
+        "proofs and theorems": 0.6238346695899963,
+        "numbers, primes, or sums": 0.4545239508152008,
+        "sets, groups, or topology": 0.1068592518568039,
+        "functions and calculus": 0.056374721229076385
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6238346695899963,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_8490.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.36010998487472534,
+        "sets, groups, or topology": 0.065184585750103,
+        "proofs and theorems": 0.052324552088975906,
+        "functions and calculus": 0.012910878285765648
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.36010998487472534,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8584.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3790408968925476,
+        "sets, groups, or topology": 0.012406514957547188,
+        "functions and calculus": 0.009247264824807644,
+        "proofs and theorems": 0.007294283248484135
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3790408968925476,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8613.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.17841579020023346,
+        "sets, groups, or topology": 0.11013821512460709,
+        "functions and calculus": 0.02066137082874775,
+        "proofs and theorems": 0.013277891092002392
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.17841579020023346,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8640.jpg",
+      "scores": {
+        "proofs and theorems": 0.6308711171150208,
+        "numbers, primes, or sums": 0.4392801821231842,
+        "functions and calculus": 0.09300511330366135,
+        "sets, groups, or topology": 0.008644985035061836
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6308711171150208,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_8657.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.36267948150634766,
+        "functions and calculus": 0.1605958342552185,
+        "proofs and theorems": 0.028349619358778,
+        "sets, groups, or topology": 0.01993267424404621
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.36267948150634766,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8730.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6169366240501404,
+        "proofs and theorems": 0.05340670794248581,
+        "sets, groups, or topology": 0.03295392915606499,
+        "functions and calculus": 0.03235767036676407
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6169366240501404,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8731.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6837361454963684,
+        "sets, groups, or topology": 0.11047372221946716,
+        "proofs and theorems": 0.024026861414313316,
+        "functions and calculus": 0.01939576305449009
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6837361454963684,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8773.jpg",
+      "scores": {
+        "proofs and theorems": 0.9576185941696167,
+        "numbers, primes, or sums": 0.42544999718666077,
+        "sets, groups, or topology": 0.1148572638630867,
+        "functions and calculus": 0.058747172355651855
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9576185941696167,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_8813.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4671951234340668,
+        "proofs and theorems": 0.09428704530000687,
+        "sets, groups, or topology": 0.09306836873292923,
+        "functions and calculus": 0.009671976789832115
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4671951234340668,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8828.jpg",
+      "scores": {
+        "functions and calculus": 0.9125304818153381,
+        "numbers, primes, or sums": 0.6085336804389954,
+        "sets, groups, or topology": 0.040269773453474045,
+        "proofs and theorems": 0.03649497777223587
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.9125304818153381,
+      "labels_over_0_5": [
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8850.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.19413557648658752,
+        "sets, groups, or topology": 0.08565803617238998,
+        "proofs and theorems": 0.058025311678647995,
+        "functions and calculus": 0.012008440680801868
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.19413557648658752,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8888.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.09864722192287445,
+        "numbers, primes, or sums": 0.05255023017525673,
+        "proofs and theorems": 0.03301000967621803,
+        "functions and calculus": 0.0031196139752864838
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.09864722192287445,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8891.jpg",
+      "scores": {
+        "functions and calculus": 0.3450878858566284,
+        "numbers, primes, or sums": 0.20041127502918243,
+        "sets, groups, or topology": 0.1311628520488739,
+        "proofs and theorems": 0.12758482992649078
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.3450878858566284,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8918.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5448588132858276,
+        "sets, groups, or topology": 0.1715041995048523,
+        "proofs and theorems": 0.04182838648557663,
+        "functions and calculus": 0.005049933213740587
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5448588132858276,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_8931.jpg",
+      "scores": {
+        "proofs and theorems": 0.8978022933006287,
+        "numbers, primes, or sums": 0.22693558037281036,
+        "sets, groups, or topology": 0.060997750610113144,
+        "functions and calculus": 0.009995168074965477
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8978022933006287,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_8938.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5273132920265198,
+        "sets, groups, or topology": 0.043604034930467606,
+        "proofs and theorems": 0.010081586427986622,
+        "functions and calculus": 0.0027564687188714743
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5273132920265198,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_895.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3922678232192993,
+        "proofs and theorems": 0.27949094772338867,
+        "sets, groups, or topology": 0.21834474802017212,
+        "functions and calculus": 0.024752801284193993
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3922678232192993,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8960.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.21535198390483856,
+        "functions and calculus": 0.14689873158931732,
+        "proofs and theorems": 0.06156603991985321,
+        "sets, groups, or topology": 0.029719991609454155
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.21535198390483856,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8967.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1877584457397461,
+        "sets, groups, or topology": 0.03994910046458244,
+        "proofs and theorems": 0.03227367252111435,
+        "functions and calculus": 0.013095966540277004
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1877584457397461,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_8980.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9649437665939331,
+        "functions and calculus": 0.19326063990592957,
+        "proofs and theorems": 0.07224219292402267,
+        "sets, groups, or topology": 0.06696785241365433
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9649437665939331,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9030.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.9581279158592224,
+        "numbers, primes, or sums": 0.550300121307373,
+        "proofs and theorems": 0.08431658893823624,
+        "functions and calculus": 0.0341646783053875
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.9581279158592224,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9037.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.21154604852199554,
+        "sets, groups, or topology": 0.04689576476812363,
+        "proofs and theorems": 0.009984323754906654,
+        "functions and calculus": 0.002766246674582362
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.21154604852199554,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9048.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.6149452328681946,
+        "sets, groups, or topology": 0.09518343955278397,
+        "proofs and theorems": 0.07498367875814438,
+        "functions and calculus": 0.06621111184358597
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.6149452328681946,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9071.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.5455020666122437,
+        "numbers, primes, or sums": 0.15497514605522156,
+        "proofs and theorems": 0.03285800665616989,
+        "functions and calculus": 0.011265560984611511
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.5455020666122437,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9110.jpg",
+      "scores": {
+        "proofs and theorems": 0.6658030152320862,
+        "numbers, primes, or sums": 0.26692748069763184,
+        "sets, groups, or topology": 0.12854653596878052,
+        "functions and calculus": 0.01969551295042038
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6658030152320862,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9123.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.1368812620639801,
+        "sets, groups, or topology": 0.005577502306550741,
+        "functions and calculus": 0.0021399741526693106,
+        "proofs and theorems": 0.002061820589005947
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.1368812620639801,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9134.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.2136426866054535,
+        "sets, groups, or topology": 0.01995995081961155,
+        "proofs and theorems": 0.00571264885365963,
+        "functions and calculus": 0.0026279068551957607
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.2136426866054535,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9135.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.39940500259399414,
+        "functions and calculus": 0.27049997448921204,
+        "sets, groups, or topology": 0.058420587331056595,
+        "proofs and theorems": 0.0356581024825573
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.39940500259399414,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9136.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.5176504254341125,
+        "numbers, primes, or sums": 0.28862783312797546,
+        "proofs and theorems": 0.10286381840705872,
+        "functions and calculus": 0.0399770624935627
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.5176504254341125,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9142.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.4600149691104889,
+        "functions and calculus": 0.21929135918617249,
+        "proofs and theorems": 0.14253626763820648,
+        "sets, groups, or topology": 0.07804664969444275
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.4600149691104889,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9153.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8130425214767456,
+        "numbers, primes, or sums": 0.38915374875068665,
+        "proofs and theorems": 0.04427541792392731,
+        "functions and calculus": 0.012567623518407345
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8130425214767456,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9155.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7181349992752075,
+        "sets, groups, or topology": 0.6006900072097778,
+        "proofs and theorems": 0.2343878149986267,
+        "functions and calculus": 0.08431939780712128
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7181349992752075,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9169.jpg",
+      "scores": {
+        "proofs and theorems": 0.6209997534751892,
+        "functions and calculus": 0.6187798976898193,
+        "numbers, primes, or sums": 0.5512466430664062,
+        "sets, groups, or topology": 0.14183443784713745
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6209997534751892,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9170.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.5339556336402893,
+        "numbers, primes, or sums": 0.30429959297180176,
+        "functions and calculus": 0.21797506511211395,
+        "proofs and theorems": 0.1689334660768509
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.5339556336402893,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9171.jpg",
+      "scores": {
+        "proofs and theorems": 0.3109199106693268,
+        "numbers, primes, or sums": 0.06644004583358765,
+        "sets, groups, or topology": 0.016074221581220627,
+        "functions and calculus": 0.0038675873074680567
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.3109199106693268,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9262.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.31764543056488037,
+        "sets, groups, or topology": 0.20832526683807373,
+        "proofs and theorems": 0.0841246023774147,
+        "functions and calculus": 0.0071818954311311245
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.31764543056488037,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9266.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.5010397434234619,
+        "numbers, primes, or sums": 0.4006451368331909,
+        "proofs and theorems": 0.047766879200935364,
+        "functions and calculus": 0.0321139320731163
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.5010397434234619,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9273.jpg",
+      "scores": {
+        "proofs and theorems": 0.7272409796714783,
+        "numbers, primes, or sums": 0.6998112201690674,
+        "sets, groups, or topology": 0.6776077151298523,
+        "functions and calculus": 0.39021602272987366
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.7272409796714783,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9288.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.15191666781902313,
+        "sets, groups, or topology": 0.10196814686059952,
+        "proofs and theorems": 0.008246537297964096,
+        "functions and calculus": 0.0019277549581602216
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.15191666781902313,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9295.jpg",
+      "scores": {
+        "proofs and theorems": 0.9858322739601135,
+        "numbers, primes, or sums": 0.5579531192779541,
+        "functions and calculus": 0.08412910252809525,
+        "sets, groups, or topology": 0.07788847386837006
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9858322739601135,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9298.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.48486328125,
+        "sets, groups, or topology": 0.11285023391246796,
+        "functions and calculus": 0.09013738483190536,
+        "proofs and theorems": 0.07853550463914871
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.48486328125,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_930.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8009067177772522,
+        "numbers, primes, or sums": 0.3360331058502197,
+        "functions and calculus": 0.12373566627502441,
+        "proofs and theorems": 0.06818355619907379
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8009067177772522,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_933.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.07628050446510315,
+        "sets, groups, or topology": 0.05560130625963211,
+        "proofs and theorems": 0.020095935091376305,
+        "functions and calculus": 0.007054922636598349
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.07628050446510315,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9330.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5472071766853333,
+        "sets, groups, or topology": 0.2587882876396179,
+        "functions and calculus": 0.15480798482894897,
+        "proofs and theorems": 0.10392090678215027
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5472071766853333,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9340.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.3999107778072357,
+        "functions and calculus": 0.38401925563812256,
+        "sets, groups, or topology": 0.2979639172554016,
+        "proofs and theorems": 0.046779815107584
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.3999107778072357,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9371.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8461808562278748,
+        "proofs and theorems": 0.134567990899086,
+        "functions and calculus": 0.12297791987657547,
+        "sets, groups, or topology": 0.06082358583807945
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8461808562278748,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9396.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8547230958938599,
+        "proofs and theorems": 0.41828063130378723,
+        "sets, groups, or topology": 0.39299190044403076,
+        "functions and calculus": 0.07951515167951584
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8547230958938599,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9432.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.7694505453109741,
+        "sets, groups, or topology": 0.45146068930625916,
+        "functions and calculus": 0.1556660532951355,
+        "proofs and theorems": 0.009496418759226799
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.7694505453109741,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_944.jpg",
+      "scores": {
+        "proofs and theorems": 0.22740139067173004,
+        "numbers, primes, or sums": 0.20149794220924377,
+        "sets, groups, or topology": 0.11117954552173615,
+        "functions and calculus": 0.09299587458372116
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.22740139067173004,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9466.jpg",
+      "scores": {
+        "proofs and theorems": 0.6052217483520508,
+        "numbers, primes, or sums": 0.3314511179924011,
+        "sets, groups, or topology": 0.0277667585760355,
+        "functions and calculus": 0.0028728367760777473
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6052217483520508,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9497.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.913860559463501,
+        "numbers, primes, or sums": 0.6169530153274536,
+        "functions and calculus": 0.15020786225795746,
+        "proofs and theorems": 0.09173502027988434
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.913860559463501,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9498.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.40563783049583435,
+        "numbers, primes, or sums": 0.17872954905033112,
+        "proofs and theorems": 0.07871560752391815,
+        "functions and calculus": 0.008839682675898075
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.40563783049583435,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9502.jpg",
+      "scores": {
+        "proofs and theorems": 0.9509764313697815,
+        "numbers, primes, or sums": 0.33646661043167114,
+        "sets, groups, or topology": 0.10805326700210571,
+        "functions and calculus": 0.05148327350616455
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9509764313697815,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9509.jpg",
+      "scores": {
+        "proofs and theorems": 0.9057793617248535,
+        "numbers, primes, or sums": 0.7319996953010559,
+        "functions and calculus": 0.5155644416809082,
+        "sets, groups, or topology": 0.041043106466531754
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9057793617248535,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_9528.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5355221033096313,
+        "sets, groups, or topology": 0.3389500081539154,
+        "functions and calculus": 0.3124546408653259,
+        "proofs and theorems": 0.1600005030632019
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5355221033096313,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9532.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.26264363527297974,
+        "functions and calculus": 0.21900291740894318,
+        "proofs and theorems": 0.09819840639829636,
+        "sets, groups, or topology": 0.0827731192111969
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.26264363527297974,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9553.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8835038542747498,
+        "functions and calculus": 0.7057497501373291,
+        "numbers, primes, or sums": 0.6467129588127136,
+        "proofs and theorems": 0.19487425684928894
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8835038542747498,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "functions and calculus",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9556.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.8513335585594177,
+        "numbers, primes, or sums": 0.3614989221096039,
+        "proofs and theorems": 0.03513605147600174,
+        "functions and calculus": 0.004054594784975052
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.8513335585594177,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9557.jpg",
+      "scores": {
+        "proofs and theorems": 0.816533625125885,
+        "functions and calculus": 0.5909481644630432,
+        "numbers, primes, or sums": 0.37860623002052307,
+        "sets, groups, or topology": 0.02483334206044674
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.816533625125885,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_9572.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8069548606872559,
+        "functions and calculus": 0.12755540013313293,
+        "proofs and theorems": 0.1092834398150444,
+        "sets, groups, or topology": 0.047402165830135345
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8069548606872559,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9585.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.2488044947385788,
+        "numbers, primes, or sums": 0.2206202894449234,
+        "functions and calculus": 0.10540259629487991,
+        "proofs and theorems": 0.012615780346095562
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.2488044947385788,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9588.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.6093680262565613,
+        "numbers, primes, or sums": 0.5141552090644836,
+        "proofs and theorems": 0.0818675234913826,
+        "functions and calculus": 0.030679477378726006
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.6093680262565613,
+      "labels_over_0_5": [
+        "sets, groups, or topology",
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9615.jpg",
+      "scores": {
+        "functions and calculus": 0.3564431667327881,
+        "numbers, primes, or sums": 0.289200097322464,
+        "proofs and theorems": 0.04526166245341301,
+        "sets, groups, or topology": 0.03051275759935379
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.3564431667327881,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9623.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.5665528178215027,
+        "proofs and theorems": 0.026538291946053505,
+        "sets, groups, or topology": 0.022295314818620682,
+        "functions and calculus": 0.008061554282903671
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.5665528178215027,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9626.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.5539325475692749,
+        "numbers, primes, or sums": 0.073882095515728,
+        "proofs and theorems": 0.014379455707967281,
+        "functions and calculus": 0.008994785137474537
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.5539325475692749,
+      "labels_over_0_5": [
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9637.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8247098326683044,
+        "sets, groups, or topology": 0.7903437614440918,
+        "proofs and theorems": 0.21015064418315887,
+        "functions and calculus": 0.048257701098918915
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8247098326683044,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9649.jpg",
+      "scores": {
+        "functions and calculus": 0.4077143967151642,
+        "numbers, primes, or sums": 0.2902628779411316,
+        "sets, groups, or topology": 0.056094978004693985,
+        "proofs and theorems": 0.0513247549533844
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.4077143967151642,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9683.jpg",
+      "scores": {
+        "proofs and theorems": 0.9837068915367126,
+        "numbers, primes, or sums": 0.6961316466331482,
+        "functions and calculus": 0.6841640472412109,
+        "sets, groups, or topology": 0.32508358359336853
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.9837068915367126,
+      "labels_over_0_5": [
+        "proofs and theorems",
+        "numbers, primes, or sums",
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_9686.jpg",
+      "scores": {
+        "proofs and theorems": 0.8679954409599304,
+        "numbers, primes, or sums": 0.3924292325973511,
+        "sets, groups, or topology": 0.24055038392543793,
+        "functions and calculus": 0.0685943141579628
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8679954409599304,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9701.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.06023893505334854,
+        "sets, groups, or topology": 0.012470773421227932,
+        "functions and calculus": 0.004994587507098913,
+        "proofs and theorems": 0.0030716434121131897
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.06023893505334854,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9746.jpg",
+      "scores": {
+        "functions and calculus": 0.682284951210022,
+        "numbers, primes, or sums": 0.30190417170524597,
+        "proofs and theorems": 0.02880692109465599,
+        "sets, groups, or topology": 0.01405405905097723
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.682284951210022,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_9763.jpg",
+      "scores": {
+        "proofs and theorems": 0.6774240136146545,
+        "numbers, primes, or sums": 0.33943378925323486,
+        "sets, groups, or topology": 0.055913880467414856,
+        "functions and calculus": 0.0076338122598826885
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6774240136146545,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9771.jpg",
+      "scores": {
+        "functions and calculus": 0.8575393557548523,
+        "sets, groups, or topology": 0.3839947581291199,
+        "numbers, primes, or sums": 0.37986594438552856,
+        "proofs and theorems": 0.04125383496284485
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.8575393557548523,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_9783.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.9461898803710938,
+        "sets, groups, or topology": 0.6969442367553711,
+        "proofs and theorems": 0.06009764224290848,
+        "functions and calculus": 0.026288243010640144
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.9461898803710938,
+      "labels_over_0_5": [
+        "numbers, primes, or sums",
+        "sets, groups, or topology"
+      ]
+    },
+    {
+      "file": "math_meme_9790.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.8710668087005615,
+        "functions and calculus": 0.11060333251953125,
+        "sets, groups, or topology": 0.026372011750936508,
+        "proofs and theorems": 0.013637105002999306
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.8710668087005615,
+      "labels_over_0_5": [
+        "numbers, primes, or sums"
+      ]
+    },
+    {
+      "file": "math_meme_9843.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.43880435824394226,
+        "functions and calculus": 0.3141461908817291,
+        "proofs and theorems": 0.12481735646724701,
+        "sets, groups, or topology": 0.10161034017801285
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.43880435824394226,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9874.jpg",
+      "scores": {
+        "sets, groups, or topology": 0.3126472532749176,
+        "numbers, primes, or sums": 0.21384410560131073,
+        "proofs and theorems": 0.017491810023784637,
+        "functions and calculus": 0.008617056533694267
+      },
+      "top_label": "sets, groups, or topology",
+      "top_score": 0.3126472532749176,
+      "labels_over_0_5": []
+    },
+    {
+      "file": "math_meme_9896.jpg",
+      "scores": {
+        "proofs and theorems": 0.8466207385063171,
+        "numbers, primes, or sums": 0.34378671646118164,
+        "sets, groups, or topology": 0.22853893041610718,
+        "functions and calculus": 0.014921554364264011
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.8466207385063171,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9899.jpg",
+      "scores": {
+        "proofs and theorems": 0.6049842238426208,
+        "numbers, primes, or sums": 0.3297955095767975,
+        "sets, groups, or topology": 0.04839202016592026,
+        "functions and calculus": 0.0225696861743927
+      },
+      "top_label": "proofs and theorems",
+      "top_score": 0.6049842238426208,
+      "labels_over_0_5": [
+        "proofs and theorems"
+      ]
+    },
+    {
+      "file": "math_meme_9933.jpg",
+      "scores": {
+        "functions and calculus": 0.6769421100616455,
+        "numbers, primes, or sums": 0.17644330859184265,
+        "proofs and theorems": 0.06227998435497284,
+        "sets, groups, or topology": 0.02590552158653736
+      },
+      "top_label": "functions and calculus",
+      "top_score": 0.6769421100616455,
+      "labels_over_0_5": [
+        "functions and calculus"
+      ]
+    },
+    {
+      "file": "math_meme_9960.jpg",
+      "scores": {
+        "numbers, primes, or sums": 0.28643521666526794,
+        "proofs and theorems": 0.04362178221344948,
+        "sets, groups, or topology": 0.0303784292191267,
+        "functions and calculus": 0.010623292997479439
+      },
+      "top_label": "numbers, primes, or sums",
+      "top_score": 0.28643521666526794,
+      "labels_over_0_5": []
+    }
+  ]
+}

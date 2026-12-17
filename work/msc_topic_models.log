@@ -1,0 +1,60 @@
+segment 82 of 480
+k 3 [('LDA', -0.147), ('NMF', -0.203), ('LSA', -0.084)]
+k 4 [('LDA', -0.184), ('NMF', -0.086), ('LSA', -0.026)]
+k 5 [('LDA', -0.132), ('NMF', -0.288), ('LSA', -0.072)]
+k 6 [('LDA', -0.191), ('NMF', -0.211), ('LSA', -0.077)]
+k 8 [('LDA', -0.21), ('NMF', -0.241), ('LSA', -0.093)]
+
+ LDA 3 -0.147 {'heldout_perplexity': 809.7734059556863}
+0 22 -0.328 function,equation,category,set,differential,differential_equation ['math_meme_2770.jpg', 'math_meme_2395.jpg']
+1 36 0.191 number,set,proof,theorem,natural,natural_number ['math_meme_1291.jpg', 'math_meme_1329.jpg']
+2 24 -0.305 algebra,integral,set,real,topology,riemann ['math_meme_2946.jpg', 'math_meme_2253.jpg']
+
+ NMF 3 -0.203 {'reconstruction_error': 8.072808358859373}
+0 19 -0.277 number,natural,natural_number,field,finite,subset ['math_meme_3024.jpg', 'math_meme_1786.jpg']
+1 21 -0.245 proof,theorem,real,open,riemann,integral ['math_meme_1740.jpg', 'math_meme_188.jpg']
+2 42 -0.086 set,algebra,differential,equation,function,group ['math_meme_2163.jpg', 'math_meme_2913.jpg']
+
+ LSA 3 -0.084 {'explained_variance': 0.14910564353453992}
+0 68 0.129 number,set,proof,natural,natural_number,theorem ['math_meme_1291.jpg', 'math_meme_1329.jpg']
+1 11 -0.196 proof,theorem,open,real,integral,riemann_hypothesis ['math_meme_188.jpg', 'math_meme_1740.jpg']
+2 3 -0.185 number,natural_number,natural,field,series,subset ['math_meme_186.jpg', 'math_meme_141.jpg']
+
+ LDA 4 -0.184 {'heldout_perplexity': 1472.511541650128}
+0 16 -0.228 equation,differential,category,differential_equation,linear,function ['math_meme_2770.jpg', 'math_meme_2395.jpg']
+1 23 -0.365 number,proof,theorem,real,field,probability ['math_meme_2156.jpg', 'math_meme_2911.jpg']
+2 23 -0.269 real,group,riemann,algebra,function,set ['math_meme_2946.jpg', 'math_meme_2253.jpg']
+3 20 0.128 set,number,natural,natural_number,set_theory,finite ['math_meme_1329.jpg', 'math_meme_1227.jpg']
+
+ NMF 4 -0.086 {'reconstruction_error': 7.8387928689770785}
+0 18 -0.277 number,natural,natural_number,field,finite,subset ['math_meme_3024.jpg', 'math_meme_1786.jpg']
+1 24 -0.121 proof,theorem,real,open,riemann,integral ['math_meme_1740.jpg', 'math_meme_188.jpg']
+2 32 -0.114 set,algebra,group,set_theory,category,function ['math_meme_2163.jpg', 'math_meme_2913.jpg']
+3 8 0.17 equation,differential,differential_equation,calculus,function,point ['math_meme_3040.jpg', 'math_meme_1566.jpg']
+
+ LSA 4 -0.026 {'explained_variance': 0.1991520562957154}
+0 61 0.129 number,set,proof,natural,natural_number,theorem ['math_meme_1291.jpg', 'math_meme_1329.jpg']
+1 10 -0.196 proof,theorem,open,real,integral,riemann_hypothesis ['math_meme_188.jpg', 'math_meme_1740.jpg']
+2 3 -0.185 number,natural_number,natural,field,series,subset ['math_meme_186.jpg', 'math_meme_141.jpg']
+3 8 0.147 differential_equation,differential,equation,natural,function,point ['math_meme_3040.jpg', 'math_meme_1566.jpg']
+
+ LDA 5 -0.132 {'heldout_perplexity': 2332.4425853481002}
+0 15 -0.393 function,category,set,commutative,point,continuity ['math_meme_2395.jpg', 'math_meme_1227.jpg']
+1 21 -0.045 number,proof,theorem,finite,real,field ['math_meme_1291.jpg', 'math_meme_1329.jpg']
+2 16 0.02 set,algebra,topology,group,riemann,function ['math_meme_2946.jpg', 'math_meme_2253.jpg']
+3 14 -0.344 integral,set,series,number,point,complex ['math_meme_2367.jpg', 'math_meme_2193.jpg']
+4 16 0.101 number,equation,natural,natural_number,differential,differential_equation ['math_meme_2556.jpg', 'math_meme_2909.jpg']
+
+ NMF 5 -0.288 {'reconstruction_error': 7.617463991500687}
+0 15 -0.282 number,natural,natural_number,field,finite,subset ['math_meme_3024.jpg', 'math_meme_1786.jpg']
+1 10 -0.396 proof,theorem,open,lemma,calculus,infinite ['math_meme_188.jpg', 'math_meme_1740.jpg']
+2 23 -0.269 set,algebra,group,set_theory,finite,category ['math_meme_2163.jpg', 'math_meme_2294.jpg']
+3 8 -0.259 equation,differential,differential_equation,calculus,topology,natural ['math_meme_3040.jpg', 'math_meme_1566.jpg']
+4 26 -0.233 real,function,point,riemann,integral,line ['math_meme_110.jpg', 'math_meme_2946.jpg']
+
+ LSA 5 -0.072 {'explained_variance': 0.2453464646074916}
+0 47 0.129 number,set,proof,natural,natural_number,theorem ['math_meme_1291.jpg', 'math_meme_1329.jpg']
+1 10 -0.196 proof,theorem,open,real,integral,riemann_hypothesis ['math_meme_188.jpg', 'math_meme_1740.jpg']
+2 3 -0.185 number,natural_number,natural,field,series,subset ['math_meme_186.jpg', 'math_meme_141.jpg']
+3 6 0.147 differential_equation,differential,equation,natural,function,point ['math_meme_3040.jpg', 'math_meme_1566.jpg']
+4 16 -0.257 function,real,point,riemann,line,integral ['math_meme_110.jpg', 'math_meme_2946.jpg']

@@ -1,0 +1,19 @@
+OCR 1993 prose docs 1383 math docs 410
+<python-environment>/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Device set to use cpu
+loaded 0.64
+processed 32 of 410 seconds 6.88
+processed 64 of 410 seconds 8.2
+processed 96 of 410 seconds 10.12
+processed 128 of 410 seconds 9.15
+processed 160 of 410 seconds 6.28
+processed 192 of 410 seconds 7.19
+processed 224 of 410 seconds 10.01
+processed 256 of 410 seconds 16.17
+processed 288 of 410 seconds 6.39
+processed 320 of 410 seconds 5.93
+processed 352 of 410 seconds 5.47
+processed 384 of 410 seconds 8.08
+processed 410 of 410 seconds 6.7
+done {'number theory and integer sequences': 31, 'mathematical proofs and theorems': 261, 'calculus and real analysis': 65, 'set theory and abstract algebra': 53} high 94 multi 54 seconds 107.2

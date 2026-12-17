@@ -1,0 +1,103 @@
+documents 450
+[
+  {
+    "cluster": 1,
+    "n": 180,
+    "mean_silhouette": -0.011246715130485075,
+    "negative_fraction": 0.6555555555555556,
+    "best_file": "math_meme_1213.jpg",
+    "best_score": 0.022346368715083775,
+    "worst_file": "math_meme_2693.jpg",
+    "worst_score": -0.06786829339300916,
+    "top_features": [
+      "var_a",
+      "sym_minus",
+      "var_s",
+      "num_1",
+      "num_3",
+      "sym_divide",
+      "num_0",
+      "mathematicians"
+    ]
+  },
+  {
+    "cluster": 2,
+    "n": 57,
+    "mean_silhouette": 0.05806965343373751,
+    "negative_fraction": 0.05263157894736842,
+    "best_file": "math_meme_155.jpg",
+    "best_score": 0.12513105365618876,
+    "worst_file": "math_meme_1871.jpg",
+    "worst_score": -0.01698511570675408,
+    "top_features": [
+      "var_x",
+      "sym_lparen",
+      "sym_rparen",
+      "sym_lbrace",
+      "sym_rbrace",
+      "sym_power",
+      "sym_minus",
+      "num_2"
+    ]
+  },
+  {
+    "cluster": 3,
+    "n": 65,
+    "mean_silhouette": 0.11114063199715984,
+    "negative_fraction": 0.0,
+    "best_file": "math_meme_2047.jpg",
+    "best_score": 0.23003085640220683,
+    "worst_file": "math_meme_2251.jpg",
+    "worst_score": 0.0326717421822445,
+    "top_features": [
+      "matrix",
+      "sym_lbrace",
+      "sym_rbrace",
+      "cmd_textcircled",
+      "cmd_end",
+      "cmd_begin",
+      "num_2",
+      "num_1"
+    ]
+  },
+  {
+    "cluster": 4,
+    "n": 69,
+    "mean_silhouette": 0.008136375732178807,
+    "negative_fraction": 0.2753623188405797,
+    "best_file": "math_meme_2864.jpg",
+    "best_score": 0.04106880575672943,
+    "worst_file": "math_meme_2335.jpg",
+    "worst_score": -0.047323328938890186,
+    "top_features": [
+      "sym_rbrace",
+      "sym_lbrace",
+      "cmd_frac",
+      "num_2",
+      "num_1",
+      "sym_eq",
+      "num_0",
+      "num_3"
+    ]
+  },
+  {
+    "cluster": 5,
+    "n": 79,
+    "mean_silhouette": 0.017583341187567412,
+    "negative_fraction": 0.31645569620253167,
+    "best_file": "math_meme_3195.jpg",
+    "best_score": 0.09510259973399297,
+    "worst_file": "math_meme_2774.jpg",
+    "worst_score": -0.05358187332909578,
+    "top_features": [
+      "sym_rbrace",
+      "sym_lbrace",
+      "var_n",
+      "var_a",
+      "var_i",
+      "var_e",
+      "var_o",
+      "var_s"
+    ]
+  }
+]

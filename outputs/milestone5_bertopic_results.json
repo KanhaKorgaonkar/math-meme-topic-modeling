@@ -1,0 +1,3056 @@
+{
+  "n_documents": 410,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "umap": {
+    "n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0,
+    "metric": "cosine",
+    "seed": 42
+  },
+  "runs": [
+    {
+      "min_cluster_size": 8,
+      "min_samples": 3,
+      "seed": 42,
+      "n_topics": 18,
+      "outliers": 86,
+      "outlier_rate": 0.2097560975609756,
+      "topic_sizes": [
+        44,
+        29,
+        28,
+        26,
+        23,
+        23,
+        22,
+        16,
+        16,
+        15,
+        13,
+        13,
+        11,
+        10,
+        10,
+        9,
+        8,
+        8
+      ],
+      "topics": [
+        {
+          "id": 0,
+          "size": 44,
+          "terms": [
+            "topology",
+            "open",
+            "metric",
+            "set",
+            "closed",
+            "fuck",
+            "spaces",
+            "lebesgue",
+            "continuity",
+            "point"
+          ],
+          "representative_files": [
+            "math_meme_1534.jpg",
+            "math_meme_8613.jpg",
+            "math_meme_5318.jpg",
+            "math_meme_5320.jpg",
+            "math_meme_2616.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 29,
+          "terms": [
+            "proof",
+            "exercise",
+            "proof proof",
+            "left",
+            "proof left",
+            "left exercise",
+            "reader",
+            "book",
+            "subset",
+            "analysis"
+          ],
+          "representative_files": [
+            "math_meme_9899.jpg",
+            "math_meme_6085.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_2704.jpg",
+            "math_meme_2924.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 28,
+          "terms": [
+            "theorem",
+            "graph",
+            "wolfram",
+            "problems",
+            "algorithm",
+            "result",
+            "state",
+            "certain",
+            "fourier",
+            "words"
+          ],
+          "representative_files": [
+            "math_meme_5410.jpg",
+            "math_meme_7351.jpg",
+            "math_meme_3640.jpg",
+            "math_meme_4503.jpg",
+            "math_meme_2356.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 26,
+          "terms": [
+            "integral",
+            "integrate",
+            "function",
+            "rule",
+            "cos",
+            "derivative",
+            "analysis",
+            "formula",
+            "parts",
+            "differential"
+          ],
+          "representative_files": [
+            "math_meme_1363.jpg",
+            "math_meme_7621.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_2457.jpg",
+            "math_meme_3134.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 23,
+          "terms": [
+            "vector",
+            "matrix",
+            "linear",
+            "product",
+            "basis",
+            "space",
+            "real",
+            "multiplication",
+            "subspace",
+            "vector space"
+          ],
+          "representative_files": [
+            "math_meme_5263.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_2326.jpg",
+            "math_meme_4221.jpg",
+            "math_meme_4477.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 23,
+          "terms": [
+            "human",
+            "fucking",
+            "uncle",
+            "john",
+            "makes",
+            "half",
+            "number",
+            "real",
+            "serve",
+            "cube"
+          ],
+          "representative_files": [
+            "math_meme_9701.jpg",
+            "math_meme_6676.jpg",
+            "math_meme_4442.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_6522.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 22,
+          "terms": [
+            "number",
+            "digit",
+            "solution",
+            "number end",
+            "numbertheory",
+            "end",
+            "mathematicians",
+            "analytic",
+            "did",
+            "facebook"
+          ],
+          "representative_files": [
+            "math_meme_669.jpg",
+            "math_meme_8339.jpg",
+            "math_meme_3193.jpg",
+            "math_meme_4186.jpg",
+            "math_meme_5963.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 16,
+          "terms": [
+            "zeta",
+            "function",
+            "riemann",
+            "origin",
+            "non trivial",
+            "line",
+            "trivial",
+            "data",
+            "hypothesis",
+            "chapter"
+          ],
+          "representative_files": [
+            "math_meme_8850.jpg",
+            "math_meme_833.jpg",
+            "math_meme_5778.jpg",
+            "math_meme_5069.jpg",
+            "math_meme_4307.jpg"
+          ]
+        },
+        {
+          "id": 8,
+          "size": 16,
+          "terms": [
+            "geometry",
+            "dimensional",
+            "type",
+            "structure",
+            "space",
+            "manifold",
+            "complex",
+            "mat",
+            "cat",
+            "distribution"
+          ],
+          "representative_files": [
+            "math_meme_9649.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_9298.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_8171.jpg"
+          ]
+        },
+        {
+          "id": 9,
+          "size": 15,
+          "terms": [
+            "axiom",
+            "set",
+            "choice",
+            "settheory",
+            "realnumber",
+            "consistent",
+            "black",
+            "ordering",
+            "white",
+            "written"
+          ],
+          "representative_files": [
+            "math_meme_9637.jpg",
+            "math_meme_9155.jpg",
+            "math_meme_895.jpg",
+            "math_meme_5483.jpg",
+            "math_meme_5398.jpg"
+          ]
+        },
+        {
+          "id": 10,
+          "size": 13,
+          "terms": [
+            "sum",
+            "prime",
+            "primenumber",
+            "year",
+            "ago",
+            "odd",
+            "integer",
+            "number",
+            "greater",
+            "log"
+          ],
+          "representative_files": [
+            "math_meme_9572.jpg",
+            "math_meme_9134.jpg",
+            "math_meme_8980.jpg",
+            "math_meme_7375.jpg",
+            "math_meme_7181.jpg"
+          ]
+        },
+        {
+          "id": 11,
+          "size": 13,
+          "terms": [
+            "group",
+            "subgroup",
+            "inverse",
+            "identity",
+            "field",
+            "object",
+            "order",
+            "subgroups",
+            "uniqueness",
+            "simple"
+          ],
+          "representative_files": [
+            "math_meme_9588.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_9266.jpg",
+            "math_meme_7425.jpg",
+            "math_meme_6831.jpg"
+          ]
+        },
+        {
+          "id": 12,
+          "size": 11,
+          "terms": [
+            "form",
+            "manifolds",
+            "follows",
+            "introduction",
+            "representation",
+            "vector",
+            "unique",
+            "riemann",
+            "smooth",
+            "isomorphism"
+          ],
+          "representative_files": [
+            "math_meme_9142.jpg",
+            "math_meme_811.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_667.jpg",
+            "math_meme_4817.jpg"
+          ]
+        },
+        {
+          "id": 13,
+          "size": 10,
+          "terms": [
+            "category",
+            "homotopy",
+            "theory",
+            "functor",
+            "monoidal",
+            "model",
+            "homotopy theory",
+            "limit",
+            "dual",
+            "quantum"
+          ],
+          "representative_files": [
+            "math_meme_8223.jpg",
+            "math_meme_7312.jpg",
+            "math_meme_7248.jpg",
+            "math_meme_7234.jpg",
+            "math_meme_646.jpg"
+          ]
+        },
+        {
+          "id": 14,
+          "size": 10,
+          "terms": [
+            "ring",
+            "commutative",
+            "exact",
+            "contravariant",
+            "given",
+            "sequence",
+            "mod",
+            "terms",
+            "structure",
+            "solve"
+          ],
+          "representative_files": [
+            "math_meme_9615.jpg",
+            "math_meme_9340.jpg",
+            "math_meme_742.jpg",
+            "math_meme_4675.jpg",
+            "math_meme_4672.jpg"
+          ]
+        },
+        {
+          "id": 15,
+          "size": 9,
+          "terms": [
+            "series",
+            "taylor",
+            "converge",
+            "homework",
+            "partial",
+            "terms",
+            "bit",
+            "sum",
+            "sequence",
+            "look"
+          ],
+          "representative_files": [
+            "math_meme_8967.jpg",
+            "math_meme_8456.jpg",
+            "math_meme_5688.jpg",
+            "math_meme_5104.jpg",
+            "math_meme_4261.jpg"
+          ]
+        },
+        {
+          "id": 16,
+          "size": 8,
+          "terms": [
+            "mod",
+            "false",
+            "mod mod",
+            "theorem",
+            "statement",
+            "true",
+            "true false",
+            "proof",
+            "actually proof",
+            "false statement"
+          ],
+          "representative_files": [
+            "math_meme_9295.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7478.jpg",
+            "math_meme_6190.jpg",
+            "math_meme_5349.jpg"
+          ]
+        },
+        {
+          "id": 17,
+          "size": 8,
+          "terms": [
+            "continuity",
+            "continuity function",
+            "function",
+            "weierstrass",
+            "right",
+            "constant",
+            "distribution",
+            "need",
+            "cont",
+            "sed"
+          ],
+          "representative_files": [
+            "math_meme_9532.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5703.jpg",
+            "math_meme_5200.jpg"
+          ]
+        }
+      ],
+      "runtime_seconds": 5.86,
+      "assignments": null
+    },
+    {
+      "min_cluster_size": 15,
+      "min_samples": 3,
+      "seed": 42,
+      "n_topics": 12,
+      "outliers": 104,
+      "outlier_rate": 0.25365853658536586,
+      "topic_sizes": [
+        44,
+        40,
+        29,
+        28,
+        26,
+        24,
+        23,
+        23,
+        22,
+        16,
+        16,
+        15
+      ],
+      "topics": [
+        {
+          "id": 0,
+          "size": 44,
+          "terms": [
+            "topology",
+            "open",
+            "metric",
+            "set",
+            "closed",
+            "fuck",
+            "spaces",
+            "lebesgue",
+            "continuity",
+            "point"
+          ],
+          "representative_files": [
+            "math_meme_1534.jpg",
+            "math_meme_8093.jpg",
+            "math_meme_2996.jpg",
+            "math_meme_2616.jpg",
+            "math_meme_4366.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 40,
+          "terms": [
+            "group",
+            "ring",
+            "category",
+            "subgroup",
+            "functor",
+            "commutative",
+            "field",
+            "inverse",
+            "given",
+            "algebra"
+          ],
+          "representative_files": [
+            "math_meme_9615.jpg",
+            "math_meme_7234.jpg",
+            "math_meme_2171.jpg",
+            "math_meme_2439.jpg",
+            "math_meme_3034.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 29,
+          "terms": [
+            "proof",
+            "exercise",
+            "proof proof",
+            "left",
+            "proof left",
+            "left exercise",
+            "reader",
+            "book",
+            "subset",
+            "theorem"
+          ],
+          "representative_files": [
+            "math_meme_9899.jpg",
+            "math_meme_5050.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_1740.jpg",
+            "math_meme_2704.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 28,
+          "terms": [
+            "theorem",
+            "graph",
+            "wolfram",
+            "problems",
+            "algorithm",
+            "result",
+            "state",
+            "certain",
+            "fourier",
+            "words"
+          ],
+          "representative_files": [
+            "math_meme_1211.jpg",
+            "math_meme_3640.jpg",
+            "math_meme_2792.jpg",
+            "math_meme_4503.jpg",
+            "math_meme_2611.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 26,
+          "terms": [
+            "integral",
+            "function",
+            "integrate",
+            "rule",
+            "cos",
+            "derivative",
+            "analysis",
+            "formula",
+            "parts",
+            "differential"
+          ],
+          "representative_files": [
+            "math_meme_9843.jpg",
+            "math_meme_6651.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_1487.jpg",
+            "math_meme_2093.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 24,
+          "terms": [
+            "mod",
+            "sum",
+            "false",
+            "prime",
+            "true",
+            "integer",
+            "theorem",
+            "mod mod",
+            "statement",
+            "year"
+          ],
+          "representative_files": [
+            "math_meme_9790.jpg",
+            "math_meme_6155.jpg",
+            "math_meme_2362.jpg",
+            "math_meme_2909.jpg",
+            "math_meme_3475.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 23,
+          "terms": [
+            "vector",
+            "matrix",
+            "linear",
+            "product",
+            "basis",
+            "space",
+            "real",
+            "multiplication",
+            "subspace",
+            "vector space"
+          ],
+          "representative_files": [
+            "math_meme_9528.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_2197.jpg",
+            "math_meme_2199.jpg",
+            "math_meme_2326.jpg"
+          ]
+        },
+        {
+          "id": 7,
+          "size": 23,
+          "terms": [
+            "human",
+            "fucking",
+            "uncle",
+            "john",
+            "makes",
+            "number",
+            "half",
+            "real",
+            "actually",
+            "sep"
+          ],
+          "representative_files": [
+            "math_meme_9701.jpg",
+            "math_meme_6676.jpg",
+            "math_meme_1364.jpg",
+            "math_meme_4442.jpg",
+            "math_meme_5604.jpg"
+          ]
+        },
+        {
+          "id": 8,
+          "size": 22,
+          "terms": [
+            "number",
+            "digit",
+            "solution",
+            "number end",
+            "numbertheory",
+            "end",
+            "mathematicians",
+            "analytic",
+            "did",
+            "facebook"
+          ],
+          "representative_files": [
+            "math_meme_669.jpg",
+            "math_meme_8918.jpg",
+            "math_meme_3193.jpg",
+            "math_meme_4020.jpg",
+            "math_meme_4186.jpg"
+          ]
+        },
+        {
+          "id": 9,
+          "size": 16,
+          "terms": [
+            "zeta",
+            "function",
+            "riemann",
+            "origin",
+            "non trivial",
+            "line",
+            "trivial",
+            "data",
+            "hypothesis",
+            "chapter"
+          ],
+          "representative_files": [
+            "math_meme_9135.jpg",
+            "math_meme_8850.jpg",
+            "math_meme_833.jpg",
+            "math_meme_8233.jpg",
+            "math_meme_8135.jpg"
+          ]
+        },
+        {
+          "id": 10,
+          "size": 16,
+          "terms": [
+            "geometry",
+            "dimensional",
+            "type",
+            "space",
+            "structure",
+            "manifold",
+            "complex",
+            "mat",
+            "cat",
+            "data"
+          ],
+          "representative_files": [
+            "math_meme_9649.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_9502.jpg",
+            "math_meme_933.jpg",
+            "math_meme_9298.jpg"
+          ]
+        },
+        {
+          "id": 11,
+          "size": 15,
+          "terms": [
+            "axiom",
+            "set",
+            "choice",
+            "settheory",
+            "realnumber",
+            "consistent",
+            "black",
+            "ordering",
+            "white",
+            "written"
+          ],
+          "representative_files": [
+            "math_meme_9637.jpg",
+            "math_meme_9155.jpg",
+            "math_meme_895.jpg",
+            "math_meme_8398.jpg",
+            "math_meme_7346.jpg"
+          ]
+        }
+      ],
+      "runtime_seconds": 0.65,
+      "assignments": [
+        {
+          "file": "math_meme_110.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1132.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1144.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1164.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1191.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1211.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1227.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1249.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1283.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1291.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1301.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1329.jpg",
+          "topic": -1,
+          "confidence": 0.32618472323288816
+        },
+        {
+          "file": "math_meme_1363.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1364.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1368.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1373.jpg",
+          "topic": -1,
+          "confidence": 0.21510598223272354
+        },
+        {
+          "file": "math_meme_1375.jpg",
+          "topic": -1,
+          "confidence": 0.09211036741512381
+        },
+        {
+          "file": "math_meme_1401.jpg",
+          "topic": 1,
+          "confidence": 0.26038681542917114
+        },
+        {
+          "file": "math_meme_141.jpg",
+          "topic": -1,
+          "confidence": 0.10892643980702302
+        },
+        {
+          "file": "math_meme_1452.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1487.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1524.jpg",
+          "topic": -1,
+          "confidence": 0.15394882114670622
+        },
+        {
+          "file": "math_meme_1534.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_160.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1673.jpg",
+          "topic": 0,
+          "confidence": 0.10556016154080772
+        },
+        {
+          "file": "math_meme_169.jpg",
+          "topic": 4,
+          "confidence": 0.2785456674719839
+        },
+        {
+          "file": "math_meme_17.jpg",
+          "topic": 1,
+          "confidence": 0.3086764379947948
+        },
+        {
+          "file": "math_meme_1735.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1740.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1786.jpg",
+          "topic": 8,
+          "confidence": 0.3060371788900511
+        },
+        {
+          "file": "math_meme_1834.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_186.jpg",
+          "topic": 5,
+          "confidence": 0.23706581758062126
+        },
+        {
+          "file": "math_meme_188.jpg",
+          "topic": 2,
+          "confidence": 0.5591976948811105
+        },
+        {
+          "file": "math_meme_1925.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_1932.jpg",
+          "topic": 8,
+          "confidence": 0.3611174047092432
+        },
+        {
+          "file": "math_meme_2041.jpg",
+          "topic": 2,
+          "confidence": 0.2598173275722888
+        },
+        {
+          "file": "math_meme_2084.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2093.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2156.jpg",
+          "topic": -1,
+          "confidence": 0.15776427506435214
+        },
+        {
+          "file": "math_meme_2159.jpg",
+          "topic": 1,
+          "confidence": 0.5398322675633442
+        },
+        {
+          "file": "math_meme_2163.jpg",
+          "topic": -1,
+          "confidence": 0.1263291413260477
+        },
+        {
+          "file": "math_meme_2171.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2175.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2179.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2186.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2192.jpg",
+          "topic": 1,
+          "confidence": 0.343839461068878
+        },
+        {
+          "file": "math_meme_2193.jpg",
+          "topic": -1,
+          "confidence": 0.0849189564821721
+        },
+        {
+          "file": "math_meme_2197.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2199.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2231.jpg",
+          "topic": -1,
+          "confidence": 0.1452273775506184
+        },
+        {
+          "file": "math_meme_2244.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2253.jpg",
+          "topic": -1,
+          "confidence": 0.1763353268498913
+        },
+        {
+          "file": "math_meme_2326.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_234.jpg",
+          "topic": 8,
+          "confidence": 0.22797632673041643
+        },
+        {
+          "file": "math_meme_2348.jpg",
+          "topic": -1,
+          "confidence": 0.10085359032804421
+        },
+        {
+          "file": "math_meme_2356.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2362.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2367.jpg",
+          "topic": -1,
+          "confidence": 0.12295245909032977
+        },
+        {
+          "file": "math_meme_2370.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2377.jpg",
+          "topic": 3,
+          "confidence": 0.6733090738892465
+        },
+        {
+          "file": "math_meme_2395.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2439.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2457.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2487.jpg",
+          "topic": -1,
+          "confidence": 0.11005808846874668
+        },
+        {
+          "file": "math_meme_2537.jpg",
+          "topic": 3,
+          "confidence": 0.23023998651906166
+        },
+        {
+          "file": "math_meme_2556.jpg",
+          "topic": -1,
+          "confidence": 0.0752946718062171
+        },
+        {
+          "file": "math_meme_2611.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2616.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2637.jpg",
+          "topic": -1,
+          "confidence": 0.07942136517150628
+        },
+        {
+          "file": "math_meme_2671.jpg",
+          "topic": -1,
+          "confidence": 0.09861894428217917
+        },
+        {
+          "file": "math_meme_2678.jpg",
+          "topic": -1,
+          "confidence": 0.1526596271230696
+        },
+        {
+          "file": "math_meme_2704.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2715.jpg",
+          "topic": 0,
+          "confidence": 0.23276362673127868
+        },
+        {
+          "file": "math_meme_2758.jpg",
+          "topic": 1,
+          "confidence": 0.2280940782150617
+        },
+        {
+          "file": "math_meme_2770.jpg",
+          "topic": -1,
+          "confidence": 0.10135202940709379
+        },
+        {
+          "file": "math_meme_2792.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2797.jpg",
+          "topic": -1,
+          "confidence": 0.16457619418635833
+        },
+        {
+          "file": "math_meme_2798.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_288.jpg",
+          "topic": -1,
+          "confidence": 0.08906855323041389
+        },
+        {
+          "file": "math_meme_2909.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2913.jpg",
+          "topic": 1,
+          "confidence": 0.4175652592015911
+        },
+        {
+          "file": "math_meme_2924.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2946.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2962.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_2968.jpg",
+          "topic": -1,
+          "confidence": 0.1874177204023359
+        },
+        {
+          "file": "math_meme_2996.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3010.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3022.jpg",
+          "topic": -1,
+          "confidence": 0.11830012317203503
+        },
+        {
+          "file": "math_meme_3034.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3042.jpg",
+          "topic": 6,
+          "confidence": 0.2327079349762185
+        },
+        {
+          "file": "math_meme_3061.jpg",
+          "topic": -1,
+          "confidence": 0.10540754482862087
+        },
+        {
+          "file": "math_meme_3104.jpg",
+          "topic": 2,
+          "confidence": 0.24121178917083008
+        },
+        {
+          "file": "math_meme_3128.jpg",
+          "topic": -1,
+          "confidence": 0.06183202238851738
+        },
+        {
+          "file": "math_meme_3134.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3186.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3193.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3238.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3250.jpg",
+          "topic": 4,
+          "confidence": 0.3809116595916763
+        },
+        {
+          "file": "math_meme_3325.jpg",
+          "topic": -1,
+          "confidence": 0.1174333169301733
+        },
+        {
+          "file": "math_meme_3377.jpg",
+          "topic": -1,
+          "confidence": 0.24538853664421229
+        },
+        {
+          "file": "math_meme_3393.jpg",
+          "topic": 2,
+          "confidence": 0.2590045807702424
+        },
+        {
+          "file": "math_meme_3448.jpg",
+          "topic": -1,
+          "confidence": 0.1509221792753517
+        },
+        {
+          "file": "math_meme_3475.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3585.jpg",
+          "topic": 1,
+          "confidence": 0.3556699136671224
+        },
+        {
+          "file": "math_meme_363.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3640.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3683.jpg",
+          "topic": 3,
+          "confidence": 0.2427991802418534
+        },
+        {
+          "file": "math_meme_3692.jpg",
+          "topic": -1,
+          "confidence": 0.12403708940982637
+        },
+        {
+          "file": "math_meme_3739.jpg",
+          "topic": 7,
+          "confidence": 0.228753215304239
+        },
+        {
+          "file": "math_meme_3794.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3796.jpg",
+          "topic": -1,
+          "confidence": 0.1628413230884148
+        },
+        {
+          "file": "math_meme_380.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3802.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3835.jpg",
+          "topic": -1,
+          "confidence": 0.1083407167008624
+        },
+        {
+          "file": "math_meme_3856.jpg",
+          "topic": -1,
+          "confidence": 0.14089251339170214
+        },
+        {
+          "file": "math_meme_3862.jpg",
+          "topic": -1,
+          "confidence": 0.09921513581850143
+        },
+        {
+          "file": "math_meme_3928.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_3956.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4002.jpg",
+          "topic": 0,
+          "confidence": 0.16411396160050482
+        },
+        {
+          "file": "math_meme_4020.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4092.jpg",
+          "topic": 6,
+          "confidence": 0.13604641258669736
+        },
+        {
+          "file": "math_meme_4105.jpg",
+          "topic": 0,
+          "confidence": 0.10718692025255847
+        },
+        {
+          "file": "math_meme_4118.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4122.jpg",
+          "topic": 0,
+          "confidence": 0.11529101147992434
+        },
+        {
+          "file": "math_meme_4131.jpg",
+          "topic": -1,
+          "confidence": 0.12544256771558449
+        },
+        {
+          "file": "math_meme_4138.jpg",
+          "topic": -1,
+          "confidence": 0.12324154939197422
+        },
+        {
+          "file": "math_meme_4153.jpg",
+          "topic": -1,
+          "confidence": 0.13324817970257996
+        },
+        {
+          "file": "math_meme_4154.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4186.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4204.jpg",
+          "topic": 0,
+          "confidence": 0.23777166785390197
+        },
+        {
+          "file": "math_meme_4209.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4219.jpg",
+          "topic": 0,
+          "confidence": 0.154835795074561
+        },
+        {
+          "file": "math_meme_4221.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4242.jpg",
+          "topic": -1,
+          "confidence": 0.1417633825799625
+        },
+        {
+          "file": "math_meme_4261.jpg",
+          "topic": -1,
+          "confidence": 0.0825855702879135
+        },
+        {
+          "file": "math_meme_4300.jpg",
+          "topic": 3,
+          "confidence": 0.19069080785210413
+        },
+        {
+          "file": "math_meme_4307.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4315.jpg",
+          "topic": 1,
+          "confidence": 0.47101602977385454
+        },
+        {
+          "file": "math_meme_4364.jpg",
+          "topic": 0,
+          "confidence": 0.12637956839607808
+        },
+        {
+          "file": "math_meme_4366.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4442.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4445.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4477.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4497.jpg",
+          "topic": 6,
+          "confidence": 0.14104598932059043
+        },
+        {
+          "file": "math_meme_4503.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4521.jpg",
+          "topic": 7,
+          "confidence": 0.20913277036837682
+        },
+        {
+          "file": "math_meme_4531.jpg",
+          "topic": -1,
+          "confidence": 0.14551278020362346
+        },
+        {
+          "file": "math_meme_4539.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4587.jpg",
+          "topic": -1,
+          "confidence": 0.18310471375768916
+        },
+        {
+          "file": "math_meme_4593.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4598.jpg",
+          "topic": 5,
+          "confidence": 0.3993618164429414
+        },
+        {
+          "file": "math_meme_4605.jpg",
+          "topic": -1,
+          "confidence": 0.09736055303592907
+        },
+        {
+          "file": "math_meme_4661.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4669.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4672.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4675.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4710.jpg",
+          "topic": 3,
+          "confidence": 0.14050882615822063
+        },
+        {
+          "file": "math_meme_4717.jpg",
+          "topic": -1,
+          "confidence": 0.13647456749008738
+        },
+        {
+          "file": "math_meme_4721.jpg",
+          "topic": 3,
+          "confidence": 0.16780767497233073
+        },
+        {
+          "file": "math_meme_4760.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4774.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4790.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4817.jpg",
+          "topic": -1,
+          "confidence": 0.12407111173899671
+        },
+        {
+          "file": "math_meme_4824.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4840.jpg",
+          "topic": -1,
+          "confidence": 0.0927634412413166
+        },
+        {
+          "file": "math_meme_4855.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4895.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4898.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_492.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_4928.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5017.jpg",
+          "topic": -1,
+          "confidence": 0.10295762341986409
+        },
+        {
+          "file": "math_meme_5050.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5069.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5104.jpg",
+          "topic": -1,
+          "confidence": 0.09317819516692943
+        },
+        {
+          "file": "math_meme_5145.jpg",
+          "topic": -1,
+          "confidence": 0.09602525559760763
+        },
+        {
+          "file": "math_meme_5197.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5200.jpg",
+          "topic": -1,
+          "confidence": 0.15233146008161294
+        },
+        {
+          "file": "math_meme_5242.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5263.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5318.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5320.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5349.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_538.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5381.jpg",
+          "topic": 10,
+          "confidence": 0.3616292021713628
+        },
+        {
+          "file": "math_meme_5398.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5410.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_544.jpg",
+          "topic": 0,
+          "confidence": 0.48425142263670024
+        },
+        {
+          "file": "math_meme_5465.jpg",
+          "topic": -1,
+          "confidence": 0.09567910196984789
+        },
+        {
+          "file": "math_meme_5483.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5499.jpg",
+          "topic": -1,
+          "confidence": 0.21308008694064895
+        },
+        {
+          "file": "math_meme_5515.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_555.jpg",
+          "topic": 0,
+          "confidence": 0.11386291174672715
+        },
+        {
+          "file": "math_meme_5578.jpg",
+          "topic": -1,
+          "confidence": 0.14036300378557445
+        },
+        {
+          "file": "math_meme_5604.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5633.jpg",
+          "topic": -1,
+          "confidence": 0.12512100420669386
+        },
+        {
+          "file": "math_meme_5688.jpg",
+          "topic": -1,
+          "confidence": 0.09281456811655665
+        },
+        {
+          "file": "math_meme_5703.jpg",
+          "topic": -1,
+          "confidence": 0.14826794994262413
+        },
+        {
+          "file": "math_meme_5753.jpg",
+          "topic": -1,
+          "confidence": 0.0927117652143781
+        },
+        {
+          "file": "math_meme_577.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5778.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5815.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5829.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5836.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_5864.jpg",
+          "topic": 2,
+          "confidence": 0.36275168940164326
+        },
+        {
+          "file": "math_meme_5868.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_591.jpg",
+          "topic": -1,
+          "confidence": 0.11160050947830405
+        },
+        {
+          "file": "math_meme_5959.jpg",
+          "topic": -1,
+          "confidence": 0.10126726386943674
+        },
+        {
+          "file": "math_meme_5963.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6005.jpg",
+          "topic": 4,
+          "confidence": 0.29345141001422664
+        },
+        {
+          "file": "math_meme_6019.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6033.jpg",
+          "topic": -1,
+          "confidence": 0.08357119724163416
+        },
+        {
+          "file": "math_meme_6064.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6068.jpg",
+          "topic": -1,
+          "confidence": 0.16007909976271056
+        },
+        {
+          "file": "math_meme_6085.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6155.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6172.jpg",
+          "topic": -1,
+          "confidence": 0.09322479917650378
+        },
+        {
+          "file": "math_meme_6179.jpg",
+          "topic": -1,
+          "confidence": 0.07019459065476603
+        },
+        {
+          "file": "math_meme_6182.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6190.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6194.jpg",
+          "topic": -1,
+          "confidence": 0.1852545388857433
+        },
+        {
+          "file": "math_meme_6217.jpg",
+          "topic": -1,
+          "confidence": 0.1250028478576659
+        },
+        {
+          "file": "math_meme_6227.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6259.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6284.jpg",
+          "topic": -1,
+          "confidence": 0.5123813435018059
+        },
+        {
+          "file": "math_meme_6311.jpg",
+          "topic": 1,
+          "confidence": 0.24499992120192252
+        },
+        {
+          "file": "math_meme_6316.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6328.jpg",
+          "topic": 7,
+          "confidence": 0.2126420607671463
+        },
+        {
+          "file": "math_meme_6330.jpg",
+          "topic": -1,
+          "confidence": 0.0708992187562006
+        },
+        {
+          "file": "math_meme_6333.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6335.jpg",
+          "topic": 1,
+          "confidence": 0.23231059129677334
+        },
+        {
+          "file": "math_meme_6343.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6372.jpg",
+          "topic": -1,
+          "confidence": 0.11002395048856724
+        },
+        {
+          "file": "math_meme_6397.jpg",
+          "topic": -1,
+          "confidence": 0.14655698041976706
+        },
+        {
+          "file": "math_meme_6411.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6434.jpg",
+          "topic": 1,
+          "confidence": 0.36436598700272693
+        },
+        {
+          "file": "math_meme_6435.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_646.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6490.jpg",
+          "topic": -1,
+          "confidence": 0.11685493568466472
+        },
+        {
+          "file": "math_meme_6493.jpg",
+          "topic": -1,
+          "confidence": 0.15441443954145986
+        },
+        {
+          "file": "math_meme_6514.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6522.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6523.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_655.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6584.jpg",
+          "topic": -1,
+          "confidence": 0.17090128553862843
+        },
+        {
+          "file": "math_meme_660.jpg",
+          "topic": 5,
+          "confidence": 0.18899870687347106
+        },
+        {
+          "file": "math_meme_6611.jpg",
+          "topic": 3,
+          "confidence": 0.37234891684899163
+        },
+        {
+          "file": "math_meme_6613.jpg",
+          "topic": 2,
+          "confidence": 0.31416395914609424
+        },
+        {
+          "file": "math_meme_6621.jpg",
+          "topic": -1,
+          "confidence": 0.13029615357104735
+        },
+        {
+          "file": "math_meme_6627.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6640.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6642.jpg",
+          "topic": 1,
+          "confidence": 0.2353212624894155
+        },
+        {
+          "file": "math_meme_6651.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_667.jpg",
+          "topic": -1,
+          "confidence": 0.12494450359167047
+        },
+        {
+          "file": "math_meme_6676.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_669.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6726.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6752.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6805.jpg",
+          "topic": 0,
+          "confidence": 0.1180976271850559
+        },
+        {
+          "file": "math_meme_6831.jpg",
+          "topic": 1,
+          "confidence": 0.2523978978334494
+        },
+        {
+          "file": "math_meme_6865.jpg",
+          "topic": -1,
+          "confidence": 0.19360392756330527
+        },
+        {
+          "file": "math_meme_6868.jpg",
+          "topic": 0,
+          "confidence": 0.1369663831187881
+        },
+        {
+          "file": "math_meme_6870.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6875.jpg",
+          "topic": 0,
+          "confidence": 0.1362746039544986
+        },
+        {
+          "file": "math_meme_689.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6909.jpg",
+          "topic": -1,
+          "confidence": 0.13859231005076778
+        },
+        {
+          "file": "math_meme_6958.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_6989.jpg",
+          "topic": 7,
+          "confidence": 0.38716363329076936
+        },
+        {
+          "file": "math_meme_7009.jpg",
+          "topic": 0,
+          "confidence": 0.21943250312867085
+        },
+        {
+          "file": "math_meme_7010.jpg",
+          "topic": 0,
+          "confidence": 0.08291653529228273
+        },
+        {
+          "file": "math_meme_7126.jpg",
+          "topic": -1,
+          "confidence": 0.06966673692456872
+        },
+        {
+          "file": "math_meme_7138.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7154.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7177.jpg",
+          "topic": 0,
+          "confidence": 0.47001447457458523
+        },
+        {
+          "file": "math_meme_7181.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7232.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7234.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7248.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7251.jpg",
+          "topic": -1,
+          "confidence": 0.10304781090683302
+        },
+        {
+          "file": "math_meme_7312.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7315.jpg",
+          "topic": 1,
+          "confidence": 0.15081262415833713
+        },
+        {
+          "file": "math_meme_7324.jpg",
+          "topic": 0,
+          "confidence": 0.12022346306572351
+        },
+        {
+          "file": "math_meme_7337.jpg",
+          "topic": 7,
+          "confidence": 0.3533631100893484
+        },
+        {
+          "file": "math_meme_7346.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7351.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7366.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7375.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_742.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7425.jpg",
+          "topic": 1,
+          "confidence": 0.2152471150910864
+        },
+        {
+          "file": "math_meme_7439.jpg",
+          "topic": -1,
+          "confidence": 0.06951316645596899
+        },
+        {
+          "file": "math_meme_7475.jpg",
+          "topic": 8,
+          "confidence": 0.5534245756585715
+        },
+        {
+          "file": "math_meme_7478.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7509.jpg",
+          "topic": -1,
+          "confidence": 0.13525514757384693
+        },
+        {
+          "file": "math_meme_7529.jpg",
+          "topic": -1,
+          "confidence": 0.3277300259317643
+        },
+        {
+          "file": "math_meme_7540.jpg",
+          "topic": -1,
+          "confidence": 0.12704123412404783
+        },
+        {
+          "file": "math_meme_7545.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7570.jpg",
+          "topic": -1,
+          "confidence": 0.1933227736702462
+        },
+        {
+          "file": "math_meme_7580.jpg",
+          "topic": -1,
+          "confidence": 0.23737018126400766
+        },
+        {
+          "file": "math_meme_7615.jpg",
+          "topic": -1,
+          "confidence": 0.06386570922969505
+        },
+        {
+          "file": "math_meme_7620.jpg",
+          "topic": 2,
+          "confidence": 0.2919886069245294
+        },
+        {
+          "file": "math_meme_7621.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7685.jpg",
+          "topic": 3,
+          "confidence": 0.30880354418077105
+        },
+        {
+          "file": "math_meme_7686.jpg",
+          "topic": 3,
+          "confidence": 0.16323501237734872
+        },
+        {
+          "file": "math_meme_7744.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_7837.jpg",
+          "topic": -1,
+          "confidence": 0.10782573796452836
+        },
+        {
+          "file": "math_meme_7846.jpg",
+          "topic": 0,
+          "confidence": 0.10016382385726431
+        },
+        {
+          "file": "math_meme_7928.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8051.jpg",
+          "topic": -1,
+          "confidence": 0.15129931924971002
+        },
+        {
+          "file": "math_meme_8093.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_811.jpg",
+          "topic": -1,
+          "confidence": 0.1384615362987306
+        },
+        {
+          "file": "math_meme_8135.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8140.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8157.jpg",
+          "topic": -1,
+          "confidence": 0.12083945109952192
+        },
+        {
+          "file": "math_meme_8171.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_820.jpg",
+          "topic": 0,
+          "confidence": 0.1711148125481636
+        },
+        {
+          "file": "math_meme_8215.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8223.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8233.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8285.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_833.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8339.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8346.jpg",
+          "topic": 4,
+          "confidence": 0.356033233263117
+        },
+        {
+          "file": "math_meme_8357.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8366.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8372.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8398.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8401.jpg",
+          "topic": -1,
+          "confidence": 0.1636064353642443
+        },
+        {
+          "file": "math_meme_841.jpg",
+          "topic": 4,
+          "confidence": 0.13221266043114713
+        },
+        {
+          "file": "math_meme_8439.jpg",
+          "topic": 0,
+          "confidence": 0.08260091773142253
+        },
+        {
+          "file": "math_meme_8456.jpg",
+          "topic": -1,
+          "confidence": 0.08979479436402578
+        },
+        {
+          "file": "math_meme_8490.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8584.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8613.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8640.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8657.jpg",
+          "topic": -1,
+          "confidence": 0.0808849019362983
+        },
+        {
+          "file": "math_meme_8730.jpg",
+          "topic": -1,
+          "confidence": 0.15105354132600304
+        },
+        {
+          "file": "math_meme_8731.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8773.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8813.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8828.jpg",
+          "topic": 4,
+          "confidence": 0.2463038880369179
+        },
+        {
+          "file": "math_meme_8850.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8888.jpg",
+          "topic": 7,
+          "confidence": 0.20614984517229856
+        },
+        {
+          "file": "math_meme_8891.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8918.jpg",
+          "topic": 8,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8931.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8938.jpg",
+          "topic": -1,
+          "confidence": 0.1603894690029968
+        },
+        {
+          "file": "math_meme_895.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_8960.jpg",
+          "topic": -1,
+          "confidence": 0.078585277937624
+        },
+        {
+          "file": "math_meme_8967.jpg",
+          "topic": -1,
+          "confidence": 0.10117744531444203
+        },
+        {
+          "file": "math_meme_8980.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9030.jpg",
+          "topic": 0,
+          "confidence": 0.566430048588866
+        },
+        {
+          "file": "math_meme_9037.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9048.jpg",
+          "topic": 6,
+          "confidence": 0.1764460022651602
+        },
+        {
+          "file": "math_meme_9071.jpg",
+          "topic": 1,
+          "confidence": 0.19709757833965583
+        },
+        {
+          "file": "math_meme_9110.jpg",
+          "topic": 2,
+          "confidence": 0.37137574904240267
+        },
+        {
+          "file": "math_meme_9123.jpg",
+          "topic": 3,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9134.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9135.jpg",
+          "topic": 9,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9136.jpg",
+          "topic": 0,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9142.jpg",
+          "topic": -1,
+          "confidence": 0.1133780531971699
+        },
+        {
+          "file": "math_meme_9153.jpg",
+          "topic": 0,
+          "confidence": 0.15072844237336191
+        },
+        {
+          "file": "math_meme_9155.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9169.jpg",
+          "topic": 4,
+          "confidence": 0.797550123850883
+        },
+        {
+          "file": "math_meme_9170.jpg",
+          "topic": 7,
+          "confidence": 0.30010403405894587
+        },
+        {
+          "file": "math_meme_9171.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9262.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9266.jpg",
+          "topic": 1,
+          "confidence": 0.25560381802894344
+        },
+        {
+          "file": "math_meme_9273.jpg",
+          "topic": 0,
+          "confidence": 0.11248552356697826
+        },
+        {
+          "file": "math_meme_9288.jpg",
+          "topic": 1,
+          "confidence": 0.3216035052057161
+        },
+        {
+          "file": "math_meme_9295.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9298.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_930.jpg",
+          "topic": -1,
+          "confidence": 0.42049178203106735
+        },
+        {
+          "file": "math_meme_933.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9330.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9340.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9371.jpg",
+          "topic": -1,
+          "confidence": 0.1513415153702726
+        },
+        {
+          "file": "math_meme_9396.jpg",
+          "topic": 8,
+          "confidence": 0.24071239095883204
+        },
+        {
+          "file": "math_meme_9432.jpg",
+          "topic": -1,
+          "confidence": 0.1259343770008729
+        },
+        {
+          "file": "math_meme_944.jpg",
+          "topic": 7,
+          "confidence": 0.3031188103104353
+        },
+        {
+          "file": "math_meme_9466.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9497.jpg",
+          "topic": 1,
+          "confidence": 0.24389057683737372
+        },
+        {
+          "file": "math_meme_9498.jpg",
+          "topic": 0,
+          "confidence": 0.11694089649527707
+        },
+        {
+          "file": "math_meme_9502.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9509.jpg",
+          "topic": 3,
+          "confidence": 0.21318740318281226
+        },
+        {
+          "file": "math_meme_9528.jpg",
+          "topic": 6,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9532.jpg",
+          "topic": -1,
+          "confidence": 0.16246755373312805
+        },
+        {
+          "file": "math_meme_9553.jpg",
+          "topic": 0,
+          "confidence": 0.2377783000673072
+        },
+        {
+          "file": "math_meme_9556.jpg",
+          "topic": 0,
+          "confidence": 0.11652309090288092
+        },
+        {
+          "file": "math_meme_9557.jpg",
+          "topic": 4,
+          "confidence": 0.15648874178129724
+        },
+        {
+          "file": "math_meme_9572.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9585.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9588.jpg",
+          "topic": 1,
+          "confidence": 0.22422966662089128
+        },
+        {
+          "file": "math_meme_9615.jpg",
+          "topic": 1,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9623.jpg",
+          "topic": -1,
+          "confidence": 0.11062294606334132
+        },
+        {
+          "file": "math_meme_9626.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9637.jpg",
+          "topic": 11,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9649.jpg",
+          "topic": 10,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9683.jpg",
+          "topic": 3,
+          "confidence": 0.38139578726645756
+        },
+        {
+          "file": "math_meme_9686.jpg",
+          "topic": -1,
+          "confidence": 0.24767200381266224
+        },
+        {
+          "file": "math_meme_9701.jpg",
+          "topic": 7,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9746.jpg",
+          "topic": -1,
+          "confidence": 0.2709669886010589
+        },
+        {
+          "file": "math_meme_9763.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9771.jpg",
+          "topic": 0,
+          "confidence": 0.25620070891354396
+        },
+        {
+          "file": "math_meme_9783.jpg",
+          "topic": 0,
+          "confidence": 0.11100633695233537
+        },
+        {
+          "file": "math_meme_9790.jpg",
+          "topic": 5,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9843.jpg",
+          "topic": 4,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9874.jpg",
+          "topic": -1,
+          "confidence": 0.12012165957532667
+        },
+        {
+          "file": "math_meme_9896.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9899.jpg",
+          "topic": 2,
+          "confidence": 1.0
+        },
+        {
+          "file": "math_meme_9933.jpg",
+          "topic": -1,
+          "confidence": 0.15591949500965657
+        },
+        {
+          "file": "math_meme_9960.jpg",
+          "topic": -1,
+          "confidence": 0.17741144701696762
+        }
+      ]
+    },
+    {
+      "min_cluster_size": 25,
+      "min_samples": 3,
+      "seed": 42,
+      "n_topics": 7,
+      "outliers": 136,
+      "outlier_rate": 0.33170731707317075,
+      "topic_sizes": [
+        50,
+        47,
+        44,
+        40,
+        39,
+        28,
+        26
+      ],
+      "topics": [
+        {
+          "id": 0,
+          "size": 50,
+          "terms": [
+            "proof",
+            "flt",
+            "set",
+            "axiom",
+            "proof proof",
+            "exercise",
+            "theorem",
+            "subset",
+            "left",
+            "choice"
+          ],
+          "representative_files": [
+            "math_meme_9899.jpg",
+            "math_meme_6085.jpg",
+            "math_meme_5050.jpg",
+            "math_meme_9896.jpg",
+            "math_meme_4790.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 47,
+          "terms": [
+            "number",
+            "digit",
+            "sum",
+            "mod",
+            "integer",
+            "prime",
+            "solution",
+            "false",
+            "true",
+            "theorem"
+          ],
+          "representative_files": [
+            "math_meme_9790.jpg",
+            "math_meme_3794.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_5815.jpg",
+            "math_meme_5349.jpg"
+          ]
+        },
+        {
+          "id": 2,
+          "size": 44,
+          "terms": [
+            "topology",
+            "set",
+            "open",
+            "metric",
+            "closed",
+            "fuck",
+            "spaces",
+            "lebesgue",
+            "continuity",
+            "space"
+          ],
+          "representative_files": [
+            "math_meme_1534.jpg",
+            "math_meme_2395.jpg",
+            "math_meme_2996.jpg",
+            "math_meme_4366.jpg",
+            "math_meme_4824.jpg"
+          ]
+        },
+        {
+          "id": 3,
+          "size": 40,
+          "terms": [
+            "group",
+            "ring",
+            "category",
+            "subgroup",
+            "field",
+            "functor",
+            "commutative",
+            "inverse",
+            "given",
+            "algebra"
+          ],
+          "representative_files": [
+            "math_meme_9615.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_9588.jpg",
+            "math_meme_6335.jpg",
+            "math_meme_6311.jpg"
+          ]
+        },
+        {
+          "id": 4,
+          "size": 39,
+          "terms": [
+            "space",
+            "geometry",
+            "dimensional",
+            "def",
+            "human",
+            "structure",
+            "fucking",
+            "type",
+            "real",
+            "uncle"
+          ],
+          "representative_files": [
+            "math_meme_9701.jpg",
+            "math_meme_4539.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_6259.jpg",
+            "math_meme_6182.jpg"
+          ]
+        },
+        {
+          "id": 5,
+          "size": 28,
+          "terms": [
+            "theorem",
+            "graph",
+            "wolfram",
+            "problems",
+            "algorithm",
+            "result",
+            "state",
+            "certain",
+            "fourier",
+            "problem"
+          ],
+          "representative_files": [
+            "math_meme_9683.jpg",
+            "math_meme_4721.jpg",
+            "math_meme_1283.jpg",
+            "math_meme_160.jpg",
+            "math_meme_2356.jpg"
+          ]
+        },
+        {
+          "id": 6,
+          "size": 26,
+          "terms": [
+            "integral",
+            "function",
+            "integrate",
+            "rule",
+            "cos",
+            "derivative",
+            "analysis",
+            "formula",
+            "parts",
+            "differential"
+          ],
+          "representative_files": [
+            "math_meme_9843.jpg",
+            "math_meme_6005.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_1487.jpg",
+            "math_meme_169.jpg"
+          ]
+        }
+      ],
+      "runtime_seconds": 0.65,
+      "assignments": null
+    },
+    {
+      "min_cluster_size": 40,
+      "min_samples": 3,
+      "seed": 42,
+      "n_topics": 2,
+      "outliers": 110,
+      "outlier_rate": 0.2682926829268293,
+      "topic_sizes": [
+        196,
+        104
+      ],
+      "topics": [
+        {
+          "id": 0,
+          "size": 196,
+          "terms": [
+            "set",
+            "number",
+            "group",
+            "space",
+            "topology",
+            "digit",
+            "true",
+            "integer",
+            "ring",
+            "theorem"
+          ],
+          "representative_files": [
+            "math_meme_6190.jpg",
+            "math_meme_5815.jpg",
+            "math_meme_544.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_5320.jpg"
+          ]
+        },
+        {
+          "id": 1,
+          "size": 104,
+          "terms": [
+            "proof",
+            "function",
+            "zeta",
+            "theorem",
+            "set",
+            "true",
+            "flt",
+            "proof proof",
+            "riemann",
+            "axiom"
+          ],
+          "representative_files": [
+            "math_meme_5050.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_4445.jpg",
+            "math_meme_4593.jpg",
+            "math_meme_7620.jpg"
+          ]
+        }
+      ],
+      "runtime_seconds": 0.64,
+      "assignments": null
+    }
+  ]
+}

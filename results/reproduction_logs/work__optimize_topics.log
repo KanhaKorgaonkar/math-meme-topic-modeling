@@ -1,0 +1,94 @@
+DONE 3 0 1 339
+DONE 3 0 1.7 339
+DONE 3 0.15 1 339
+DONE 3 0.15 1.7 339
+DONE 3 0.3 1 339
+DONE 3 0.3 1.7 339
+DONE 5 0 1 281
+DONE 5 0 1.7 281
+DONE 5 0.15 1 281
+DONE 5 0.15 1.7 281
+<python-environment>/lib/python3.13/site-packages/sklearn/decomposition/_nmf.py:1728: ConvergenceWarning: Maximum number of iterations 500 reached. Increase it to improve convergence.
+  warnings.warn(
+DONE 5 0.3 1 281
+DONE 5 0.3 1.7 281
+BEST 5 0.3 1 6 281 -0.042 4
+  55 0.416 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_3104.jpg']
+  32 0.148 math_trigonometry,math_trigonometry math_trigonometry,solve,math_integration,prove ['math_meme_1328.jpg', 'math_meme_2878.jpg']
+  41 0.039 theory,set,set theory,set_theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  34 -0.516 mathematicians,mathematicians mathematicians,course,need,order ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  101 -0.399 proof,theorem,does,number,mean ['math_meme_1740.jpg', 'math_meme_2637.jpg']
+  18 0.058 home,mom,high school,high,school ['math_meme_1985.jpg', 'math_meme_1639.jpg']
+BEST 3 0.3 1 3 339 0.099 3
+  242 0.105 numbers,natural_number,function,proof,real ['math_meme_1291.jpg', 'math_meme_3024.jpg']
+  46 0.144 math_trigonometry,math_trigonometry math_trigonometry,theorem,prove,math_integration ['math_meme_2878.jpg', 'math_meme_2602.jpg']
+  51 0.049 theory,set,set theory,set_theory,math_summation ['math_meme_285.jpg', 'math_meme_2158.jpg']
+BEST 3 0.3 1 4 339 0.025 3
+  217 0.148 numbers,natural_number,function,proof,real ['math_meme_1291.jpg', 'math_meme_3024.jpg']
+  46 0.144 math_trigonometry,math_trigonometry math_trigonometry,theorem,prove,math_integration ['math_meme_2602.jpg', 'math_meme_2878.jpg']
+  58 0.049 theory,set,set_theory,set theory,math_summation ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  18 -0.241 exists,convergence,son,bitch,son bitch ['math_meme_2157.jpg', 'math_meme_310.jpg']
+BEST 3 0.3 1 6 339 -0.022 3
+  59 0.429 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_186.jpg']
+  25 0.073 math_trigonometry,math_trigonometry math_trigonometry,math_integration,solve,prove ['math_meme_2878.jpg', 'math_meme_2602.jpg']
+  42 0.049 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  16 -0.241 exists,convergence,son,bitch,son bitch ['math_meme_310.jpg', 'math_meme_2157.jpg']
+  150 -0.194 proof,theorem,function,open,number ['math_meme_1740.jpg', 'math_meme_2616.jpg']
+  47 -0.249 mathematicians,mathematicians mathematicians,course,need,prove ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+BEST 5 0.3 1 5 281 -0.024 3
+  47 0.416 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_186.jpg']
+  31 0.148 math_trigonometry,math_trigonometry math_trigonometry,solve,prove,theorem ['math_meme_1328.jpg', 'math_meme_2878.jpg']
+  36 0.039 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  30 -0.516 mathematicians,mathematicians mathematicians,course,need,order ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  137 -0.206 proof,number,theorem,does,function ['math_meme_1740.jpg', 'math_meme_2637.jpg']
+BEST 5 0 1 5 281 -0.037 3
+  97 0.287 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_3104.jpg']
+  53 -0.34 theorem,prove,proof,mean,states ['math_meme_1343.jpg', 'math_meme_1328.jpg']
+  36 0.187 theory,set,set_theory,set theory,forcing ['math_meme_2158.jpg', 'math_meme_285.jpg']
+  55 -0.421 mathematicians,mathematicians mathematicians,solve,course,need ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  40 0.104 home,mom,let,algebra,high ['math_meme_1639.jpg', 'math_meme_1985.jpg']
+BEST 5 0.3 1 4 281 -0.037 3
+  100 0.313 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_3104.jpg']
+  90 0.016 theorem,math_trigonometry,math_trigonometry math_trigonometry,proof,prove ['math_meme_1328.jpg', 'math_meme_2878.jpg']
+  49 0.039 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  42 -0.516 mathematicians,mathematicians mathematicians,course,need,order ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+BEST 5 0.15 1 5 281 -0.046 3
+  32 0.187 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  73 -0.237 theorem,proof,prove,mean,let ['math_meme_1328.jpg', 'math_meme_2644.jpg']
+  106 0.28 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_3104.jpg']
+  42 -0.516 mathematicians,mathematicians mathematicians,course,need,order ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  28 0.058 home,mom,let,high,high school ['math_meme_1985.jpg', 'math_meme_1639.jpg']
+BEST 5 0.3 1 8 281 -0.051 3
+  36 0.416 numbers,natural_number,natural numbers,natural_number natural_number,natural ['math_meme_3024.jpg', 'math_meme_3104.jpg']
+  26 -0.009 math_trigonometry,math_trigonometry math_trigonometry,solve,math_integration,prove ['math_meme_2878.jpg', 'math_meme_2498.jpg']
+  23 0.039 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  25 -0.516 mathematicians,mathematicians mathematicians,course,need,order ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  42 -0.285 proof,theorem,mean,does,states ['math_meme_1740.jpg', 'math_meme_2644.jpg']
+  9 0.074 home,mom,school,high,high school ['math_meme_1985.jpg', 'math_meme_1639.jpg']
+  99 -0.066 number,function,set,field,point ['math_meme_2758.jpg', 'math_meme_141.jpg']
+  21 -0.057 series,terms,power,math_summation,sum ['math_meme_1010.jpg', 'math_meme_1375.jpg']
+BEST 3 0.3 1 8 339 -0.07 3
+  54 0.429 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_186.jpg']
+  22 -0.016 math_trigonometry,math_trigonometry math_trigonometry,math_integration,solve,prove ['math_meme_2878.jpg', 'math_meme_2602.jpg']
+  41 0.049 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  12 -0.233 exists,convergence,son,son bitch,bitch ['math_meme_310.jpg', 'math_meme_2157.jpg']
+  65 -0.35 theorem,proof,mean,does,states ['math_meme_1740.jpg', 'math_meme_2644.jpg']
+  43 -0.249 mathematicians,mathematicians mathematicians,course,need,prove ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  81 -0.269 function,continuous,open,point,continuous function ['math_meme_2457.jpg', 'math_meme_2192.jpg']
+  21 0.079 home,mom,school,high,high school ['math_meme_1985.jpg', 'math_meme_1639.jpg']
+BEST 3 0.15 1 8 339 -0.085 3
+  56 0.347 numbers,natural_number,natural,natural numbers,natural_number natural_number ['math_meme_3024.jpg', 'math_meme_186.jpg']
+  58 -0.331 theorem,proof,prove,mean,states ['math_meme_2644.jpg', 'math_meme_1740.jpg']
+  40 0.199 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  13 -0.233 exists,convergence,son,bitch,son bitch ['math_meme_310.jpg', 'math_meme_2157.jpg']
+  43 -0.516 mathematicians,mathematicians mathematicians,course,need,pure ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  83 -0.218 function,continuous,point,open,continuous function ['math_meme_2457.jpg', 'math_meme_2192.jpg']
+  25 -0.007 math_trigonometry,math_trigonometry math_trigonometry,solve,math_integration,ask ['math_meme_2878.jpg', 'math_meme_2602.jpg']
+  21 0.079 home,mom,school,high school,high ['math_meme_1985.jpg', 'math_meme_1639.jpg']
+BEST 5 0.15 1 6 281 -0.092 3
+  31 0.085 theory,set,set_theory,set theory,forcing ['math_meme_285.jpg', 'math_meme_2158.jpg']
+  46 -0.368 theorem,prove,mean,let,math_trigonometry ['math_meme_1328.jpg', 'math_meme_1343.jpg']
+  54 0.382 numbers,natural_number,natural,natural_number natural_number,natural numbers ['math_meme_3024.jpg', 'math_meme_186.jpg']
+  34 -0.516 mathematicians,mathematicians mathematicians,course,order,need ['math_meme_2079.jpg', 'math_meme_1458.jpg']
+  102 -0.194 proof,number,function,does,real ['math_meme_2637.jpg', 'math_meme_3022.jpg']
+  14 0.058 home,mom,high school,high,school ['math_meme_1985.jpg', 'math_meme_1639.jpg']

@@ -1,0 +1,3543 @@
+[
+  {
+    "model": "kmeans",
+    "k": 5,
+    "seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "seconds": 0.06,
+    "silhouette": 0.02461028929140341,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 180,
+        "terms": [
+          "var_a",
+          "sym_minus",
+          "var_s",
+          "num_1",
+          "num_3",
+          "sym_divide",
+          "num_0",
+          "mathematicians",
+          "num_8",
+          "sym_lparen"
+        ],
+        "files": [
+          "math_meme_3192.jpg",
+          "math_meme_2677.jpg",
+          "math_meme_2946.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 57,
+        "terms": [
+          "var_x",
+          "sym_lparen",
+          "sym_rparen",
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_power",
+          "sym_minus",
+          "num_2",
+          "sym_eq",
+          "num_0"
+        ],
+        "files": [
+          "math_meme_2889.jpg",
+          "math_meme_1983.jpg",
+          "math_meme_3154.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 65,
+        "terms": [
+          "matrix",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_textcircled",
+          "cmd_end",
+          "cmd_begin",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "num_3"
+        ],
+        "files": [
+          "math_meme_2501.jpg",
+          "math_meme_2047.jpg",
+          "math_meme_1447.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 69,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "cmd_frac",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "num_0",
+          "num_3",
+          "sym_power",
+          "cmd_sqrt"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1463.jpg",
+          "math_meme_1076.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 79,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_n",
+          "var_a",
+          "var_i",
+          "var_e",
+          "var_o",
+          "var_s",
+          "var_b",
+          "sym_subscript"
+        ],
+        "files": [
+          "math_meme_1927.jpg",
+          "math_meme_1280.jpg",
+          "math_meme_1382.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "lda",
+    "k": 5,
+    "seed": 42,
+    "seconds": 0.65,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 106,
+        "terms": [
+          "sym_minus",
+          "num_1",
+          "num_0",
+          "num_2",
+          "num_3",
+          "num_5",
+          "var_a",
+          "sym_eq",
+          "var_s",
+          "var_x"
+        ],
+        "files": [
+          "math_meme_2856.jpg",
+          "math_meme_2377.jpg",
+          "math_meme_3192.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 47,
+        "terms": [
+          "var_a",
+          "var_i",
+          "sym_times",
+          "time",
+          "mathematicians",
+          "com",
+          "set",
+          "every",
+          "numbers",
+          "exists"
+        ],
+        "files": [
+          "math_meme_1301.jpg",
+          "math_meme_3204.jpg",
+          "math_meme_2253.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 231,
+        "terms": [
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_subscript",
+          "num_2",
+          "sym_power",
+          "num_1",
+          "sym_rparen",
+          "sym_lparen",
+          "sym_eq",
+          "matrix"
+        ],
+        "files": [
+          "math_meme_2678.jpg",
+          "math_meme_2424.jpg",
+          "math_meme_1181.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 12,
+        "terms": [
+          "cmd_pi",
+          "cmd_approx",
+          "cmd_cos",
+          "cmd_theta",
+          "sym_eq",
+          "var_e",
+          "var_t",
+          "category",
+          "sym_minus",
+          "uses"
+        ],
+        "files": [
+          "math_meme_1291.jpg",
+          "math_meme_1377.jpg",
+          "math_meme_3100.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 54,
+        "terms": [
+          "cmd_cdot",
+          "sym_lparen",
+          "sym_rparen",
+          "var_a",
+          "num_1",
+          "sym_minus",
+          "sym_eq",
+          "cmd_circ",
+          "var_b",
+          "var_n"
+        ],
+        "files": [
+          "math_meme_2420.jpg",
+          "math_meme_1249.jpg",
+          "math_meme_2911.jpg"
+        ]
+      }
+    ],
+    "perplexity_train": 55.75417980972227
+  },
+  {
+    "model": "nmf",
+    "k": 5,
+    "seed": 42,
+    "seconds": 0.02,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 72,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "cmd_frac",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "cmd_sqrt",
+          "sym_power",
+          "sym_subscript",
+          "num_0"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1175.jpg",
+          "math_meme_1076.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 97,
+        "terms": [
+          "var_i",
+          "var_n",
+          "var_o",
+          "var_s",
+          "var_a",
+          "var_e",
+          "var_r",
+          "cmd_mathrm",
+          "var_t",
+          "var_c"
+        ],
+        "files": [
+          "math_meme_3195.jpg",
+          "math_meme_3070.jpg",
+          "math_meme_1280.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 69,
+        "terms": [
+          "matrix",
+          "cmd_textcircled",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_end",
+          "cmd_begin",
+          "num_2",
+          "num_1",
+          "cmd_right",
+          "cmd_left"
+        ],
+        "files": [
+          "math_meme_3042.jpg",
+          "math_meme_2047.jpg",
+          "math_meme_1447.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 78,
+        "terms": [
+          "sym_lparen",
+          "sym_rparen",
+          "var_x",
+          "sym_power",
+          "sym_minus",
+          "var_f",
+          "sym_plus",
+          "var_y",
+          "sym_subscript",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_155.jpg",
+          "math_meme_2889.jpg",
+          "math_meme_2682.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 134,
+        "terms": [
+          "num_3",
+          "num_0",
+          "sym_minus",
+          "var_a",
+          "num_1",
+          "num_8",
+          "num_5",
+          "sym_divide",
+          "sym_eq",
+          "num_7"
+        ],
+        "files": [
+          "math_meme_2833.jpg",
+          "math_meme_3112.jpg",
+          "math_meme_3192.jpg"
+        ]
+      }
+    ],
+    "reconstruction_err": 18.354997566216745
+  },
+  {
+    "model": "kmeans",
+    "k": 10,
+    "seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "seconds": 0.05,
+    "silhouette": 0.023363908878195543,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 110,
+        "terms": [
+          "var_a",
+          "sym_minus",
+          "var_s",
+          "com",
+          "number",
+          "var_i",
+          "applied",
+          "var_t",
+          "every",
+          "var_l"
+        ],
+        "files": [
+          "math_meme_2677.jpg",
+          "math_meme_1301.jpg",
+          "math_meme_2326.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 59,
+        "terms": [
+          "var_x",
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_lparen",
+          "sym_rparen",
+          "sym_power",
+          "sym_eq",
+          "sym_subscript",
+          "sym_minus",
+          "num_0"
+        ],
+        "files": [
+          "math_meme_3154.jpg",
+          "math_meme_2682.jpg",
+          "math_meme_1983.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 36,
+        "terms": [
+          "var_o",
+          "num_0",
+          "var_u",
+          "var_r",
+          "sym_minus",
+          "var_g",
+          "var_y",
+          "var_e",
+          "var_a",
+          "sym_rbrace"
+        ],
+        "files": [
+          "math_meme_170.jpg",
+          "math_meme_1753.jpg",
+          "math_meme_3022.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 53,
+        "terms": [
+          "matrix",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_textcircled",
+          "cmd_end",
+          "cmd_begin",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "cmd_left"
+        ],
+        "files": [
+          "math_meme_2047.jpg",
+          "math_meme_2501.jpg",
+          "math_meme_1447.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 32,
+        "terms": [
+          "sym_minus",
+          "sym_lparen",
+          "sym_divide",
+          "sym_rparen",
+          "num_12",
+          "num_1",
+          "num_2",
+          "sym_rbrack",
+          "num_3",
+          "sym_lbrack"
+        ],
+        "files": [
+          "math_meme_1811.jpg",
+          "math_meme_2266.jpg",
+          "math_meme_285.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 54,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_n",
+          "var_i",
+          "var_e",
+          "var_o",
+          "var_s",
+          "var_a",
+          "sym_subscript",
+          "var_c"
+        ],
+        "files": [
+          "math_meme_3070.jpg",
+          "math_meme_1280.jpg",
+          "math_meme_1927.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 25,
+        "terms": [
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_frac",
+          "num_7",
+          "num_8",
+          "cmd_pi",
+          "sym_eq",
+          "num_4",
+          "num_2",
+          "num_1"
+        ],
+        "files": [
+          "math_meme_1137.jpg",
+          "math_meme_2335.jpg",
+          "math_meme_3122.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 53,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "num_2",
+          "cmd_frac",
+          "num_1",
+          "sym_eq",
+          "cmd_sqrt",
+          "num_0",
+          "sym_power",
+          "num_3"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1463.jpg",
+          "math_meme_1076.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 16,
+        "terms": [
+          "mathematicians",
+          "pure",
+          "uses",
+          "course",
+          "var_a",
+          "paper",
+          "physicists",
+          "sym_times",
+          "know",
+          "var_s"
+        ],
+        "files": [
+          "math_meme_2836.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1458.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 12,
+        "terms": [
+          "num_3",
+          "cmd_boxed",
+          "sym_eq",
+          "num_1",
+          "num_8",
+          "sym_rbrace",
+          "sym_lbrace",
+          "num_0",
+          "var_a",
+          "num_9"
+        ],
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_3023.jpg",
+          "math_meme_2833.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "lda",
+    "k": 10,
+    "seed": 42,
+    "seconds": 0.77,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 73,
+        "terms": [
+          "sym_minus",
+          "var_a",
+          "var_s",
+          "var_t",
+          "var_i",
+          "var_e",
+          "sym_rbrack",
+          "var_l",
+          "var_f",
+          "num_5"
+        ],
+        "files": [
+          "math_meme_3193.jpg",
+          "math_meme_2377.jpg",
+          "math_meme_1907.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 20,
+        "terms": [
+          "var_a",
+          "number",
+          "know",
+          "set",
+          "exists",
+          "any",
+          "solve",
+          "every",
+          "problem",
+          "been"
+        ],
+        "files": [
+          "math_meme_3204.jpg",
+          "math_meme_2253.jpg",
+          "math_meme_270.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 174,
+        "terms": [
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_subscript",
+          "num_2",
+          "sym_power",
+          "matrix",
+          "num_1",
+          "sym_eq",
+          "cmd_end",
+          "cmd_begin"
+        ],
+        "files": [
+          "math_meme_1780.jpg",
+          "math_meme_1468.jpg",
+          "math_meme_246.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 8,
+        "terms": [
+          "var_x",
+          "cmd_mathrm",
+          "var_g",
+          "var_h",
+          "var_a",
+          "cmd_in",
+          "sym_eq",
+          "category",
+          "cmd_forall",
+          "right"
+        ],
+        "files": [
+          "math_meme_1709.jpg",
+          "math_meme_1795.jpg",
+          "math_meme_1283.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 17,
+        "terms": [
+          "cmd_cdot",
+          "cmd_circ",
+          "real",
+          "think",
+          "var_l",
+          "line",
+          "proofs",
+          "paper",
+          "lines",
+          "said"
+        ],
+        "files": [
+          "math_meme_2420.jpg",
+          "math_meme_2911.jpg",
+          "math_meme_288.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 8,
+        "terms": [
+          "cmd_rho",
+          "cmd_sigma",
+          "applied",
+          "dt",
+          "var_t",
+          "natural",
+          "don",
+          "course",
+          "series",
+          "pure"
+        ],
+        "files": [
+          "math_meme_3018.jpg",
+          "math_meme_3100.jpg",
+          "math_meme_1304.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 38,
+        "terms": [
+          "num_1",
+          "num_0",
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_eq",
+          "cmd_pi",
+          "cmd_frac",
+          "num_2",
+          "num_5",
+          "cmd_approx"
+        ],
+        "files": [
+          "math_meme_1377.jpg",
+          "math_meme_3035.jpg",
+          "math_meme_169.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 29,
+        "terms": [
+          "sym_rparen",
+          "sym_lparen",
+          "var_n",
+          "num_1",
+          "sym_eq",
+          "num_0",
+          "var_k",
+          "var_a",
+          "sym_plus",
+          "var_t"
+        ],
+        "files": [
+          "math_meme_1802.jpg",
+          "math_meme_2367.jpg",
+          "math_meme_2172.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 35,
+        "terms": [
+          "num_2",
+          "num_3",
+          "sym_minus",
+          "sym_divide",
+          "num_1",
+          "sym_eq",
+          "var_x",
+          "num_7",
+          "var_y",
+          "sym_plus"
+        ],
+        "files": [
+          "math_meme_1752.jpg",
+          "math_meme_2792.jpg",
+          "math_meme_2797.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 48,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_i",
+          "var_n",
+          "var_e",
+          "var_o",
+          "var_s",
+          "var_r",
+          "var_a",
+          "var_t"
+        ],
+        "files": [
+          "math_meme_2928.jpg",
+          "math_meme_3195.jpg",
+          "math_meme_2976.jpg"
+        ]
+      }
+    ],
+    "perplexity_train": 52.45181514028953
+  },
+  {
+    "model": "nmf",
+    "k": 10,
+    "seed": 42,
+    "seconds": 0.02,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 35,
+        "terms": [
+          "cmd_frac",
+          "sym_lbrace",
+          "sym_rbrace",
+          "num_2",
+          "num_1",
+          "cmd_sqrt",
+          "sym_eq",
+          "cmd_pi",
+          "cmd_cos",
+          "num_7"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1175.jpg",
+          "math_meme_2698.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 60,
+        "terms": [
+          "var_i",
+          "var_o",
+          "var_e",
+          "var_s",
+          "var_n",
+          "var_r",
+          "cmd_mathrm",
+          "var_t",
+          "var_u",
+          "var_h"
+        ],
+        "files": [
+          "math_meme_1280.jpg",
+          "math_meme_3070.jpg",
+          "math_meme_1879.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 40,
+        "terms": [
+          "matrix",
+          "cmd_end",
+          "cmd_begin",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_right",
+          "cmd_left",
+          "sym_eq",
+          "num_3",
+          "cmd_therefore"
+        ],
+        "files": [
+          "math_meme_1032.jpg",
+          "math_meme_1967.jpg",
+          "math_meme_2199.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 30,
+        "terms": [
+          "var_x",
+          "sym_power",
+          "sym_plus",
+          "num_2",
+          "sym_minus",
+          "sym_eq",
+          "var_y",
+          "num_4",
+          "var_f",
+          "sym_lbrace"
+        ],
+        "files": [
+          "math_meme_1709.jpg",
+          "math_meme_2889.jpg",
+          "math_meme_2105.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 70,
+        "terms": [
+          "var_a",
+          "var_b",
+          "number",
+          "var_c",
+          "var_m",
+          "mathematicians",
+          "made",
+          "set",
+          "proof",
+          "sym_minus"
+        ],
+        "files": [
+          "math_meme_2677.jpg",
+          "math_meme_120.jpg",
+          "math_meme_229.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 25,
+        "terms": [
+          "num_0",
+          "num_6",
+          "var_m",
+          "num_1",
+          "num_5",
+          "var_r",
+          "cmd_theta",
+          "order",
+          "ur",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_154.jpg",
+          "math_meme_1131.jpg",
+          "math_meme_32.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 30,
+        "terms": [
+          "cmd_textcircled",
+          "num_2",
+          "sym_rbrace",
+          "sym_lbrace",
+          "num_1",
+          "num_4",
+          "matrix",
+          "sym_eq",
+          "cmd_times",
+          "cmd_sqrt"
+        ],
+        "files": [
+          "math_meme_1468.jpg",
+          "math_meme_1536.jpg",
+          "math_meme_1942.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 46,
+        "terms": [
+          "sym_subscript",
+          "sym_rbrace",
+          "sym_lbrace",
+          "sym_power",
+          "cmd_underbrace",
+          "cmd_sum",
+          "cmd_mathbf",
+          "var_d",
+          "var_n",
+          "num_1"
+        ],
+        "files": [
+          "math_meme_2025.jpg",
+          "math_meme_1534.jpg",
+          "math_meme_1090.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 58,
+        "terms": [
+          "sym_lparen",
+          "sym_rparen",
+          "var_f",
+          "sym_minus",
+          "var_l",
+          "var_s",
+          "cmd_left",
+          "cmd_right",
+          "var_z",
+          "var_k"
+        ],
+        "files": [
+          "math_meme_1637.jpg",
+          "math_meme_285.jpg",
+          "math_meme_1871.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 56,
+        "terms": [
+          "num_3",
+          "sym_minus",
+          "num_8",
+          "num_1",
+          "num_7",
+          "sym_divide",
+          "num_5",
+          "num_4",
+          "num_12",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_3112.jpg",
+          "math_meme_2785.jpg",
+          "math_meme_2833.jpg"
+        ]
+      }
+    ],
+    "reconstruction_err": 17.657714129991202
+  },
+  {
+    "model": "kmeans",
+    "k": 15,
+    "seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "seconds": 0.06,
+    "silhouette": 0.020769903473584154,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 23,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "cmd_mathbf",
+          "var_p",
+          "var_d",
+          "sym_subscript",
+          "var_n",
+          "sym_eq",
+          "var_r",
+          "cmd_mathbb"
+        ],
+        "files": [
+          "math_meme_1534.jpg",
+          "math_meme_2245.jpg",
+          "math_meme_1572.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 42,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "cmd_frac",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "num_3",
+          "num_7",
+          "cmd_sqrt",
+          "num_0"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1076.jpg",
+          "math_meme_1175.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 71,
+        "terms": [
+          "sym_minus",
+          "mathematicians",
+          "var_r",
+          "var_t",
+          "var_s",
+          "num_0",
+          "sym_times",
+          "pure",
+          "re",
+          "every"
+        ],
+        "files": [
+          "math_meme_2803.jpg",
+          "math_meme_32.jpg",
+          "math_meme_2026.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 15,
+        "terms": [
+          "cmd_cos",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_theta",
+          "cmd_sqrt",
+          "cmd_sin",
+          "cmd_textcircled",
+          "num_1",
+          "cmd_frac",
+          "num_2"
+        ],
+        "files": [
+          "math_meme_2602.jpg",
+          "math_meme_2927.jpg",
+          "math_meme_2840.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 32,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_n",
+          "sym_power",
+          "sym_rparen",
+          "sym_lparen",
+          "sym_subscript",
+          "cmd_frac",
+          "num_1",
+          "var_i"
+        ],
+        "files": [
+          "math_meme_3154.jpg",
+          "math_meme_1042.jpg",
+          "math_meme_2372.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 48,
+        "terms": [
+          "var_a",
+          "sym_lparen",
+          "sym_rparen",
+          "sym_minus",
+          "number",
+          "set",
+          "var_n",
+          "var_s",
+          "var_m",
+          "prime"
+        ],
+        "files": [
+          "math_meme_2677.jpg",
+          "math_meme_1249.jpg",
+          "math_meme_3022.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 12,
+        "terms": [
+          "been",
+          "proof",
+          "always",
+          "us",
+          "sym_minus",
+          "num_11",
+          "reader",
+          "exercise",
+          "num_1",
+          "num_5"
+        ],
+        "files": [
+          "math_meme_2455.jpg",
+          "math_meme_2458.jpg",
+          "math_meme_1368.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 25,
+        "terms": [
+          "cmd_textcircled",
+          "sym_lbrace",
+          "sym_rbrace",
+          "matrix",
+          "num_2",
+          "num_1",
+          "cmd_end",
+          "cmd_begin",
+          "sym_eq",
+          "num_3"
+        ],
+        "files": [
+          "math_meme_1536.jpg",
+          "math_meme_2047.jpg",
+          "math_meme_1017.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 6,
+        "terms": [
+          "these",
+          "years",
+          "name",
+          "finally",
+          "something",
+          "reader",
+          "var_a",
+          "following",
+          "num_3",
+          "bs"
+        ],
+        "files": [
+          "math_meme_2132.jpg",
+          "math_meme_2696.jpg",
+          "math_meme_2507.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 35,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_c",
+          "var_o",
+          "var_n",
+          "sym_subscript",
+          "array",
+          "var_i",
+          "sym_rparen",
+          "sym_lparen"
+        ],
+        "files": [
+          "math_meme_1927.jpg",
+          "math_meme_2293.jpg",
+          "math_meme_2478.jpg"
+        ]
+      },
+      {
+        "topic": 10,
+        "size": 15,
+        "terms": [
+          "num_3",
+          "num_9",
+          "var_a",
+          "num_8",
+          "num_1",
+          "sym_rbrack",
+          "sym_eq",
+          "num_0",
+          "num_27",
+          "var_o"
+        ],
+        "files": [
+          "math_meme_2785.jpg",
+          "math_meme_2833.jpg",
+          "math_meme_3112.jpg"
+        ]
+      },
+      {
+        "topic": 11,
+        "size": 26,
+        "terms": [
+          "var_e",
+          "var_b",
+          "var_a",
+          "cmd_mathrm",
+          "var_i",
+          "var_o",
+          "var_s",
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_r"
+        ],
+        "files": [
+          "math_meme_1382.jpg",
+          "math_meme_2928.jpg",
+          "math_meme_1280.jpg"
+        ]
+      },
+      {
+        "topic": 12,
+        "size": 15,
+        "terms": [
+          "com",
+          "pi",
+          "value",
+          "var_a",
+          "think",
+          "integral",
+          "topology",
+          "actually",
+          "cat",
+          "lines"
+        ],
+        "files": [
+          "math_meme_3052.jpg",
+          "math_meme_1478.jpg",
+          "math_meme_3134.jpg"
+        ]
+      },
+      {
+        "topic": 13,
+        "size": 42,
+        "terms": [
+          "var_x",
+          "sym_minus",
+          "num_0",
+          "num_2",
+          "sym_rbrace",
+          "sym_lparen",
+          "sym_lbrace",
+          "sym_rparen",
+          "sym_power",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_1983.jpg",
+          "math_meme_2889.jpg",
+          "math_meme_2704.jpg"
+        ]
+      },
+      {
+        "topic": 14,
+        "size": 43,
+        "terms": [
+          "matrix",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_end",
+          "cmd_begin",
+          "sym_eq",
+          "num_2",
+          "num_1",
+          "cmd_right",
+          "cmd_left"
+        ],
+        "files": [
+          "math_meme_264.jpg",
+          "math_meme_1967.jpg",
+          "math_meme_1032.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "lda",
+    "k": 15,
+    "seed": 42,
+    "seconds": 0.8,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 31,
+        "terms": [
+          "var_a",
+          "var_m",
+          "var_c",
+          "var_b",
+          "var_i",
+          "num_1",
+          "cmd_angle",
+          "var_t",
+          "ago",
+          "var_l"
+        ],
+        "files": [
+          "math_meme_3204.jpg",
+          "math_meme_2933.jpg",
+          "math_meme_2373.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 4,
+        "terms": [
+          "know",
+          "topology",
+          "need",
+          "subset",
+          "differential",
+          "applications",
+          "geometry",
+          "analysis",
+          "must",
+          "numbers"
+        ],
+        "files": [
+          "math_meme_2253.jpg",
+          "math_meme_3057.jpg",
+          "math_meme_2203.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 144,
+        "terms": [
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_subscript",
+          "matrix",
+          "sym_power",
+          "num_2",
+          "cmd_end",
+          "cmd_begin",
+          "num_1",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_1468.jpg",
+          "math_meme_246.jpg",
+          "math_meme_243.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 2,
+        "terms": [
+          "var_g",
+          "var_h",
+          "cmd_mathrm",
+          "var_a",
+          "cmd_in",
+          "cmd_forall",
+          "open",
+          "discrete",
+          "metric",
+          "cmd_leq"
+        ],
+        "files": [
+          "math_meme_2244.jpg",
+          "math_meme_2477.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 46,
+        "terms": [
+          "sym_minus",
+          "var_a",
+          "var_e",
+          "var_t",
+          "var_s",
+          "num_5",
+          "num_6",
+          "var_b",
+          "proof",
+          "num_10"
+        ],
+        "files": [
+          "math_meme_2770.jpg",
+          "math_meme_3052.jpg",
+          "math_meme_288.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 8,
+        "terms": [
+          "never",
+          "perfect",
+          "natural",
+          "result",
+          "numbers",
+          "var_t",
+          "oh",
+          "model",
+          "false",
+          "don"
+        ],
+        "files": [
+          "math_meme_186.jpg",
+          "math_meme_3024.jpg",
+          "math_meme_1543.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 55,
+        "terms": [
+          "num_1",
+          "sym_lbrace",
+          "sym_rbrace",
+          "num_0",
+          "num_2",
+          "cmd_frac",
+          "sym_eq",
+          "cmd_pi",
+          "num_5",
+          "cmd_approx"
+        ],
+        "files": [
+          "math_meme_1144.jpg",
+          "math_meme_1441.jpg",
+          "math_meme_1036.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 8,
+        "terms": [
+          "var_n",
+          "sym_plus",
+          "num_1",
+          "sym_eq",
+          "sym_rparen",
+          "sym_lparen",
+          "var_k",
+          "num_0",
+          "sym_minus",
+          "sym_power"
+        ],
+        "files": [
+          "math_meme_2606.jpg",
+          "math_meme_1659.jpg",
+          "math_meme_1454.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 24,
+        "terms": [
+          "num_3",
+          "sym_divide",
+          "num_2",
+          "sym_minus",
+          "sym_eq",
+          "var_a",
+          "sym_rbrack",
+          "num_8",
+          "num_7",
+          "num_0"
+        ],
+        "files": [
+          "math_meme_3192.jpg",
+          "math_meme_2792.jpg",
+          "math_meme_2785.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 46,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_i",
+          "var_e",
+          "var_n",
+          "var_s",
+          "var_r",
+          "var_o",
+          "cmd_mathrm",
+          "var_t"
+        ],
+        "files": [
+          "math_meme_2928.jpg",
+          "math_meme_1879.jpg",
+          "math_meme_3195.jpg"
+        ]
+      },
+      {
+        "topic": 10,
+        "size": 12,
+        "terms": [
+          "time",
+          "var_s",
+          "every",
+          "var_a",
+          "mathematicians",
+          "uses",
+          "first",
+          "cat",
+          "take",
+          "points"
+        ],
+        "files": [
+          "math_meme_3193.jpg",
+          "math_meme_2175.jpg",
+          "math_meme_2962.jpg"
+        ]
+      },
+      {
+        "topic": 11,
+        "size": 39,
+        "terms": [
+          "var_x",
+          "sym_lparen",
+          "sym_rparen",
+          "sym_minus",
+          "num_1",
+          "num_2",
+          "sym_eq",
+          "var_y",
+          "var_d",
+          "var_f"
+        ],
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_1709.jpg",
+          "math_meme_2105.jpg"
+        ]
+      },
+      {
+        "topic": 12,
+        "size": 8,
+        "terms": [
+          "cmd_cdot",
+          "cmd_circ",
+          "left",
+          "var_l",
+          "matrix",
+          "right",
+          "while",
+          "solve",
+          "applied",
+          "reader"
+        ],
+        "files": [
+          "math_meme_2420.jpg",
+          "math_meme_270.jpg",
+          "math_meme_2498.jpg"
+        ]
+      },
+      {
+        "topic": 13,
+        "size": 9,
+        "terms": [
+          "cmd_rho",
+          "cmd_cdots",
+          "num_4",
+          "cmd_sigma",
+          "num_2",
+          "set",
+          "power",
+          "num_20",
+          "var_l",
+          "understand"
+        ],
+        "files": [
+          "math_meme_3018.jpg",
+          "math_meme_2911.jpg",
+          "math_meme_2003.jpg"
+        ]
+      },
+      {
+        "topic": 14,
+        "size": 14,
+        "terms": [
+          "var_o",
+          "var_a",
+          "sym_rparen",
+          "cmd_uparrow",
+          "set",
+          "cmd_angle",
+          "num_8",
+          "sym_lbrack",
+          "sym_lparen",
+          "may"
+        ],
+        "files": [
+          "math_meme_2367.jpg",
+          "math_meme_1889.jpg",
+          "math_meme_2172.jpg"
+        ]
+      }
+    ],
+    "perplexity_train": 52.06486686674033
+  },
+  {
+    "model": "nmf",
+    "k": 15,
+    "seed": 42,
+    "seconds": 0.02,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 22,
+        "terms": [
+          "cmd_frac",
+          "sym_lbrace",
+          "sym_rbrace",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "cmd_sqrt",
+          "sym_plus",
+          "going",
+          "sym_power"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1175.jpg",
+          "math_meme_2698.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 21,
+        "terms": [
+          "var_o",
+          "var_r",
+          "var_u",
+          "cmd_mathrm",
+          "var_h",
+          "var_c",
+          "var_b",
+          "var_g",
+          "var_t",
+          "array"
+        ],
+        "files": [
+          "math_meme_1382.jpg",
+          "math_meme_1833.jpg",
+          "math_meme_1611.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 30,
+        "terms": [
+          "matrix",
+          "cmd_end",
+          "cmd_begin",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_right",
+          "cmd_left",
+          "sym_eq",
+          "cmd_therefore",
+          "sym_rparen"
+        ],
+        "files": [
+          "math_meme_1032.jpg",
+          "math_meme_1967.jpg",
+          "math_meme_2199.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 44,
+        "terms": [
+          "sym_lparen",
+          "var_x",
+          "sym_rparen",
+          "var_f",
+          "sym_plus",
+          "sym_power",
+          "sym_minus",
+          "var_y",
+          "sym_eq",
+          "cmd_mathsf"
+        ],
+        "files": [
+          "math_meme_1376.jpg",
+          "math_meme_2889.jpg",
+          "math_meme_155.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 35,
+        "terms": [
+          "var_a",
+          "var_b",
+          "number",
+          "var_c",
+          "var_m",
+          "mathematicians",
+          "made",
+          "proof",
+          "start",
+          "pack"
+        ],
+        "files": [
+          "math_meme_2677.jpg",
+          "math_meme_120.jpg",
+          "math_meme_229.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 20,
+        "terms": [
+          "num_0",
+          "num_6",
+          "num_1",
+          "var_m",
+          "order",
+          "ur",
+          "exists",
+          "sym_eq",
+          "var_r",
+          "cmd_theta"
+        ],
+        "files": [
+          "math_meme_1131.jpg",
+          "math_meme_154.jpg",
+          "math_meme_32.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 24,
+        "terms": [
+          "cmd_textcircled",
+          "sym_rbrace",
+          "sym_lbrace",
+          "num_2",
+          "num_1",
+          "matrix",
+          "sym_eq",
+          "cmd_times",
+          "cmd_sqrt",
+          "num_6"
+        ],
+        "files": [
+          "math_meme_1468.jpg",
+          "math_meme_1536.jpg",
+          "math_meme_1942.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 41,
+        "terms": [
+          "sym_subscript",
+          "sym_rbrace",
+          "sym_lbrace",
+          "sym_power",
+          "cmd_sum",
+          "cmd_mathbf",
+          "var_d",
+          "cmd_underbrace",
+          "var_n",
+          "cmd_infty"
+        ],
+        "files": [
+          "math_meme_2025.jpg",
+          "math_meme_3200.jpg",
+          "math_meme_3154.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 38,
+        "terms": [
+          "var_s",
+          "var_n",
+          "var_k",
+          "var_z",
+          "var_o",
+          "sym_lparen",
+          "cmd_operatorname",
+          "sym_rparen",
+          "var_p",
+          "var_c"
+        ],
+        "files": [
+          "math_meme_1612.jpg",
+          "math_meme_1309.jpg",
+          "math_meme_2231.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 18,
+        "terms": [
+          "cmd_cos",
+          "cmd_theta",
+          "cmd_pi",
+          "cmd_sin",
+          "cmd_sqrt",
+          "cmd_cdot",
+          "cmd_approx",
+          "cmd_alpha",
+          "cmd_frac",
+          "sym_rbrace"
+        ],
+        "files": [
+          "math_meme_2018.jpg",
+          "math_meme_1377.jpg",
+          "math_meme_169.jpg"
+        ]
+      },
+      {
+        "topic": 10,
+        "size": 56,
+        "terms": [
+          "sym_minus",
+          "sym_divide",
+          "num_12",
+          "numbers",
+          "num_1",
+          "num_2",
+          "var_t",
+          "been",
+          "real",
+          "var_d"
+        ],
+        "files": [
+          "math_meme_189.jpg",
+          "math_meme_186.jpg",
+          "math_meme_1811.jpg"
+        ]
+      },
+      {
+        "topic": 11,
+        "size": 22,
+        "terms": [
+          "num_4",
+          "var_r",
+          "num_8",
+          "num_6",
+          "num_2",
+          "cmd_pi",
+          "num_7",
+          "sym_power",
+          "pi",
+          "copy"
+        ],
+        "files": [
+          "math_meme_2003.jpg",
+          "math_meme_1137.jpg",
+          "math_meme_2000.jpg"
+        ]
+      },
+      {
+        "topic": 12,
+        "size": 16,
+        "terms": [
+          "num_3",
+          "sym_eq",
+          "num_8",
+          "num_1",
+          "num_9",
+          "sym_rbrack",
+          "sym_lbrack",
+          "sym_plus",
+          "var_y",
+          "num_27"
+        ],
+        "files": [
+          "math_meme_2833.jpg",
+          "math_meme_3112.jpg",
+          "math_meme_2785.jpg"
+        ]
+      },
+      {
+        "topic": 13,
+        "size": 31,
+        "terms": [
+          "var_i",
+          "var_e",
+          "var_n",
+          "var_l",
+          "var_d",
+          "var_m",
+          "var_t",
+          "cmd_mathrm",
+          "cmd_operatorname",
+          "sym_lbrace"
+        ],
+        "files": [
+          "math_meme_3219.jpg",
+          "math_meme_3245.jpg",
+          "math_meme_2976.jpg"
+        ]
+      },
+      {
+        "topic": 14,
+        "size": 32,
+        "terms": [
+          "num_5",
+          "num_7",
+          "num_9",
+          "teacher",
+          "var_m",
+          "number",
+          "num_100",
+          "num_18",
+          "square",
+          "num_11"
+        ],
+        "files": [
+          "math_meme_1823.jpg",
+          "math_meme_156.jpg",
+          "math_meme_2089.jpg"
+        ]
+      }
+    ],
+    "reconstruction_err": 17.187583973969947
+  },
+  {
+    "model": "kmeans",
+    "k": 20,
+    "seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "seconds": 0.06,
+    "silhouette": 0.025166345848861862,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 3,
+        "terms": [
+          "cmd_infty",
+          "cmd_sqrt",
+          "sym_minus",
+          "cmd_varepsilon",
+          "sym_rbrace",
+          "sym_lbrace",
+          "cmd_sin",
+          "cmd_cos",
+          "forcing",
+          "introduction"
+        ],
+        "files": [
+          "math_meme_1372.jpg",
+          "math_meme_1328.jpg",
+          "math_meme_1355.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 32,
+        "terms": [
+          "var_s",
+          "var_o",
+          "var_n",
+          "var_i",
+          "var_e",
+          "var_a",
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_c",
+          "var_t"
+        ],
+        "files": [
+          "math_meme_1612.jpg",
+          "math_meme_3195.jpg",
+          "math_meme_1879.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 8,
+        "terms": [
+          "var_y",
+          "var_x",
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_eq",
+          "sym_minus",
+          "cmd_partial",
+          "num_2",
+          "sym_plus",
+          "num_3"
+        ],
+        "files": [
+          "math_meme_2105.jpg",
+          "math_meme_2594.jpg",
+          "math_meme_1343.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 38,
+        "terms": [
+          "matrix",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_end",
+          "cmd_begin",
+          "sym_eq",
+          "cmd_right",
+          "cmd_left",
+          "num_1",
+          "num_2"
+        ],
+        "files": [
+          "math_meme_1032.jpg",
+          "math_meme_1967.jpg",
+          "math_meme_264.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 58,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "sym_lparen",
+          "sym_rparen",
+          "var_x",
+          "sym_power",
+          "sym_subscript",
+          "var_n",
+          "sym_eq",
+          "num_1"
+        ],
+        "files": [
+          "math_meme_2293.jpg",
+          "math_meme_3154.jpg",
+          "math_meme_1042.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 9,
+        "terms": [
+          "sym_minus",
+          "real",
+          "var_a",
+          "riemann",
+          "fact",
+          "part",
+          "functor",
+          "function",
+          "analysis",
+          "notation"
+        ],
+        "files": [
+          "math_meme_110.jpg",
+          "math_meme_2946.jpg",
+          "math_meme_2611.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 46,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "cmd_frac",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "num_0",
+          "sym_power",
+          "cmd_sqrt",
+          "num_3"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1076.jpg",
+          "math_meme_1441.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 29,
+        "terms": [
+          "cmd_textcircled",
+          "sym_lbrace",
+          "sym_rbrace",
+          "matrix",
+          "num_2",
+          "num_1",
+          "cmd_end",
+          "cmd_begin",
+          "sym_eq",
+          "num_3"
+        ],
+        "files": [
+          "math_meme_1536.jpg",
+          "math_meme_2047.jpg",
+          "math_meme_1017.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 20,
+        "terms": [
+          "sym_divide",
+          "num_12",
+          "numbers",
+          "sym_minus",
+          "num_7",
+          "num_1",
+          "var_t",
+          "var_a",
+          "num_3",
+          "infinity"
+        ],
+        "files": [
+          "math_meme_189.jpg",
+          "math_meme_2057.jpg",
+          "math_meme_1811.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 30,
+        "terms": [
+          "num_0",
+          "var_x",
+          "sym_minus",
+          "num_2",
+          "num_5",
+          "sym_rbrace",
+          "sym_lbrace",
+          "num_4",
+          "var_r",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_2704.jpg",
+          "math_meme_156.jpg",
+          "math_meme_1834.jpg"
+        ]
+      },
+      {
+        "topic": 10,
+        "size": 7,
+        "terms": [
+          "sym_times",
+          "plane",
+          "dimensions",
+          "equations",
+          "time",
+          "metric",
+          "differential",
+          "circle",
+          "real",
+          "people"
+        ],
+        "files": [
+          "math_meme_2172.jpg",
+          "math_meme_1566.jpg",
+          "math_meme_2026.jpg"
+        ]
+      },
+      {
+        "topic": 11,
+        "size": 12,
+        "terms": [
+          "var_a",
+          "pack",
+          "understand",
+          "start",
+          "too",
+          "proof",
+          "oh",
+          "var_i",
+          "axioms",
+          "induction"
+        ],
+        "files": [
+          "math_meme_2677.jpg",
+          "math_meme_2120.jpg",
+          "math_meme_3107.jpg"
+        ]
+      },
+      {
+        "topic": 12,
+        "size": 7,
+        "terms": [
+          "number",
+          "prime",
+          "var_a",
+          "ve",
+          "smallest",
+          "universe",
+          "length",
+          "exactly",
+          "field",
+          "num_13"
+        ],
+        "files": [
+          "math_meme_2465.jpg",
+          "math_meme_2362.jpg",
+          "math_meme_3238.jpg"
+        ]
+      },
+      {
+        "topic": 13,
+        "size": 36,
+        "terms": [
+          "var_b",
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_e",
+          "var_u",
+          "var_a",
+          "var_o",
+          "var_r",
+          "var_i",
+          "var_d"
+        ],
+        "files": [
+          "math_meme_2478.jpg",
+          "math_meme_1280.jpg",
+          "math_meme_1927.jpg"
+        ]
+      },
+      {
+        "topic": 14,
+        "size": 7,
+        "terms": [
+          "theorems",
+          "perfect",
+          "learn",
+          "years",
+          "finally",
+          "model",
+          "need",
+          "day",
+          "these",
+          "write"
+        ],
+        "files": [
+          "math_meme_188.jpg",
+          "math_meme_2962.jpg",
+          "math_meme_1543.jpg"
+        ]
+      },
+      {
+        "topic": 15,
+        "size": 22,
+        "terms": [
+          "num_8",
+          "num_3",
+          "sym_lbrace",
+          "sym_rbrace",
+          "num_4",
+          "sym_eq",
+          "num_1",
+          "cmd_frac",
+          "num_0",
+          "num_7"
+        ],
+        "files": [
+          "math_meme_2335.jpg",
+          "math_meme_1137.jpg",
+          "math_meme_1677.jpg"
+        ]
+      },
+      {
+        "topic": 16,
+        "size": 18,
+        "terms": [
+          "mathematicians",
+          "every",
+          "course",
+          "var_a",
+          "exists",
+          "pure",
+          "time",
+          "know",
+          "re",
+          "cmd_angle"
+        ],
+        "files": [
+          "math_meme_1458.jpg",
+          "math_meme_2203.jpg",
+          "math_meme_1422.jpg"
+        ]
+      },
+      {
+        "topic": 17,
+        "size": 6,
+        "terms": [
+          "reader",
+          "left",
+          "exercise",
+          "been",
+          "var_a",
+          "proof",
+          "years",
+          "multiplication",
+          "right",
+          "following"
+        ],
+        "files": [
+          "math_meme_1368.jpg",
+          "math_meme_1802.jpg",
+          "math_meme_1283.jpg"
+        ]
+      },
+      {
+        "topic": 18,
+        "size": 58,
+        "terms": [
+          "sym_lparen",
+          "com",
+          "sym_minus",
+          "sym_rparen",
+          "var_a",
+          "var_s",
+          "num_3",
+          "sym_rbrack",
+          "var_l",
+          "never"
+        ],
+        "files": [
+          "math_meme_285.jpg",
+          "math_meme_2087.jpg",
+          "math_meme_1637.jpg"
+        ]
+      },
+      {
+        "topic": 19,
+        "size": 4,
+        "terms": [
+          "turing",
+          "al",
+          "time",
+          "num_13",
+          "theory",
+          "var_i",
+          "var_m",
+          "state",
+          "var_v",
+          "always"
+        ],
+        "files": [
+          "math_meme_2984.jpg",
+          "math_meme_2294.jpg",
+          "math_meme_1301.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "lda",
+    "k": 20,
+    "seed": 42,
+    "seconds": 0.85,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 16,
+        "terms": [
+          "sym_minus",
+          "ago",
+          "var_x",
+          "var_b",
+          "var_l",
+          "help",
+          "contains",
+          "num_8",
+          "never",
+          "perfect"
+        ],
+        "files": [
+          "math_meme_1107.jpg",
+          "math_meme_2507.jpg",
+          "math_meme_3069.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 7,
+        "terms": [
+          "real",
+          "need",
+          "any",
+          "com",
+          "topology",
+          "prove",
+          "axioms",
+          "properties",
+          "sense",
+          "since"
+        ],
+        "files": [
+          "math_meme_2911.jpg",
+          "math_meme_2253.jpg",
+          "math_meme_2192.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 67,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "sym_subscript",
+          "sym_power",
+          "cmd_frac",
+          "var_m",
+          "num_1",
+          "var_c",
+          "cmd_mathrm",
+          "array"
+        ],
+        "files": [
+          "math_meme_1734.jpg",
+          "math_meme_1780.jpg",
+          "math_meme_2323.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 13,
+        "terms": [
+          "var_a",
+          "theorem",
+          "var_x",
+          "num_6",
+          "cat",
+          "metric",
+          "solve",
+          "var_j",
+          "open",
+          "discrete"
+        ],
+        "files": [
+          "math_meme_2175.jpg",
+          "math_meme_2693.jpg",
+          "math_meme_2159.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 17,
+        "terms": [
+          "sym_minus",
+          "num_5",
+          "num_0",
+          "sym_rbrack",
+          "var_m",
+          "sym_lbrack",
+          "num_1",
+          "num_3",
+          "proof",
+          "sym_eq"
+        ],
+        "files": [
+          "math_meme_288.jpg",
+          "math_meme_2428.jpg",
+          "math_meme_2397.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 7,
+        "terms": [
+          "var_i",
+          "time",
+          "numbers",
+          "var_t",
+          "theory",
+          "first",
+          "work",
+          "after",
+          "course",
+          "don"
+        ],
+        "files": [
+          "math_meme_2984.jpg",
+          "math_meme_2792.jpg",
+          "math_meme_3100.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 51,
+        "terms": [
+          "sym_lbrace",
+          "num_1",
+          "sym_rbrace",
+          "num_0",
+          "cmd_frac",
+          "num_2",
+          "sym_eq",
+          "cmd_pi",
+          "cmd_approx",
+          "cmd_cdots"
+        ],
+        "files": [
+          "math_meme_1441.jpg",
+          "math_meme_1036.jpg",
+          "math_meme_1137.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 17,
+        "terms": [
+          "var_n",
+          "sym_eq",
+          "num_1",
+          "sym_plus",
+          "num_0",
+          "var_k",
+          "sym_lparen",
+          "sym_rparen",
+          "var_d",
+          "cmd_angle"
+        ],
+        "files": [
+          "math_meme_1802.jpg",
+          "math_meme_1165.jpg",
+          "math_meme_2606.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 15,
+        "terms": [
+          "num_2",
+          "num_3",
+          "sym_divide",
+          "num_7",
+          "num_1",
+          "sym_minus",
+          "cmd_left",
+          "cmd_right",
+          "sym_eq",
+          "var_e"
+        ],
+        "files": [
+          "math_meme_2180.jpg",
+          "math_meme_2044.jpg",
+          "math_meme_2785.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 62,
+        "terms": [
+          "sym_lbrace",
+          "sym_rbrace",
+          "matrix",
+          "cmd_textcircled",
+          "cmd_end",
+          "cmd_begin",
+          "num_2",
+          "sym_eq",
+          "cmd_left",
+          "cmd_right"
+        ],
+        "files": [
+          "math_meme_1017.jpg",
+          "math_meme_1468.jpg",
+          "math_meme_1536.jpg"
+        ]
+      },
+      {
+        "topic": 10,
+        "size": 5,
+        "terms": [
+          "num_1",
+          "num_2",
+          "function",
+          "sym_divide",
+          "var_a",
+          "sym_rparen",
+          "sym_lparen",
+          "line",
+          "proof",
+          "uses"
+        ],
+        "files": [
+          "math_meme_2946.jpg",
+          "math_meme_3182.jpg",
+          "math_meme_1875.jpg"
+        ]
+      },
+      {
+        "topic": 11,
+        "size": 19,
+        "terms": [
+          "sym_rparen",
+          "sym_lparen",
+          "var_f",
+          "var_a",
+          "num_1",
+          "var_x",
+          "var_l",
+          "var_g",
+          "sym_times",
+          "var_s"
+        ],
+        "files": [
+          "math_meme_2172.jpg",
+          "math_meme_2465.jpg",
+          "math_meme_1756.jpg"
+        ]
+      },
+      {
+        "topic": 12,
+        "size": 4,
+        "terms": [
+          "cmd_cdot",
+          "cmd_circ",
+          "weak",
+          "exist",
+          "var_l",
+          "nothing",
+          "cmd_times",
+          "cmd_pi",
+          "cmd_uparrow",
+          "said"
+        ],
+        "files": [
+          "math_meme_2420.jpg",
+          "math_meme_2498.jpg",
+          "math_meme_1054.jpg"
+        ]
+      },
+      {
+        "topic": 13,
+        "size": 39,
+        "terms": [
+          "var_i",
+          "var_e",
+          "var_s",
+          "var_a",
+          "var_n",
+          "var_o",
+          "var_r",
+          "cmd_rho",
+          "var_t",
+          "cmd_mathrm"
+        ],
+        "files": [
+          "math_meme_3018.jpg",
+          "math_meme_2128.jpg",
+          "math_meme_2120.jpg"
+        ]
+      },
+      {
+        "topic": 14,
+        "size": 12,
+        "terms": [
+          "var_o",
+          "var_s",
+          "var_y",
+          "set",
+          "let",
+          "num_8",
+          "start",
+          "history",
+          "school",
+          "infinity"
+        ],
+        "files": [
+          "math_meme_1889.jpg",
+          "math_meme_1770.jpg",
+          "math_meme_1454.jpg"
+        ]
+      },
+      {
+        "topic": 15,
+        "size": 31,
+        "terms": [
+          "var_a",
+          "var_s",
+          "point",
+          "num_4",
+          "find",
+          "value",
+          "solution",
+          "applied",
+          "cmd_mathbf",
+          "set"
+        ],
+        "files": [
+          "math_meme_3052.jpg",
+          "math_meme_3193.jpg",
+          "math_meme_2770.jpg"
+        ]
+      },
+      {
+        "topic": 16,
+        "size": 7,
+        "terms": [
+          "sym_minus",
+          "num_20",
+          "num_10",
+          "sym_times",
+          "num_2",
+          "var_h",
+          "num_25",
+          "var_s",
+          "num_15",
+          "theory"
+        ],
+        "files": [
+          "math_meme_2294.jpg",
+          "math_meme_2458.jpg",
+          "math_meme_2026.jpg"
+        ]
+      },
+      {
+        "topic": 17,
+        "size": 5,
+        "terms": [
+          "mathematicians",
+          "com",
+          "var_l",
+          "being",
+          "say",
+          "every",
+          "var_e",
+          "never",
+          "var_i",
+          "sym_lparen"
+        ],
+        "files": [
+          "math_meme_2949.jpg",
+          "math_meme_1458.jpg",
+          "math_meme_1478.jpg"
+        ]
+      },
+      {
+        "topic": 18,
+        "size": 6,
+        "terms": [
+          "var_p",
+          "var_q",
+          "cmd_mathbb",
+          "var_s",
+          "num_1",
+          "sym_lbrace",
+          "sym_rbrace",
+          "sym_minus",
+          "cmd_in",
+          "num_2"
+        ],
+        "files": [
+          "math_meme_2238.jpg",
+          "math_meme_2933.jpg",
+          "math_meme_1202.jpg"
+        ]
+      },
+      {
+        "topic": 19,
+        "size": 50,
+        "terms": [
+          "sym_rbrace",
+          "sym_lbrace",
+          "var_x",
+          "sym_power",
+          "num_2",
+          "sym_subscript",
+          "sym_plus",
+          "sym_eq",
+          "sym_minus",
+          "var_a"
+        ],
+        "files": [
+          "math_meme_1965.jpg",
+          "math_meme_1983.jpg",
+          "math_meme_2424.jpg"
+        ]
+      }
+    ],
+    "perplexity_train": 50.79309691045246
+  },
+  {
+    "model": "nmf",
+    "k": 20,
+    "seed": 42,
+    "seconds": 0.07,
+    "topics": [
+      {
+        "topic": 0,
+        "size": 20,
+        "terms": [
+          "cmd_frac",
+          "sym_lbrace",
+          "sym_rbrace",
+          "num_2",
+          "num_1",
+          "sym_eq",
+          "cmd_sqrt",
+          "going",
+          "school",
+          "sym_power"
+        ],
+        "files": [
+          "math_meme_2864.jpg",
+          "math_meme_1175.jpg",
+          "math_meme_2698.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 18,
+        "terms": [
+          "var_r",
+          "var_u",
+          "var_h",
+          "cmd_mathrm",
+          "var_o",
+          "var_g",
+          "var_y",
+          "array",
+          "var_p",
+          "var_f"
+        ],
+        "files": [
+          "math_meme_2128.jpg",
+          "math_meme_1280.jpg",
+          "math_meme_170.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 25,
+        "terms": [
+          "matrix",
+          "cmd_end",
+          "cmd_begin",
+          "sym_lbrace",
+          "sym_rbrace",
+          "cmd_right",
+          "cmd_left",
+          "sym_eq",
+          "cmd_therefore",
+          "cmd_longrightarrow"
+        ],
+        "files": [
+          "math_meme_1032.jpg",
+          "math_meme_2199.jpg",
+          "math_meme_1967.jpg"
+        ]
+      },
+      {
+        "topic": 3,
+        "size": 22,
+        "terms": [
+          "var_x",
+          "sym_power",
+          "sym_plus",
+          "sym_eq",
+          "var_y",
+          "num_2",
+          "var_f",
+          "sym_minus",
+          "num_4",
+          "sym_lbrace"
+        ],
+        "files": [
+          "math_meme_1709.jpg",
+          "math_meme_2889.jpg",
+          "math_meme_2105.jpg"
+        ]
+      },
+      {
+        "topic": 4,
+        "size": 18,
+        "terms": [
+          "var_a",
+          "number",
+          "proof",
+          "made",
+          "start",
+          "prime",
+          "pack",
+          "value",
+          "var_l",
+          "reader"
+        ],
+        "files": [
+          "math_meme_2677.jpg",
+          "math_meme_229.jpg",
+          "math_meme_2373.jpg"
+        ]
+      },
+      {
+        "topic": 5,
+        "size": 13,
+        "terms": [
+          "num_3",
+          "sym_eq",
+          "num_1",
+          "num_9",
+          "sym_plus",
+          "num_27",
+          "cmd_times",
+          "cmd_boxed",
+          "num_2",
+          "var_y"
+        ],
+        "files": [
+          "math_meme_2833.jpg",
+          "math_meme_2785.jpg",
+          "math_meme_2506.jpg"
+        ]
+      },
+      {
+        "topic": 6,
+        "size": 27,
+        "terms": [
+          "cmd_textcircled",
+          "num_2",
+          "sym_rbrace",
+          "sym_lbrace",
+          "num_1",
+          "sym_eq",
+          "matrix",
+          "cmd_times",
+          "num_4",
+          "cmd_sqrt"
+        ],
+        "files": [
+          "math_meme_1468.jpg",
+          "math_meme_1536.jpg",
+          "math_meme_1942.jpg"
+        ]
+      },
+      {
+        "topic": 7,
+        "size": 20,
+        "terms": [
+          "num_0",
+          "num_6",
+          "num_1",
+          "var_m",
+          "order",
+          "ur",
+          "sym_eq",
+          "exists",
+          "var_r",
+          "num_20"
+        ],
+        "files": [
+          "math_meme_1131.jpg",
+          "math_meme_154.jpg",
+          "math_meme_1441.jpg"
+        ]
+      },
+      {
+        "topic": 8,
+        "size": 37,
+        "terms": [
+          "sym_lparen",
+          "sym_rparen",
+          "var_f",
+          "var_l",
+          "cmd_left",
+          "cmd_right",
+          "var_z",
+          "var_d",
+          "var_k",
+          "cmd_mathsf"
+        ],
+        "files": [
+          "math_meme_1637.jpg",
+          "math_meme_1871.jpg",
+          "math_meme_285.jpg"
+        ]
+      },
+      {
+        "topic": 9,
+        "size": 27,
+        "terms": [
+          "sym_minus",
+          "num_1",
+          "num_2",
+          "been",
+          "always",
+          "num_10",
+          "theory",
+          "num_20",
+          "var_t",
+          "set"
+        ],
+        "files": [
+          "math_meme_2137.jpg",
+          "math_meme_1318.jpg",
+          "math_meme_1788.jpg"
+        ]
+      },
+      {
+        "topic": 10,
+        "size": 41,
+        "terms": [
+          "sym_subscript",
+          "sym_rbrace",
+          "sym_lbrace",
+          "sym_power",
+          "cmd_sum",
+          "cmd_underbrace",
+          "cmd_mathbf",
+          "var_d",
+          "cmd_infty",
+          "var_n"
+        ],
+        "files": [
+          "math_meme_2025.jpg",
+          "math_meme_1534.jpg",
+          "math_meme_3154.jpg"
+        ]
+      },
+      {
+        "topic": 11,
+        "size": 10,
+        "terms": [
+          "var_b",
+          "var_c",
+          "cmd_angle",
+          "sym_plus",
+          "var_a",
+          "cmd_uparrow",
+          "var_m",
+          "var_o",
+          "sym_eq",
+          "cmd_therefore"
+        ],
+        "files": [
+          "math_meme_120.jpg",
+          "math_meme_1165.jpg",
+          "math_meme_1965.jpg"
+        ]
+      },
+      {
+        "topic": 12,
+        "size": 17,
+        "terms": [
+          "num_8",
+          "num_4",
+          "num_6",
+          "num_7",
+          "copy",
+          "cmd_mathbf",
+          "random",
+          "var_r",
+          "something",
+          "cmd_pi"
+        ],
+        "files": [
+          "math_meme_1137.jpg",
+          "math_meme_1959.jpg",
+          "math_meme_3112.jpg"
+        ]
+      },
+      {
+        "topic": 13,
+        "size": 21,
+        "terms": [
+          "var_i",
+          "var_e",
+          "var_l",
+          "var_m",
+          "var_t",
+          "var_d",
+          "cmd_mathrm",
+          "var_n",
+          "sym_lbrace",
+          "sym_rbrace"
+        ],
+        "files": [
+          "math_meme_3219.jpg",
+          "math_meme_2976.jpg",
+          "math_meme_3245.jpg"
+        ]
+      },
+      {
+        "topic": 14,
+        "size": 17,
+        "terms": [
+          "cmd_cos",
+          "cmd_theta",
+          "cmd_pi",
+          "cmd_sin",
+          "cmd_sqrt",
+          "cmd_cdot",
+          "cmd_approx",
+          "cmd_alpha",
+          "cmd_frac",
+          "cmd_cdots"
+        ],
+        "files": [
+          "math_meme_2018.jpg",
+          "math_meme_1377.jpg",
+          "math_meme_169.jpg"
+        ]
+      },
+      {
+        "topic": 15,
+        "size": 20,
+        "terms": [
+          "sym_divide",
+          "num_12",
+          "numbers",
+          "var_d",
+          "num_1",
+          "var_t",
+          "infinity",
+          "num_2",
+          "result",
+          "end"
+        ],
+        "files": [
+          "math_meme_2057.jpg",
+          "math_meme_189.jpg",
+          "math_meme_2180.jpg"
+        ]
+      },
+      {
+        "topic": 16,
+        "size": 22,
+        "terms": [
+          "var_s",
+          "var_n",
+          "var_o",
+          "var_k",
+          "cmd_operatorname",
+          "var_c",
+          "var_p",
+          "var_t",
+          "var_z",
+          "history"
+        ],
+        "files": [
+          "math_meme_1612.jpg",
+          "math_meme_2231.jpg",
+          "math_meme_2861.jpg"
+        ]
+      },
+      {
+        "topic": 17,
+        "size": 16,
+        "terms": [
+          "sym_rbrack",
+          "sym_lbrack",
+          "dt",
+          "let",
+          "random",
+          "paper",
+          "var_p",
+          "continuous",
+          "author",
+          "var_f"
+        ],
+        "files": [
+          "math_meme_2428.jpg",
+          "math_meme_2899.jpg",
+          "math_meme_2397.jpg"
+        ]
+      },
+      {
+        "topic": 18,
+        "size": 32,
+        "terms": [
+          "sym_times",
+          "com",
+          "mathematicians",
+          "time",
+          "differential",
+          "every",
+          "course",
+          "topology",
+          "equations",
+          "plane"
+        ],
+        "files": [
+          "math_meme_1566.jpg",
+          "math_meme_2026.jpg",
+          "math_meme_2172.jpg"
+        ]
+      },
+      {
+        "topic": 19,
+        "size": 27,
+        "terms": [
+          "num_5",
+          "num_7",
+          "teacher",
+          "num_9",
+          "num_100",
+          "number",
+          "num_18",
+          "var_m",
+          "square",
+          "num_11"
+        ],
+        "files": [
+          "math_meme_1823.jpg",
+          "math_meme_156.jpg",
+          "math_meme_2089.jpg"
+        ]
+      }
+    ],
+    "reconstruction_err": 16.692599566159256
+  },
+  {
+    "model": "bertopic",
+    "min_topic_size": 15,
+    "seconds": 6.48,
+    "outlier_rate": 0.11333333333333333,
+    "topics": [
+      {
+        "topic": -1,
+        "size": 51,
+        "terms": [
+          "cdot",
+          "pi",
+          "approx",
+          "matrix",
+          "end",
+          "begin",
+          "frac",
+          "x_",
+          "theta",
+          "in"
+        ],
+        "files": [
+          "math_meme_10002.jpg",
+          "math_meme_1002.jpg",
+          "math_meme_1175.jpg"
+        ]
+      },
+      {
+        "topic": 0,
+        "size": 195,
+        "terms": [
+          "the",
+          "of",
+          "to",
+          "and",
+          "is",
+          "in",
+          "that",
+          "for",
+          "you",
+          "it"
+        ],
+        "files": [
+          "math_meme_1033.jpg",
+          "math_meme_1054.jpg",
+          "math_meme_1081.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 117,
+        "terms": [
+          "textcircled",
+          "matrix",
+          "begin",
+          "end",
+          "frac",
+          "a_",
+          "sqrt",
+          "the",
+          "cos",
+          "sin"
+        ],
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1017.jpg",
+          "math_meme_1032.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 87,
+        "terms": [
+          "mathrm",
+          "rho",
+          "frac",
+          "cdot",
+          "begin",
+          "right",
+          "end",
+          "matrix",
+          "left",
+          "array"
+        ],
+        "files": [
+          "math_meme_1026.jpg",
+          "math_meme_1042.jpg",
+          "math_meme_1085.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "bertopic",
+    "min_topic_size": 30,
+    "seconds": 0.7,
+    "outlier_rate": 0.15777777777777777,
+    "topics": [
+      {
+        "topic": -1,
+        "size": 71,
+        "terms": [
+          "cdot",
+          "rho",
+          "pi",
+          "approx",
+          "cdots",
+          "matrix",
+          "circ",
+          "of",
+          "begin",
+          "end"
+        ],
+        "files": [
+          "math_meme_10002.jpg",
+          "math_meme_1002.jpg",
+          "math_meme_1107.jpg"
+        ]
+      },
+      {
+        "topic": 0,
+        "size": 178,
+        "terms": [
+          "the",
+          "of",
+          "to",
+          "in",
+          "and",
+          "is",
+          "for",
+          "that",
+          "you",
+          "it"
+        ],
+        "files": [
+          "math_meme_1033.jpg",
+          "math_meme_1054.jpg",
+          "math_meme_1081.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 122,
+        "terms": [
+          "textcircled",
+          "matrix",
+          "frac",
+          "begin",
+          "end",
+          "a_",
+          "sqrt",
+          "the",
+          "cos",
+          "sin"
+        ],
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1017.jpg",
+          "math_meme_1032.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 79,
+        "terms": [
+          "mathrm",
+          "frac",
+          "end",
+          "begin",
+          "matrix",
+          "right",
+          "left",
+          "array",
+          "prime",
+          "bf"
+        ],
+        "files": [
+          "math_meme_1026.jpg",
+          "math_meme_1042.jpg",
+          "math_meme_1085.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "bertopic",
+    "min_topic_size": 50,
+    "seconds": 0.7,
+    "outlier_rate": 0.2288888888888889,
+    "topics": [
+      {
+        "topic": -1,
+        "size": 103,
+        "terms": [
+          "cdot",
+          "rho",
+          "pi",
+          "matrix",
+          "textcircled",
+          "approx",
+          "cdots",
+          "frac",
+          "the",
+          "of"
+        ],
+        "files": [
+          "math_meme_10002.jpg",
+          "math_meme_1002.jpg",
+          "math_meme_1107.jpg"
+        ]
+      },
+      {
+        "topic": 0,
+        "size": 169,
+        "terms": [
+          "the",
+          "of",
+          "to",
+          "and",
+          "in",
+          "is",
+          "for",
+          "that",
+          "you",
+          "it"
+        ],
+        "files": [
+          "math_meme_1033.jpg",
+          "math_meme_1054.jpg",
+          "math_meme_1081.jpg"
+        ]
+      },
+      {
+        "topic": 1,
+        "size": 104,
+        "terms": [
+          "matrix",
+          "textcircled",
+          "frac",
+          "begin",
+          "end",
+          "a_",
+          "sqrt",
+          "the",
+          "to",
+          "you"
+        ],
+        "files": [
+          "math_meme_1010.jpg",
+          "math_meme_1017.jpg",
+          "math_meme_1032.jpg"
+        ]
+      },
+      {
+        "topic": 2,
+        "size": 74,
+        "terms": [
+          "mathrm",
+          "frac",
+          "end",
+          "begin",
+          "right",
+          "left",
+          "matrix",
+          "array",
+          "bf",
+          "mathsf"
+        ],
+        "files": [
+          "math_meme_1026.jpg",
+          "math_meme_1042.jpg",
+          "math_meme_1085.jpg"
+        ]
+      }
+    ]
+  }
+]

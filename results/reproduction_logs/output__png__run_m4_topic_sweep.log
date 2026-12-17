@@ -1,0 +1,26 @@
+OCR nonempty 480 model docs 346 prose-rich 282 math-rich 134
+vocab 242
+original records 346
+original 2 npmi 0.047 error 16.81 sil 0.069 ami 0.089
+original 3 npmi -0.133 error 16.57 sil 0.059 ami 0.164
+original 4 npmi -0.178 error 16.37 sil 0.079 ami 0.2
+original 5 npmi -0.334 error 16.19 sil 0.061 ami 0.225
+original 6 npmi -0.349 error 16.0 sil 0.079 ami 0.239
+original 7 npmi -0.353 error 15.85 sil 0.094 ami 0.25
+original 8 npmi -0.353 error 15.7 sil 0.091 ami 0.224
+original 9 npmi -0.383 error 15.56 sil 0.109 ami 0.284
+original 10 npmi -0.375 error 15.43 sil 0.113 ami 0.34
+original 11 npmi -0.379 error 15.3 sil 0.111 ami 0.299
+original 12 npmi -0.389 error 15.17 sil 0.117 ami 0.288
+short_text_math_emphasis 2 npmi 0.027 error 16.44 sil 0.103 ami 0.133
+short_text_math_emphasis 3 npmi -0.185 error 16.15 sil 0.085 ami 0.368
+short_text_math_emphasis 4 npmi -0.279 error 15.88 sil 0.094 ami 0.188
+short_text_math_emphasis 5 npmi -0.379 error 15.66 sil 0.118 ami 0.252
+short_text_math_emphasis 6 npmi -0.463 error 15.45 sil 0.127 ami 0.25
+short_text_math_emphasis 7 npmi -0.423 error 15.26 sil 0.117 ami 0.462
+short_text_math_emphasis 8 npmi -0.368 error 15.07 sil 0.131 ami 0.507
+short_text_math_emphasis 9 npmi -0.415 error 14.89 sil 0.135 ami 0.398
+short_text_math_emphasis 10 npmi -0.42 error 14.71 sil 0.146 ami 0.36
+short_text_math_emphasis 11 npmi -0.398 error 14.57 sil 0.163 ami 0.509
+short_text_math_emphasis 12 npmi -0.387 error 14.44 sil 0.176 ami 0.576
+./output/png/m4_topic_sweep.json

@@ -1,0 +1,5219 @@
+{
+  "source": "Tesseract 2000 sample; 410 math-rich subset; run_math_segment preprocessing",
+  "runs": [
+    {
+      "variant": "baseline",
+      "k": 2,
+      "docs": 410,
+      "mean_npmi": -0.08308243646179352,
+      "reconstruction_error": 19.755571141509122,
+      "lsa_silhouette": 0.05568114506415772,
+      "nmf_lsa_ami": 0.7447345475318381,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 316,
+          "terms": [
+            "set",
+            "number",
+            "function",
+            "topology",
+            "open",
+            "space",
+            "closed",
+            "group"
+          ],
+          "npmi": 0.037129246947006304,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9553.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2439.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 94,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "analysis"
+          ],
+          "npmi": -0.20329411987059334,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 3,
+      "docs": 410,
+      "mean_npmi": -0.19624570985466794,
+      "reconstruction_error": 19.606563701885158,
+      "lsa_silhouette": 0.06889942697920659,
+      "nmf_lsa_ami": 0.4040903712712559,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 238,
+          "terms": [
+            "function",
+            "number",
+            "real",
+            "continuity",
+            "field",
+            "space",
+            "group",
+            "sum"
+          ],
+          "npmi": -0.1533881926863764,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5753.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 82,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "analysis",
+            "line"
+          ],
+          "npmi": -0.20329411987059334,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 90,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "ring",
+            "subset"
+          ],
+          "npmi": -0.23205481700703404,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 4,
+      "docs": 410,
+      "mean_npmi": -0.18809788966922172,
+      "reconstruction_error": 19.464887499707974,
+      "lsa_silhouette": 0.08050623691214139,
+      "nmf_lsa_ami": 0.4775454392502283,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 139,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "topology",
+            "group",
+            "let",
+            "vector"
+          ],
+          "npmi": 0.0027967914407959074,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_5753.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 82,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "analysis",
+            "line"
+          ],
+          "npmi": -0.20329411987059334,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 78,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "ring",
+            "subset"
+          ],
+          "npmi": -0.23205481700703404,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 111,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "infinite",
+            "mohamed"
+          ],
+          "npmi": -0.31983941324005544,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 5,
+      "docs": 410,
+      "mean_npmi": -0.16078887038446696,
+      "reconstruction_error": 19.34885584049807,
+      "lsa_silhouette": 0.08643410803148237,
+      "nmf_lsa_ami": 0.48181872656009705,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 64,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "riemann",
+            "differentiable",
+            "let",
+            "limit"
+          ],
+          "npmi": -0.23137226294447286,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_5753.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 71,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "analysis"
+          ],
+          "npmi": -0.20329411987059334,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 62,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 99,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 114,
+          "terms": [
+            "group",
+            "topology",
+            "space",
+            "field",
+            "vector",
+            "algebra",
+            "linear",
+            "dimensional"
+          ],
+          "npmi": 0.13487891652355108,
+          "reps": [
+            "math_meme_2913.jpg",
+            "math_meme_9556.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_6335.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 6,
+      "docs": 410,
+      "mean_npmi": -0.1632884068008861,
+      "reconstruction_error": 19.243343060728254,
+      "lsa_silhouette": 0.10062138407854643,
+      "nmf_lsa_ami": 0.5292303735012598,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 50,
+          "terms": [
+            "real",
+            "vector",
+            "field",
+            "space",
+            "basis",
+            "linear",
+            "matrix",
+            "product"
+          ],
+          "npmi": 0.031731120868730964,
+          "reps": [
+            "math_meme_4138.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_9528.jpg",
+            "math_meme_5959.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 75,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "analysis"
+          ],
+          "npmi": -0.20329411987059334,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 56,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 93,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 74,
+          "terms": [
+            "group",
+            "topology",
+            "algebra",
+            "structure",
+            "subgroup",
+            "class",
+            "don",
+            "ring"
+          ],
+          "npmi": -0.12508315164193035,
+          "reps": [
+            "math_meme_9556.jpg",
+            "math_meme_2913.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 62,
+          "terms": [
+            "function",
+            "continuity",
+            "integral",
+            "differentiable",
+            "riemann",
+            "limit",
+            "right",
+            "let"
+          ],
+          "npmi": -0.17892740453070405,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_5200.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 7,
+      "docs": 410,
+      "mean_npmi": -0.17860562534725252,
+      "reconstruction_error": 19.13704407505596,
+      "lsa_silhouette": 0.10645979287425913,
+      "nmf_lsa_ami": 0.4339397078671478,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 25,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "lebesgue",
+            "aay",
+            "hypothesis",
+            "non",
+            "derivative"
+          ],
+          "npmi": -0.3462940873894588,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_2093.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_8584.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 69,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.17208504896092194,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 50,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 88,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 94,
+          "terms": [
+            "group",
+            "field",
+            "vector",
+            "real",
+            "space",
+            "linear",
+            "basis",
+            "element"
+          ],
+          "npmi": 0.014953109406800518,
+          "reps": [
+            "math_meme_6335.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_9528.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 37,
+          "terms": [
+            "function",
+            "continuity",
+            "real",
+            "differentiable",
+            "right",
+            "limit",
+            "let",
+            "weierstrass"
+          ],
+          "npmi": -0.09228036356070828,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 47,
+          "terms": [
+            "topology",
+            "algebra",
+            "don",
+            "space",
+            "manifolds",
+            "spaces",
+            "infinity",
+            "category"
+          ],
+          "npmi": -0.15037610129565918,
+          "reps": [
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 8,
+      "docs": 410,
+      "mean_npmi": -0.12628179019831784,
+      "reconstruction_error": 19.03149866385498,
+      "lsa_silhouette": 0.1105917658230616,
+      "nmf_lsa_ami": 0.43420131064413425,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 41,
+          "terms": [
+            "real",
+            "vector",
+            "field",
+            "space",
+            "basis",
+            "linear",
+            "matrix",
+            "product"
+          ],
+          "npmi": 0.031731120868730964,
+          "reps": [
+            "math_meme_4138.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_9528.jpg",
+            "math_meme_5959.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 71,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.17208504896092194,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 45,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 91,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 43,
+          "terms": [
+            "group",
+            "ring",
+            "subgroup",
+            "structure",
+            "cyclic",
+            "special",
+            "axiom",
+            "given"
+          ],
+          "npmi": -0.06460908078517923,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_4593.jpg",
+            "math_meme_9266.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 34,
+          "terms": [
+            "function",
+            "continuity",
+            "differentiable",
+            "right",
+            "limit",
+            "let",
+            "weierstrass",
+            "subset"
+          ],
+          "npmi": 0.059170305000261304,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 53,
+          "terms": [
+            "topology",
+            "algebra",
+            "space",
+            "manifolds",
+            "don",
+            "category",
+            "infinity",
+            "spaces"
+          ],
+          "npmi": -0.15037610129565918,
+          "reps": [
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 32,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "lebesgue",
+            "aay",
+            "hypothesis",
+            "non",
+            "doesn"
+          ],
+          "npmi": -0.2099286307829549,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_2093.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_8584.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 9,
+      "docs": 410,
+      "mean_npmi": -0.10312883737510004,
+      "reconstruction_error": 18.92930620934988,
+      "lsa_silhouette": 0.12219203260688878,
+      "nmf_lsa_ami": 0.4895035843912919,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 13,
+          "terms": [
+            "ring",
+            "structure",
+            "given",
+            "contravariant",
+            "exact",
+            "sequence",
+            "solve",
+            "functor"
+          ],
+          "npmi": 0.591641726610412,
+          "reps": [
+            "math_meme_4675.jpg",
+            "math_meme_363.jpg",
+            "math_meme_9340.jpg",
+            "math_meme_742.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 69,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.17208504896092194,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 42,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 89,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 34,
+          "terms": [
+            "group",
+            "subgroup",
+            "special",
+            "cyclic",
+            "axiom",
+            "order",
+            "choice",
+            "facebook"
+          ],
+          "npmi": -0.22704525738174805,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_4593.jpg",
+            "math_meme_9266.jpg",
+            "math_meme_6335.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 33,
+          "terms": [
+            "function",
+            "continuity",
+            "differentiable",
+            "right",
+            "limit",
+            "let",
+            "weierstrass",
+            "subset"
+          ],
+          "npmi": 0.059170305000261304,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 59,
+          "terms": [
+            "real",
+            "vector",
+            "field",
+            "space",
+            "basis",
+            "linear",
+            "matrix",
+            "sandwich"
+          ],
+          "npmi": -0.09699100948116988,
+          "reps": [
+            "math_meme_4138.jpg",
+            "math_meme_6019.jpg",
+            "math_meme_9528.jpg",
+            "math_meme_5959.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 29,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "lebesgue",
+            "aay",
+            "hypothesis",
+            "doesn",
+            "derivative"
+          ],
+          "npmi": -0.42831726523625496,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_2093.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_8584.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 42,
+          "terms": [
+            "topology",
+            "algebra",
+            "space",
+            "manifolds",
+            "don",
+            "category",
+            "spaces",
+            "infinity"
+          ],
+          "npmi": -0.15037610129565918,
+          "reps": [
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 10,
+      "docs": 410,
+      "mean_npmi": -0.12141635374676896,
+      "reconstruction_error": 18.83307925050182,
+      "lsa_silhouette": 0.13184185596507153,
+      "nmf_lsa_ami": 0.49143393473001484,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 22,
+          "terms": [
+            "topology",
+            "algebra",
+            "category",
+            "manifolds",
+            "don",
+            "infinity",
+            "spaces",
+            "analysis"
+          ],
+          "npmi": -0.21850490551840007,
+          "reps": [
+            "math_meme_6434.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 72,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.17208504896092194,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 42,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 87,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 44,
+          "terms": [
+            "vector",
+            "field",
+            "space",
+            "basis",
+            "linear",
+            "matrix",
+            "multiplication",
+            "product"
+          ],
+          "npmi": 0.02932598722437668,
+          "reps": [
+            "math_meme_4138.jpg",
+            "math_meme_9528.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_2197.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 30,
+          "terms": [
+            "function",
+            "continuity",
+            "differentiable",
+            "right",
+            "limit",
+            "let",
+            "subset",
+            "weierstrass"
+          ],
+          "npmi": 0.059170305000261304,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 29,
+          "terms": [
+            "real",
+            "sandwich",
+            "lim",
+            "perfect",
+            "nontrivial",
+            "perfection",
+            "prefer",
+            "book"
+          ],
+          "npmi": -0.34419219357459496,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6875.jpg",
+            "math_meme_3042.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 28,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "lebesgue",
+            "aay",
+            "hypothesis",
+            "derivative",
+            "doesn"
+          ],
+          "npmi": -0.42831726523625496,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_2093.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_8584.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 22,
+          "terms": [
+            "ring",
+            "structure",
+            "given",
+            "contravariant",
+            "exact",
+            "sequence",
+            "solve",
+            "functor"
+          ],
+          "npmi": 0.591641726610412,
+          "reps": [
+            "math_meme_4675.jpg",
+            "math_meme_363.jpg",
+            "math_meme_9340.jpg",
+            "math_meme_742.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 34,
+          "terms": [
+            "group",
+            "subgroup",
+            "special",
+            "cyclic",
+            "axiom",
+            "order",
+            "choice",
+            "facebook"
+          ],
+          "npmi": -0.22704525738174805,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_4593.jpg",
+            "math_meme_9266.jpg",
+            "math_meme_6335.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 11,
+      "docs": 410,
+      "mean_npmi": -0.14450332286374384,
+      "reconstruction_error": 18.74949530771365,
+      "lsa_silhouette": 0.13938554468225364,
+      "nmf_lsa_ami": 0.5128534822820059,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 17,
+          "terms": [
+            "real",
+            "sandwich",
+            "lim",
+            "perfect",
+            "perfection",
+            "prefer",
+            "nontrivial",
+            "book"
+          ],
+          "npmi": -0.34419219357459496,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6875.jpg",
+            "math_meme_3042.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 67,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "exercise",
+            "states",
+            "left",
+            "line",
+            "riemann_hypothesis"
+          ],
+          "npmi": -0.17208504896092194,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_9110.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 41,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 79,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.33786192444916724,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 44,
+          "terms": [
+            "vector",
+            "field",
+            "space",
+            "basis",
+            "linear",
+            "matrix",
+            "multiplication",
+            "product"
+          ],
+          "npmi": 0.02932598722437668,
+          "reps": [
+            "math_meme_4138.jpg",
+            "math_meme_9528.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_2197.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 28,
+          "terms": [
+            "function",
+            "continuity",
+            "differentiable",
+            "right",
+            "limit",
+            "let",
+            "subset",
+            "weierstrass"
+          ],
+          "npmi": 0.059170305000261304,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 42,
+          "terms": [
+            "topology",
+            "algebra",
+            "category",
+            "don",
+            "infinity",
+            "manifolds",
+            "spaces",
+            "analysis"
+          ],
+          "npmi": -0.21850490551840007,
+          "reps": [
+            "math_meme_6434.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 22,
+          "terms": [
+            "integral",
+            "measure",
+            "lebesgue",
+            "derivative",
+            "doesn",
+            "particular",
+            "work",
+            "doing"
+          ],
+          "npmi": -0.48636909083688556,
+          "reps": [
+            "math_meme_2093.jpg",
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_3134.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 21,
+          "terms": [
+            "riemann",
+            "hypothesis",
+            "theory",
+            "geometry",
+            "aay",
+            "news",
+            "zeta",
+            "new"
+          ],
+          "npmi": -0.3173211884328619,
+          "reps": [
+            "math_meme_8233.jpg",
+            "math_meme_8850.jpg",
+            "math_meme_811.jpg",
+            "math_meme_833.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 32,
+          "terms": [
+            "group",
+            "subgroup",
+            "special",
+            "cyclic",
+            "axiom",
+            "order",
+            "choice",
+            "facebook"
+          ],
+          "npmi": -0.22704525738174805,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_4593.jpg",
+            "math_meme_9266.jpg",
+            "math_meme_7315.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 17,
+          "terms": [
+            "ring",
+            "structure",
+            "given",
+            "contravariant",
+            "exact",
+            "sequence",
+            "solve",
+            "functor"
+          ],
+          "npmi": 0.591641726610412,
+          "reps": [
+            "math_meme_4675.jpg",
+            "math_meme_363.jpg",
+            "math_meme_9340.jpg",
+            "math_meme_742.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "baseline",
+      "k": 12,
+      "docs": 410,
+      "mean_npmi": -0.13625310736415344,
+      "reconstruction_error": 18.635786270064656,
+      "lsa_silhouette": 0.1421693419057689,
+      "nmf_lsa_ami": 0.5188590290051461,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 25,
+          "terms": [
+            "proof",
+            "exercise",
+            "left",
+            "analysis",
+            "riemann_hypothesis",
+            "reader",
+            "end",
+            "trivial"
+          ],
+          "npmi": -0.14728664543987358,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_1368.jpg",
+            "math_meme_9896.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 38,
+          "terms": [
+            "theorem",
+            "fermat",
+            "proof",
+            "dark",
+            "actual",
+            "problems",
+            "basic",
+            "university"
+          ],
+          "npmi": -0.21205565555815897,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_4817.jpg",
+            "math_meme_4154.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 42,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "lebesgue",
+            "open_set",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.16629496118165246,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_9136.jpg",
+            "math_meme_2370.jpg",
+            "math_meme_2244.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 74,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "integer",
+            "prime",
+            "positive",
+            "mohamed",
+            "true"
+          ],
+          "npmi": -0.26423421350345655,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_5836.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 43,
+          "terms": [
+            "vector",
+            "field",
+            "space",
+            "basis",
+            "linear",
+            "matrix",
+            "multiplication",
+            "product"
+          ],
+          "npmi": 0.02932598722437668,
+          "reps": [
+            "math_meme_4138.jpg",
+            "math_meme_9528.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_2197.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 25,
+          "terms": [
+            "function",
+            "continuity",
+            "differentiable",
+            "right",
+            "limit",
+            "let",
+            "weierstrass",
+            "subset"
+          ],
+          "npmi": 0.059170305000261304,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 41,
+          "terms": [
+            "topology",
+            "algebra",
+            "category",
+            "don",
+            "infinity",
+            "manifolds",
+            "spaces",
+            "space"
+          ],
+          "npmi": -0.15037610129565918,
+          "reps": [
+            "math_meme_6434.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 23,
+          "terms": [
+            "integral",
+            "measure",
+            "lebesgue",
+            "derivative",
+            "doesn",
+            "particular",
+            "work",
+            "doing"
+          ],
+          "npmi": -0.48636909083688556,
+          "reps": [
+            "math_meme_2093.jpg",
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_3134.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 21,
+          "terms": [
+            "riemann",
+            "hypothesis",
+            "theory",
+            "geometry",
+            "aay",
+            "news",
+            "zeta",
+            "new"
+          ],
+          "npmi": -0.3173211884328619,
+          "reps": [
+            "math_meme_8233.jpg",
+            "math_meme_8850.jpg",
+            "math_meme_811.jpg",
+            "math_meme_833.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 33,
+          "terms": [
+            "group",
+            "subgroup",
+            "special",
+            "cyclic",
+            "axiom",
+            "order",
+            "choice",
+            "facebook"
+          ],
+          "npmi": -0.22704525738174805,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_4593.jpg",
+            "math_meme_9266.jpg",
+            "math_meme_7315.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 17,
+          "terms": [
+            "ring",
+            "structure",
+            "given",
+            "contravariant",
+            "exact",
+            "sequence",
+            "solve",
+            "functor"
+          ],
+          "npmi": 0.591641726610412,
+          "reps": [
+            "math_meme_4675.jpg",
+            "math_meme_363.jpg",
+            "math_meme_9340.jpg",
+            "math_meme_742.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 28,
+          "terms": [
+            "real",
+            "sandwich",
+            "lim",
+            "perfect",
+            "perfection",
+            "prefer",
+            "nontrivial",
+            "book"
+          ],
+          "npmi": -0.34419219357459496,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6875.jpg",
+            "math_meme_3042.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 2,
+      "docs": 410,
+      "mean_npmi": -0.1731315479764851,
+      "reconstruction_error": 19.452931218503718,
+      "lsa_silhouette": 0.07529933027431514,
+      "nmf_lsa_ami": 0.7095330215924519,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 87,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "analysis",
+            "line",
+            "riemann_hypothesis",
+            "exercise",
+            "series"
+          ],
+          "npmi": -0.3612566244078949,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_4154.jpg",
+            "math_meme_1740.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 323,
+          "terms": [
+            "set",
+            "number",
+            "function",
+            "group",
+            "space",
+            "topology",
+            "real",
+            "finite"
+          ],
+          "npmi": 0.014993528454924696,
+          "reps": [
+            "math_meme_9553.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_6019.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 3,
+      "docs": 410,
+      "mean_npmi": -0.20812711213780555,
+      "reconstruction_error": 19.196907965709507,
+      "lsa_silhouette": 0.09773250471878972,
+      "nmf_lsa_ami": 0.40773391787195595,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 73,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "analysis",
+            "line",
+            "exercise",
+            "riemann_hypothesis",
+            "series"
+          ],
+          "npmi": -0.3612566244078949,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_4154.jpg",
+            "math_meme_1740.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 184,
+          "terms": [
+            "set",
+            "number",
+            "group",
+            "sum",
+            "finite",
+            "closed",
+            "integer",
+            "infinity"
+          ],
+          "npmi": -0.10254551191435908,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_4717.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 153,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "topology"
+          ],
+          "npmi": -0.16057920009116264,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 4,
+      "docs": 410,
+      "mean_npmi": -0.17045615724397647,
+      "reconstruction_error": 18.944467380481356,
+      "lsa_silhouette": 0.11332310623476079,
+      "nmf_lsa_ami": 0.5031191075838314,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 71,
+          "terms": [
+            "proof",
+            "theorem",
+            "fermat",
+            "analysis",
+            "line",
+            "exercise",
+            "riemann_hypothesis",
+            "series"
+          ],
+          "npmi": -0.3612566244078949,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_4154.jpg",
+            "math_meme_1740.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 118,
+          "terms": [
+            "set",
+            "group",
+            "closed",
+            "open",
+            "topology",
+            "ring",
+            "category",
+            "space"
+          ],
+          "npmi": -0.0333662077242683,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 140,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.15231259269201955,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 81,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "field",
+            "finite",
+            "equation"
+          ],
+          "npmi": -0.13488920415172312,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 5,
+      "docs": 410,
+      "mean_npmi": -0.20780998311988333,
+      "reconstruction_error": 18.740911853498964,
+      "lsa_silhouette": 0.12875322847902268,
+      "nmf_lsa_ami": 0.5071770166094445,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 42,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "exercise",
+            "subset",
+            "left",
+            "series"
+          ],
+          "npmi": -0.4076018978061763,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 115,
+          "terms": [
+            "set",
+            "group",
+            "closed",
+            "open",
+            "topology",
+            "ring",
+            "category",
+            "space"
+          ],
+          "npmi": -0.0333662077242683,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 131,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.15231259269201955,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 80,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "field",
+            "finite",
+            "equation"
+          ],
+          "npmi": -0.13488920415172312,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 42,
+          "terms": [
+            "theorem",
+            "fermat",
+            "group",
+            "finite",
+            "closed",
+            "basic",
+            "problems",
+            "open"
+          ],
+          "npmi": -0.31088001322522946,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 6,
+      "docs": 410,
+      "mean_npmi": -0.18667005989795657,
+      "reconstruction_error": 18.540000902420253,
+      "lsa_silhouette": 0.12821967808407966,
+      "nmf_lsa_ami": 0.5479497511322616,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 42,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "line",
+            "subset",
+            "left",
+            "series"
+          ],
+          "npmi": -0.4076018978061763,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 77,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "category",
+            "ring",
+            "subset",
+            "cantor",
+            "infinity"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 107,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "integral",
+            "space",
+            "riemann",
+            "vector",
+            "linear"
+          ],
+          "npmi": -0.13724379882491228,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 79,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "field",
+            "equation"
+          ],
+          "npmi": -0.13488920415172312,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 36,
+          "terms": [
+            "theorem",
+            "fermat",
+            "closed",
+            "finite",
+            "basic",
+            "open",
+            "problems",
+            "proof"
+          ],
+          "npmi": -0.191039603036494,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 69,
+          "terms": [
+            "group",
+            "topology",
+            "field",
+            "algebra",
+            "space",
+            "element",
+            "subgroup",
+            "axiom"
+          ],
+          "npmi": 0.04878647447373784,
+          "reps": [
+            "math_meme_9556.jpg",
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_6335.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 7,
+      "docs": 410,
+      "mean_npmi": -0.25461776899431554,
+      "reconstruction_error": 18.35925174992945,
+      "lsa_silhouette": 0.14212252316216628,
+      "nmf_lsa_ami": 0.48116553751308544,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 36,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "line",
+            "subset",
+            "left",
+            "series"
+          ],
+          "npmi": -0.4076018978061763,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 72,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "category",
+            "ring",
+            "subset",
+            "cantor",
+            "infinity"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 65,
+          "terms": [
+            "function",
+            "continuity",
+            "integral",
+            "riemann",
+            "limit",
+            "point",
+            "topology",
+            "differentiable"
+          ],
+          "npmi": -0.34883323390570314,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 73,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 38,
+          "terms": [
+            "theorem",
+            "fermat",
+            "closed",
+            "finite",
+            "basic",
+            "problems",
+            "open",
+            "proof"
+          ],
+          "npmi": -0.19103960303649398,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 47,
+          "terms": [
+            "group",
+            "topology",
+            "algebra",
+            "subgroup",
+            "axiom",
+            "special",
+            "line",
+            "cyclic"
+          ],
+          "npmi": -0.28367190626247935,
+          "reps": [
+            "math_meme_9556.jpg",
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 79,
+          "terms": [
+            "real",
+            "field",
+            "vector",
+            "space",
+            "linear",
+            "sandwich",
+            "metric",
+            "multiplication"
+          ],
+          "npmi": -0.1470529905967399,
+          "reps": [
+            "math_meme_5959.jpg",
+            "math_meme_9123.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_6019.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 8,
+      "docs": 410,
+      "mean_npmi": -0.2455318584130037,
+      "reconstruction_error": 18.185566712106652,
+      "lsa_silhouette": 0.1668647747526907,
+      "nmf_lsa_ami": 0.49607564387348785,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 35,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "line",
+            "subset",
+            "left",
+            "series"
+          ],
+          "npmi": -0.4076018978061763,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 63,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "category",
+            "ring",
+            "cantor",
+            "subset",
+            "infinity"
+          ],
+          "npmi": -0.2980323300421717,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 45,
+          "terms": [
+            "function",
+            "continuity",
+            "point",
+            "topology",
+            "differentiable",
+            "limit",
+            "subset",
+            "right"
+          ],
+          "npmi": -0.06618172908533933,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 67,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 37,
+          "terms": [
+            "theorem",
+            "fermat",
+            "closed",
+            "finite",
+            "basic",
+            "problems",
+            "open",
+            "prime"
+          ],
+          "npmi": -0.30096443504274983,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 45,
+          "terms": [
+            "group",
+            "topology",
+            "algebra",
+            "subgroup",
+            "axiom",
+            "special",
+            "line",
+            "cyclic"
+          ],
+          "npmi": -0.28367190626247935,
+          "reps": [
+            "math_meme_9556.jpg",
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 77,
+          "terms": [
+            "real",
+            "field",
+            "vector",
+            "space",
+            "linear",
+            "sandwich",
+            "metric",
+            "multiplication"
+          ],
+          "npmi": -0.1470529905967399,
+          "reps": [
+            "math_meme_5959.jpg",
+            "math_meme_9123.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_6019.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 41,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "infinite",
+            "limit",
+            "analysis",
+            "lebesgue"
+          ],
+          "npmi": -0.35465715715792856,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_2093.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 9,
+      "docs": 410,
+      "mean_npmi": -0.22501913715722777,
+      "reconstruction_error": 18.01618973616021,
+      "lsa_silhouette": 0.17008289870287316,
+      "nmf_lsa_ami": 0.6032687972497637,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 32,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "line",
+            "subset",
+            "left",
+            "series"
+          ],
+          "npmi": -0.4076018978061763,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 60,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "category",
+            "ring",
+            "cantor",
+            "infinity",
+            "subset"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 43,
+          "terms": [
+            "function",
+            "continuity",
+            "differentiable",
+            "limit",
+            "point",
+            "subset",
+            "right",
+            "series"
+          ],
+          "npmi": -0.15237319302043134,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 69,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 37,
+          "terms": [
+            "theorem",
+            "fermat",
+            "closed",
+            "basic",
+            "finite",
+            "problems",
+            "open",
+            "prime"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 31,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "subgroup",
+            "special",
+            "ring",
+            "cyclic",
+            "line"
+          ],
+          "npmi": -0.27473389481702915,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9556.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 32,
+          "terms": [
+            "real",
+            "sandwich",
+            "field",
+            "lim",
+            "function",
+            "perfect",
+            "riemann",
+            "nontrivial"
+          ],
+          "npmi": -0.1532607947429961,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_6033.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 34,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "infinite",
+            "limit",
+            "lebesgue",
+            "analysis"
+          ],
+          "npmi": -0.35465715715792856,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_2093.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 72,
+          "terms": [
+            "space",
+            "vector",
+            "topology",
+            "field",
+            "linear",
+            "algebra",
+            "multiplication",
+            "metric"
+          ],
+          "npmi": 0.022543889524877632,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_5320.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_4138.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 10,
+      "docs": 410,
+      "mean_npmi": -0.22384653211235025,
+      "reconstruction_error": 17.849228003645354,
+      "lsa_silhouette": 0.1820133652942648,
+      "nmf_lsa_ami": 0.5948092091116748,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 31,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "line",
+            "subset",
+            "left",
+            "series"
+          ],
+          "npmi": -0.4076018978061763,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 51,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "category",
+            "cantor",
+            "subset",
+            "infinity"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 31,
+          "terms": [
+            "function",
+            "continuity",
+            "limit",
+            "differentiable",
+            "right",
+            "subset",
+            "point",
+            "open"
+          ],
+          "npmi": -0.06511237611060454,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 68,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8731.jpg",
+            "math_meme_5836.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 36,
+          "terms": [
+            "theorem",
+            "fermat",
+            "closed",
+            "basic",
+            "finite",
+            "problems",
+            "open",
+            "prime"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 31,
+          "terms": [
+            "group",
+            "axiom",
+            "subgroup",
+            "ring",
+            "special",
+            "line",
+            "cyclic",
+            "facebook"
+          ],
+          "npmi": -0.2961236834997659,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_4593.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 31,
+          "terms": [
+            "real",
+            "sandwich",
+            "lim",
+            "riemann",
+            "perfect",
+            "function",
+            "nontrivial",
+            "metric"
+          ],
+          "npmi": -0.14442891947885395,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_6033.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 31,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "infinite",
+            "limit",
+            "lebesgue",
+            "complex_analysis"
+          ],
+          "npmi": -0.5166624160713398,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_2093.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 46,
+          "terms": [
+            "vector",
+            "space",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "element",
+            "basis"
+          ],
+          "npmi": 0.0188348235237314,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_9298.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 54,
+          "terms": [
+            "topology",
+            "algebra",
+            "point",
+            "geometry",
+            "metric",
+            "category",
+            "analysis",
+            "differential"
+          ],
+          "npmi": -0.12228166528512767,
+          "reps": [
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg",
+            "math_meme_6868.jpg",
+            "math_meme_820.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 11,
+      "docs": 410,
+      "mean_npmi": -0.19736086456127575,
+      "reconstruction_error": 17.689503065377867,
+      "lsa_silhouette": 0.19146001535514667,
+      "nmf_lsa_ami": 0.5823493630214077,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 31,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "line",
+            "subset",
+            "left",
+            "reader"
+          ],
+          "npmi": -0.2879186848816073,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 49,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "category",
+            "cantor",
+            "subset",
+            "infinity"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 31,
+          "terms": [
+            "function",
+            "continuity",
+            "limit",
+            "differentiable",
+            "right",
+            "subset",
+            "point",
+            "open"
+          ],
+          "npmi": -0.06511237611060454,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 48,
+          "terms": [
+            "number",
+            "complex",
+            "finite",
+            "equation",
+            "mohamed",
+            "end",
+            "infinity",
+            "prime"
+          ],
+          "npmi": -0.17921581884579912,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_1925.jpg",
+            "math_meme_8157.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 36,
+          "terms": [
+            "theorem",
+            "fermat",
+            "basic",
+            "closed",
+            "finite",
+            "problems",
+            "open",
+            "actual"
+          ],
+          "npmi": -0.25425232071822057,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 30,
+          "terms": [
+            "group",
+            "axiom",
+            "subgroup",
+            "ring",
+            "special",
+            "line",
+            "cyclic",
+            "element"
+          ],
+          "npmi": -0.21750578010329683,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_4593.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 31,
+          "terms": [
+            "real",
+            "sandwich",
+            "lim",
+            "riemann",
+            "perfect",
+            "function",
+            "nontrivial",
+            "metric"
+          ],
+          "npmi": -0.14442891947885395,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_6033.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 30,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "lebesgue",
+            "infinite",
+            "complex_analysis"
+          ],
+          "npmi": -0.5166624160713398,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_2093.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 45,
+          "terms": [
+            "vector",
+            "space",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "element",
+            "basis"
+          ],
+          "npmi": 0.0188348235237314,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_9298.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 47,
+          "terms": [
+            "topology",
+            "algebra",
+            "point",
+            "geometry",
+            "metric",
+            "category",
+            "analysis",
+            "differential"
+          ],
+          "npmi": -0.12228166528512767,
+          "reps": [
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg",
+            "math_meme_6868.jpg",
+            "math_meme_820.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 32,
+          "terms": [
+            "sum",
+            "integer",
+            "infinite",
+            "prime",
+            "series",
+            "natural_number",
+            "positive",
+            "digit"
+          ],
+          "npmi": -0.10439402216074374,
+          "reps": [
+            "math_meme_5688.jpg",
+            "math_meme_1373.jpg",
+            "math_meme_8980.jpg",
+            "math_meme_4895.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_2x",
+      "k": 12,
+      "docs": 410,
+      "mean_npmi": -0.21593374167916524,
+      "reconstruction_error": 17.53881662369112,
+      "lsa_silhouette": 0.21152628898409437,
+      "nmf_lsa_ami": 0.6035274496983785,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 28,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "exercise",
+            "left",
+            "subset",
+            "reader",
+            "induction"
+          ],
+          "npmi": -0.32692648979951816,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 47,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "category",
+            "cantor",
+            "subset",
+            "infinity"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_2798.jpg",
+            "math_meme_4122.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9136.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 25,
+          "terms": [
+            "function",
+            "continuity",
+            "limit",
+            "differentiable",
+            "right",
+            "subset",
+            "open",
+            "weierstrass"
+          ],
+          "npmi": 0.032815981933569445,
+          "reps": [
+            "math_meme_8051.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_8401.jpg",
+            "math_meme_5200.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 43,
+          "terms": [
+            "number",
+            "complex",
+            "finite",
+            "equation",
+            "mohamed",
+            "end",
+            "infinity",
+            "prime"
+          ],
+          "npmi": -0.17921581884579912,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_1925.jpg",
+            "math_meme_8157.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 38,
+          "terms": [
+            "theorem",
+            "fermat",
+            "basic",
+            "finite",
+            "closed",
+            "problems",
+            "open",
+            "actual"
+          ],
+          "npmi": -0.2542523207182206,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 27,
+          "terms": [
+            "group",
+            "axiom",
+            "subgroup",
+            "ring",
+            "special",
+            "cyclic",
+            "element",
+            "facebook"
+          ],
+          "npmi": -0.1984855022431232,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_4593.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 28,
+          "terms": [
+            "real",
+            "sandwich",
+            "lim",
+            "riemann",
+            "function",
+            "perfect",
+            "nontrivial",
+            "metric"
+          ],
+          "npmi": -0.14442891947885397,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_6033.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 30,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "lebesgue",
+            "complex_analysis",
+            "doesn"
+          ],
+          "npmi": -0.5441695207794284,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_9330.jpg",
+            "math_meme_2093.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 42,
+          "terms": [
+            "vector",
+            "space",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "element",
+            "basis"
+          ],
+          "npmi": 0.0188348235237314,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_9298.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 31,
+          "terms": [
+            "topology",
+            "algebra",
+            "metric",
+            "geometry",
+            "analysis",
+            "category",
+            "differential",
+            "space"
+          ],
+          "npmi": -0.043201745282922165,
+          "reps": [
+            "math_meme_2797.jpg",
+            "math_meme_6434.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6868.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 32,
+          "terms": [
+            "sum",
+            "integer",
+            "prime",
+            "series",
+            "infinite",
+            "natural_number",
+            "positive",
+            "digit"
+          ],
+          "npmi": -0.10439402216074371,
+          "reps": [
+            "math_meme_5688.jpg",
+            "math_meme_1373.jpg",
+            "math_meme_8980.jpg",
+            "math_meme_4895.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 39,
+          "terms": [
+            "point",
+            "line",
+            "infinite",
+            "metric_space",
+            "subset",
+            "tangent",
+            "derivative",
+            "graph"
+          ],
+          "npmi": -0.5497490362565031,
+          "reps": [
+            "math_meme_2671.jpg",
+            "math_meme_5604.jpg",
+            "math_meme_7837.jpg",
+            "math_meme_6490.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 2,
+      "docs": 410,
+      "mean_npmi": -0.1731315479764851,
+      "reconstruction_error": 19.26653172702998,
+      "lsa_silhouette": 0.07899575546155113,
+      "nmf_lsa_ami": 0.6967725574085474,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 87,
+          "terms": [
+            "proof",
+            "theorem",
+            "line",
+            "analysis",
+            "fermat",
+            "riemann_hypothesis",
+            "exercise",
+            "series"
+          ],
+          "npmi": -0.3612566244078949,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_4154.jpg",
+            "math_meme_1740.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 323,
+          "terms": [
+            "set",
+            "number",
+            "function",
+            "group",
+            "space",
+            "real",
+            "topology",
+            "finite"
+          ],
+          "npmi": 0.0149935284549247,
+          "reps": [
+            "math_meme_4717.jpg",
+            "math_meme_2348.jpg",
+            "math_meme_9153.jpg",
+            "math_meme_6019.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 3,
+      "docs": 410,
+      "mean_npmi": -0.20100649447640037,
+      "reconstruction_error": 18.93929655143554,
+      "lsa_silhouette": 0.10278768607362718,
+      "nmf_lsa_ami": 0.4363449020475644,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 74,
+          "terms": [
+            "proof",
+            "theorem",
+            "line",
+            "analysis",
+            "fermat",
+            "riemann_hypothesis",
+            "exercise",
+            "series"
+          ],
+          "npmi": -0.3612566244078949,
+          "reps": [
+            "math_meme_7529.jpg",
+            "math_meme_5864.jpg",
+            "math_meme_4154.jpg",
+            "math_meme_1740.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 182,
+          "terms": [
+            "set",
+            "number",
+            "group",
+            "sum",
+            "finite",
+            "infinity",
+            "complex",
+            "integer"
+          ],
+          "npmi": -0.08945026632928663,
+          "reps": [
+            "math_meme_4717.jpg",
+            "math_meme_9153.jpg",
+            "math_meme_2348.jpg",
+            "math_meme_6064.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 154,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "vector",
+            "riemann",
+            "integral",
+            "field"
+          ],
+          "npmi": -0.15231259269201955,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6316.jpg",
+            "math_meme_8828.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 4,
+      "docs": 410,
+      "mean_npmi": -0.17045615724397647,
+      "reconstruction_error": 18.619181487659684,
+      "lsa_silhouette": 0.1185678847058717,
+      "nmf_lsa_ami": 0.5761417441771317,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 74,
+          "terms": [
+            "proof",
+            "theorem",
+            "line",
+            "analysis",
+            "fermat",
+            "riemann_hypothesis",
+            "exercise",
+            "series"
+          ],
+          "npmi": -0.3612566244078949,
+          "reps": [
+            "math_meme_5864.jpg",
+            "math_meme_7529.jpg",
+            "math_meme_4154.jpg",
+            "math_meme_1740.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 125,
+          "terms": [
+            "set",
+            "group",
+            "topology",
+            "closed",
+            "ring",
+            "open",
+            "category",
+            "space"
+          ],
+          "npmi": -0.0333662077242683,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 135,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "riemann",
+            "vector",
+            "integral",
+            "field"
+          ],
+          "npmi": -0.15231259269201955,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6316.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 76,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "field",
+            "equation"
+          ],
+          "npmi": -0.13488920415172312,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 5,
+      "docs": 410,
+      "mean_npmi": -0.21724030087782137,
+      "reconstruction_error": 18.351537929555665,
+      "lsa_silhouette": 0.13264809912335537,
+      "nmf_lsa_ami": 0.4856350574137264,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 46,
+          "terms": [
+            "proof",
+            "analysis",
+            "line",
+            "riemann_hypothesis",
+            "subset",
+            "exercise",
+            "series",
+            "induction"
+          ],
+          "npmi": -0.5126908351886276,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 121,
+          "terms": [
+            "set",
+            "group",
+            "topology",
+            "closed",
+            "ring",
+            "open",
+            "category",
+            "space"
+          ],
+          "npmi": -0.0333662077242683,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 126,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "field"
+          ],
+          "npmi": -0.15231259269201955,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_6316.jpg",
+            "math_meme_8828.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 74,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "field",
+            "equation"
+          ],
+          "npmi": -0.13488920415172312,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 43,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "group",
+            "open",
+            "closed",
+            "basic",
+            "prime"
+          ],
+          "npmi": -0.25294266463246823,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 6,
+      "docs": 410,
+      "mean_npmi": -0.2296986627883387,
+      "reconstruction_error": 18.099175900413485,
+      "lsa_silhouette": 0.13491853289232741,
+      "nmf_lsa_ami": 0.5111158991668029,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 41,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset",
+            "exercise",
+            "series",
+            "induction"
+          ],
+          "npmi": -0.5126908351886276,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 82,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "category",
+            "ring",
+            "subset",
+            "infinity",
+            "point"
+          ],
+          "npmi": -0.2519731414137933,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 111,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "space",
+            "integral",
+            "riemann",
+            "vector",
+            "linear"
+          ],
+          "npmi": -0.1372437988249123,
+          "reps": [
+            "math_meme_5753.jpg",
+            "math_meme_110.jpg",
+            "math_meme_8828.jpg",
+            "math_meme_6316.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 73,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "equation",
+            "digit"
+          ],
+          "npmi": -0.10609242131044459,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 40,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "prime",
+            "problems"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 63,
+          "terms": [
+            "group",
+            "topology",
+            "field",
+            "element",
+            "line",
+            "algebra",
+            "axiom",
+            "space"
+          ],
+          "npmi": -0.06922734494950465,
+          "reps": [
+            "math_meme_9556.jpg",
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 7,
+      "docs": 410,
+      "mean_npmi": -0.24210169150780278,
+      "reconstruction_error": 17.868688105707815,
+      "lsa_silhouette": 0.155453480778739,
+      "nmf_lsa_ami": 0.5109695185602382,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 37,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset",
+            "exercise",
+            "series",
+            "induction"
+          ],
+          "npmi": -0.5126908351886276,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 77,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "ring",
+            "category",
+            "infinity",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 65,
+          "terms": [
+            "function",
+            "continuity",
+            "integral",
+            "point",
+            "riemann",
+            "limit",
+            "topology",
+            "algebra"
+          ],
+          "npmi": -0.2603462825231649,
+          "reps": [
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 69,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 40,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "prime",
+            "problems"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 45,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "line",
+            "algebra",
+            "element",
+            "subgroup",
+            "field"
+          ],
+          "npmi": -0.12160780082073927,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_9556.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 77,
+          "terms": [
+            "real",
+            "field",
+            "space",
+            "vector",
+            "linear",
+            "sandwich",
+            "metric",
+            "riemann"
+          ],
+          "npmi": -0.09497773562672186,
+          "reps": [
+            "math_meme_5959.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_4105.jpg",
+            "math_meme_9123.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 8,
+      "docs": 410,
+      "mean_npmi": -0.27170682478194,
+      "reconstruction_error": 17.653031649126813,
+      "lsa_silhouette": 0.17383764416433106,
+      "nmf_lsa_ami": 0.5470157602334742,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 34,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset",
+            "exercise",
+            "series",
+            "induction"
+          ],
+          "npmi": -0.5126908351886276,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 71,
+          "terms": [
+            "set",
+            "closed",
+            "open",
+            "category",
+            "ring",
+            "infinity",
+            "subset",
+            "cantor"
+          ],
+          "npmi": -0.2980323300421717,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 42,
+          "terms": [
+            "function",
+            "continuity",
+            "point",
+            "topology",
+            "limit",
+            "subset",
+            "series",
+            "differentiable"
+          ],
+          "npmi": -0.2348825927435298,
+          "reps": [
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 66,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 40,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "problems",
+            "prime"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 41,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "line",
+            "algebra",
+            "element",
+            "subgroup",
+            "field"
+          ],
+          "npmi": -0.12160780082073927,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_9556.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 75,
+          "terms": [
+            "real",
+            "field",
+            "space",
+            "vector",
+            "linear",
+            "sandwich",
+            "metric",
+            "riemann"
+          ],
+          "npmi": -0.09497773562672186,
+          "reps": [
+            "math_meme_5959.jpg",
+            "math_meme_4105.jpg",
+            "math_meme_3042.jpg",
+            "math_meme_9123.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 41,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "infinite",
+            "analysis",
+            "complex_analysis"
+          ],
+          "npmi": -0.5044064474805355,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_9330.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 9,
+      "docs": 410,
+      "mean_npmi": -0.2579176064060636,
+      "reconstruction_error": 17.429119388987257,
+      "lsa_silhouette": 0.18053327468125185,
+      "nmf_lsa_ami": 0.5089031986809165,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 32,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset",
+            "exercise",
+            "series",
+            "induction"
+          ],
+          "npmi": -0.5126908351886276,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 69,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "category",
+            "infinity",
+            "cantor",
+            "subset"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 41,
+          "terms": [
+            "function",
+            "continuity",
+            "point",
+            "topology",
+            "limit",
+            "subset",
+            "series",
+            "differentiable"
+          ],
+          "npmi": -0.2348825927435298,
+          "reps": [
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 68,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 40,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "prime",
+            "problems"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 36,
+          "terms": [
+            "group",
+            "topology",
+            "axiom",
+            "subgroup",
+            "ring",
+            "line",
+            "element",
+            "special"
+          ],
+          "npmi": -0.21869116186823348,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9556.jpg",
+            "math_meme_9497.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 32,
+          "terms": [
+            "real",
+            "sandwich",
+            "riemann",
+            "function",
+            "lim",
+            "field",
+            "equation",
+            "metric"
+          ],
+          "npmi": -0.2246462032010717,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6033.jpg",
+            "math_meme_4092.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 33,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "infinite",
+            "analysis",
+            "complex_analysis"
+          ],
+          "npmi": -0.5044064474805355,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_9330.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 59,
+          "terms": [
+            "space",
+            "vector",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "closed",
+            "element"
+          ],
+          "npmi": 0.07914796922279187,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_9298.jpg",
+            "math_meme_5515.jpg",
+            "math_meme_4138.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 10,
+      "docs": 410,
+      "mean_npmi": -0.22536014407132235,
+      "reconstruction_error": 17.22176606724298,
+      "lsa_silhouette": 0.2050162863395673,
+      "nmf_lsa_ami": 0.5968685458751916,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 31,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset",
+            "exercise",
+            "series",
+            "induction"
+          ],
+          "npmi": -0.5126908351886276,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 49,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "cantor",
+            "category",
+            "infinity",
+            "subset"
+          ],
+          "npmi": -0.29803233004217156,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 30,
+          "terms": [
+            "function",
+            "continuity",
+            "limit",
+            "differentiable",
+            "subset",
+            "open",
+            "series",
+            "right"
+          ],
+          "npmi": -0.06674136544641206,
+          "reps": [
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 68,
+          "terms": [
+            "number",
+            "sum",
+            "complex",
+            "prime",
+            "integer",
+            "finite",
+            "digit",
+            "equation"
+          ],
+          "npmi": -0.1060924213104446,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_7181.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_8731.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 39,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "prime",
+            "problems"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 29,
+          "terms": [
+            "group",
+            "axiom",
+            "ring",
+            "subgroup",
+            "element",
+            "line",
+            "special",
+            "finite"
+          ],
+          "npmi": -0.15599823528834025,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_7425.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 30,
+          "terms": [
+            "real",
+            "sandwich",
+            "riemann",
+            "lim",
+            "function",
+            "equation",
+            "metric",
+            "field"
+          ],
+          "npmi": -0.2246462032010717,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6033.jpg",
+            "math_meme_4092.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 29,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "infinite",
+            "analysis",
+            "complex_analysis"
+          ],
+          "npmi": -0.5044064474805355,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_9330.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 47,
+          "terms": [
+            "space",
+            "vector",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "closed",
+            "element"
+          ],
+          "npmi": 0.07914796922279187,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_9298.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_5515.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 58,
+          "terms": [
+            "topology",
+            "point",
+            "algebra",
+            "geometry",
+            "category",
+            "metric",
+            "line",
+            "analysis"
+          ],
+          "npmi": -0.16317713693566158,
+          "reps": [
+            "math_meme_6868.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6434.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 11,
+      "docs": 410,
+      "mean_npmi": -0.22323139830745448,
+      "reconstruction_error": 17.02184412834576,
+      "lsa_silhouette": 0.2063171763454946,
+      "nmf_lsa_ami": 0.6165524468604441,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 30,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "line",
+            "subset",
+            "exercise",
+            "induction",
+            "left"
+          ],
+          "npmi": -0.43387136795447995,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 48,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "cantor",
+            "category",
+            "infinity",
+            "subset"
+          ],
+          "npmi": -0.29803233004217156,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 29,
+          "terms": [
+            "function",
+            "continuity",
+            "limit",
+            "differentiable",
+            "subset",
+            "open",
+            "right",
+            "series"
+          ],
+          "npmi": -0.06674136544641208,
+          "reps": [
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 43,
+          "terms": [
+            "number",
+            "complex",
+            "finite",
+            "equation",
+            "mohamed",
+            "infinity",
+            "prime",
+            "end"
+          ],
+          "npmi": -0.17921581884579912,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4020.jpg",
+            "math_meme_9396.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 39,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "problems",
+            "prime"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 28,
+          "terms": [
+            "group",
+            "axiom",
+            "ring",
+            "subgroup",
+            "element",
+            "line",
+            "special",
+            "finite"
+          ],
+          "npmi": -0.15599823528834025,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_7425.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 30,
+          "terms": [
+            "real",
+            "sandwich",
+            "riemann",
+            "lim",
+            "function",
+            "equation",
+            "field",
+            "metric"
+          ],
+          "npmi": -0.2246462032010717,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6033.jpg",
+            "math_meme_4092.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 28,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "infinite",
+            "analysis",
+            "complex_analysis"
+          ],
+          "npmi": -0.5044064474805355,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_9330.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 44,
+          "terms": [
+            "space",
+            "vector",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "closed",
+            "element"
+          ],
+          "npmi": 0.07914796922279187,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_9298.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_5515.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 56,
+          "terms": [
+            "topology",
+            "point",
+            "algebra",
+            "geometry",
+            "category",
+            "metric",
+            "line",
+            "analysis"
+          ],
+          "npmi": -0.16317713693566158,
+          "reps": [
+            "math_meme_6868.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6434.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 35,
+          "terms": [
+            "sum",
+            "integer",
+            "prime",
+            "infinite",
+            "series",
+            "natural_number",
+            "digit",
+            "calculus"
+          ],
+          "npmi": -0.2076400103675687,
+          "reps": [
+            "math_meme_5688.jpg",
+            "math_meme_1373.jpg",
+            "math_meme_8980.jpg",
+            "math_meme_4895.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "math_3x",
+      "k": 12,
+      "docs": 410,
+      "mean_npmi": -0.23077002230493335,
+      "reconstruction_error": 16.82397170179517,
+      "lsa_silhouette": 0.21041819219298177,
+      "nmf_lsa_ami": 0.5763657834727413,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 30,
+          "terms": [
+            "proof",
+            "analysis",
+            "riemann_hypothesis",
+            "subset",
+            "exercise",
+            "line",
+            "induction",
+            "left"
+          ],
+          "npmi": -0.43387136795447984,
+          "reps": [
+            "math_meme_9110.jpg",
+            "math_meme_5868.jpg",
+            "math_meme_5349.jpg",
+            "math_meme_1368.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 46,
+          "terms": [
+            "set",
+            "open",
+            "closed",
+            "ring",
+            "category",
+            "cantor",
+            "infinity",
+            "subset"
+          ],
+          "npmi": -0.2980323300421716,
+          "reps": [
+            "math_meme_4122.jpg",
+            "math_meme_2798.jpg",
+            "math_meme_1249.jpg",
+            "math_meme_9637.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 24,
+          "terms": [
+            "function",
+            "continuity",
+            "limit",
+            "differentiable",
+            "open",
+            "subset",
+            "right",
+            "series"
+          ],
+          "npmi": -0.06674136544641204,
+          "reps": [
+            "math_meme_8828.jpg",
+            "math_meme_8051.jpg",
+            "math_meme_5200.jpg",
+            "math_meme_8401.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 43,
+          "terms": [
+            "number",
+            "complex",
+            "finite",
+            "equation",
+            "mohamed",
+            "infinity",
+            "prime",
+            "end"
+          ],
+          "npmi": -0.17921581884579912,
+          "reps": [
+            "math_meme_8366.jpg",
+            "math_meme_8372.jpg",
+            "math_meme_4020.jpg",
+            "math_meme_9396.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 39,
+          "terms": [
+            "theorem",
+            "fermat",
+            "finite",
+            "open",
+            "closed",
+            "basic",
+            "problems",
+            "prime"
+          ],
+          "npmi": -0.3009644350427499,
+          "reps": [
+            "math_meme_4817.jpg",
+            "math_meme_8773.jpg",
+            "math_meme_7686.jpg",
+            "math_meme_9295.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 27,
+          "terms": [
+            "group",
+            "axiom",
+            "ring",
+            "subgroup",
+            "element",
+            "special",
+            "finite",
+            "cyclic"
+          ],
+          "npmi": -0.031250401114965666,
+          "reps": [
+            "math_meme_9588.jpg",
+            "math_meme_7315.jpg",
+            "math_meme_9497.jpg",
+            "math_meme_7425.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 28,
+          "terms": [
+            "real",
+            "sandwich",
+            "riemann",
+            "lim",
+            "function",
+            "equation",
+            "metric",
+            "field"
+          ],
+          "npmi": -0.2246462032010717,
+          "reps": [
+            "math_meme_4105.jpg",
+            "math_meme_3835.jpg",
+            "math_meme_6033.jpg",
+            "math_meme_4092.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 28,
+          "terms": [
+            "integral",
+            "riemann",
+            "measure",
+            "derivative",
+            "limit",
+            "infinite",
+            "analysis",
+            "complex_analysis"
+          ],
+          "npmi": -0.5044064474805355,
+          "reps": [
+            "math_meme_9843.jpg",
+            "math_meme_8584.jpg",
+            "math_meme_1452.jpg",
+            "math_meme_9330.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 44,
+          "terms": [
+            "space",
+            "vector",
+            "field",
+            "linear",
+            "multiplication",
+            "matrix",
+            "closed",
+            "element"
+          ],
+          "npmi": 0.07914796922279187,
+          "reps": [
+            "math_meme_9528.jpg",
+            "math_meme_4138.jpg",
+            "math_meme_9298.jpg",
+            "math_meme_5515.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 33,
+          "terms": [
+            "topology",
+            "algebra",
+            "geometry",
+            "metric",
+            "category",
+            "analysis",
+            "differential",
+            "series"
+          ],
+          "npmi": -0.11121624730001602,
+          "reps": [
+            "math_meme_6868.jpg",
+            "math_meme_2797.jpg",
+            "math_meme_820.jpg",
+            "math_meme_6434.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 34,
+          "terms": [
+            "sum",
+            "integer",
+            "prime",
+            "series",
+            "infinite",
+            "natural_number",
+            "digit",
+            "calculus"
+          ],
+          "npmi": -0.2076400103675687,
+          "reps": [
+            "math_meme_1373.jpg",
+            "math_meme_5688.jpg",
+            "math_meme_8980.jpg",
+            "math_meme_4895.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 34,
+          "terms": [
+            "point",
+            "line",
+            "infinite",
+            "metric_space",
+            "subset",
+            "derivative",
+            "graph",
+            "geometry"
+          ],
+          "npmi": -0.4904036100862218,
+          "reps": [
+            "math_meme_2671.jpg",
+            "math_meme_5604.jpg",
+            "math_meme_7837.jpg",
+            "math_meme_1211.jpg"
+          ]
+        }
+      ]
+    }
+  ]
+}

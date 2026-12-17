@@ -1,0 +1,7 @@
+OCR 1993 prose docs 1383 math docs 410
+./output/png/lda_matplotlib_evidence/01_k3_topic_word_probabilities.png
+./output/png/lda_matplotlib_evidence/02_k2_actual_topic_words.png
+./output/png/lda_matplotlib_evidence/03_heldout_perplexity.png
+./output/png/lda_matplotlib_evidence/04_topic_quality_npmi.png
+./output/png/lda_matplotlib_evidence/05_human_review_examples.png
+./output/png/lda_matplotlib_evidence/06_final_choice_tradeoff.png

@@ -1,0 +1,425 @@
+[
+  {
+    "weight": 0.05,
+    "topics": [
+      {
+        "n": 112,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_cosine",
+          "math_mapping",
+          "math_summation",
+          "math_integral",
+          "math_tangent",
+          "math_infinity",
+          "math_approximation",
+          "math_alpha"
+        ],
+        "math_top10": 10,
+        "reps": [
+          "math_meme_1763.jpg",
+          "math_meme_1892.jpg",
+          "math_meme_2335.jpg"
+        ]
+      },
+      {
+        "n": 234,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_integral",
+          "math_infinity",
+          "math_sine",
+          "math_cosine",
+          "math_summation",
+          "theorem",
+          "math_sigma"
+        ],
+        "math_top10": 9,
+        "reps": [
+          "math_meme_2925.jpg",
+          "math_meme_2872.jpg",
+          "math_meme_1967.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 0.1,
+    "topics": [
+      {
+        "n": 112,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_cosine",
+          "math_summation",
+          "math_integral",
+          "math_tangent",
+          "math_infinity",
+          "math_alpha",
+          "math_approximation"
+        ],
+        "math_top10": 10,
+        "reps": [
+          "math_meme_1382.jpg",
+          "math_meme_2928.jpg",
+          "math_meme_2682.jpg"
+        ]
+      },
+      {
+        "n": 234,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_integral",
+          "math_infinity",
+          "math_sine",
+          "math_cosine",
+          "theorem",
+          "solve",
+          "math_summation"
+        ],
+        "math_top10": 8,
+        "reps": [
+          "math_meme_2925.jpg",
+          "math_meme_2872.jpg",
+          "math_meme_1967.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 0.2,
+    "topics": [
+      {
+        "n": 120,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_cosine",
+          "math_summation",
+          "math_integral",
+          "math_infinity",
+          "math_tangent",
+          "math_alpha",
+          "dimensional"
+        ],
+        "math_top10": 9,
+        "reps": [
+          "math_meme_2335.jpg",
+          "math_meme_2928.jpg",
+          "math_meme_170.jpg"
+        ]
+      },
+      {
+        "n": 226,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_integral",
+          "math_sine",
+          "math_infinity",
+          "math_cosine",
+          "theorem",
+          "math_pi",
+          "solve"
+        ],
+        "math_top10": 8,
+        "reps": [
+          "math_meme_2925.jpg",
+          "math_meme_2764.jpg",
+          "math_meme_2872.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 0.3,
+    "topics": [
+      {
+        "n": 122,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_cosine",
+          "math_summation",
+          "math_integral",
+          "math_infinity",
+          "math_tangent",
+          "dimensional",
+          "infinity"
+        ],
+        "math_top10": 8,
+        "reps": [
+          "math_meme_2104.jpg",
+          "math_meme_2928.jpg",
+          "math_meme_1892.jpg"
+        ]
+      },
+      {
+        "n": 224,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_sine",
+          "math_cosine",
+          "math_integral",
+          "math_infinity",
+          "math_pi",
+          "theorem",
+          "solve"
+        ],
+        "math_top10": 8,
+        "reps": [
+          "math_meme_2764.jpg",
+          "math_meme_2925.jpg",
+          "math_meme_2872.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 0.45,
+    "topics": [
+      {
+        "n": 126,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_summation",
+          "math_integral",
+          "math_cosine",
+          "math_infinity",
+          "going",
+          "infinity",
+          "series"
+        ],
+        "math_top10": 7,
+        "reps": [
+          "math_meme_1441.jpg",
+          "math_meme_170.jpg",
+          "math_meme_1175.jpg"
+        ]
+      },
+      {
+        "n": 220,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_sine",
+          "math_cosine",
+          "math_infinity",
+          "math_integral",
+          "math_pi",
+          "theorem",
+          "math_alpha"
+        ],
+        "math_top10": 9,
+        "reps": [
+          "math_meme_2764.jpg",
+          "math_meme_2925.jpg",
+          "math_meme_2872.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 0.7,
+    "topics": [
+      {
+        "n": 134,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_summation",
+          "math_integral",
+          "math_cosine",
+          "going",
+          "math_infinity",
+          "series",
+          "infinity"
+        ],
+        "math_top10": 7,
+        "reps": [
+          "math_meme_2487.jpg",
+          "math_meme_2928.jpg",
+          "math_meme_2104.jpg"
+        ]
+      },
+      {
+        "n": 212,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_sine",
+          "math_cosine",
+          "math_infinity",
+          "math_integral",
+          "math_pi",
+          "math_alpha",
+          "math_summation"
+        ],
+        "math_top10": 10,
+        "reps": [
+          "math_meme_2764.jpg",
+          "math_meme_2925.jpg",
+          "math_meme_1967.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 1,
+    "topics": [
+      {
+        "n": 140,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_summation",
+          "math_integral",
+          "going",
+          "math_cosine",
+          "did",
+          "series",
+          "infinity"
+        ],
+        "math_top10": 6,
+        "reps": [
+          "math_meme_2487.jpg",
+          "math_meme_264.jpg",
+          "math_meme_1382.jpg"
+        ]
+      },
+      {
+        "n": 206,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_theta",
+          "math_sine",
+          "math_cosine",
+          "math_infinity",
+          "math_pi",
+          "math_integral",
+          "math_alpha",
+          "math_summation"
+        ],
+        "math_top10": 10,
+        "reps": [
+          "math_meme_2925.jpg",
+          "math_meme_2764.jpg",
+          "math_meme_1967.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 1.5,
+    "topics": [
+      {
+        "n": 141,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_summation",
+          "math_integral",
+          "going",
+          "did",
+          "math_cosine",
+          "equal",
+          "series"
+        ],
+        "math_top10": 6,
+        "reps": [
+          "math_meme_170.jpg",
+          "math_meme_1763.jpg",
+          "math_meme_2928.jpg"
+        ]
+      },
+      {
+        "n": 205,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_pi",
+          "math_theta",
+          "math_infinity",
+          "math_sine",
+          "math_cosine",
+          "math_integral",
+          "math_summation",
+          "math_alpha"
+        ],
+        "math_top10": 10,
+        "reps": [
+          "math_meme_2925.jpg",
+          "math_meme_1967.jpg",
+          "math_meme_2872.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "weight": 2,
+    "topics": [
+      {
+        "n": 138,
+        "terms": [
+          "math_fraction",
+          "math_pi",
+          "math_mapping",
+          "math_summation",
+          "math_integral",
+          "going",
+          "did",
+          "equal",
+          "square",
+          "math_cosine"
+        ],
+        "math_top10": 6,
+        "reps": [
+          "math_meme_1441.jpg",
+          "math_meme_170.jpg",
+          "math_meme_2104.jpg"
+        ]
+      },
+      {
+        "n": 208,
+        "terms": [
+          "math_square_root",
+          "math_multiplication",
+          "math_pi",
+          "math_infinity",
+          "math_theta",
+          "math_sine",
+          "math_cosine",
+          "math_integral",
+          "math_summation",
+          "math_alpha"
+        ],
+        "math_top10": 10,
+        "reps": [
+          "math_meme_2925.jpg",
+          "math_meme_2872.jpg",
+          "math_meme_1967.jpg"
+        ]
+      }
+    ]
+  }
+]

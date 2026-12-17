@@ -1,0 +1,515 @@
+{
+  "sampling": "Top posterior and one seeded random image per topic; seed=4200+k; same 410-image corpus",
+  "rows": [
+    {
+      "k": 2,
+      "topic": 0,
+      "role": "top_probability",
+      "file": "math_meme_6676.jpg",
+      "ocr_words": 320,
+      "probability": 0.987,
+      "top_terms": [
+        "proof",
+        "theorem",
+        "number",
+        "sum",
+        "real"
+      ]
+    },
+    {
+      "k": 2,
+      "topic": 0,
+      "role": "random",
+      "file": "math_meme_9134.jpg",
+      "ocr_words": 78,
+      "probability": 0.944,
+      "top_terms": [
+        "proof",
+        "theorem",
+        "number",
+        "sum",
+        "real"
+      ]
+    },
+    {
+      "k": 2,
+      "topic": 1,
+      "role": "top_probability",
+      "file": "math_meme_8891.jpg",
+      "ocr_words": 226,
+      "probability": 0.985,
+      "top_terms": [
+        "set",
+        "function",
+        "space",
+        "group",
+        "number"
+      ]
+    },
+    {
+      "k": 2,
+      "topic": 1,
+      "role": "random",
+      "file": "math_meme_2770.jpg",
+      "ocr_words": 135,
+      "probability": 0.966,
+      "top_terms": [
+        "set",
+        "function",
+        "space",
+        "group",
+        "number"
+      ]
+    },
+    {
+      "k": 3,
+      "topic": 0,
+      "role": "top_probability",
+      "file": "math_meme_6676.jpg",
+      "ocr_words": 320,
+      "probability": 0.984,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "number",
+        "prove",
+        "sum"
+      ]
+    },
+    {
+      "k": 3,
+      "topic": 0,
+      "role": "random",
+      "file": "math_meme_9295.jpg",
+      "ocr_words": 48,
+      "probability": 0.898,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "number",
+        "prove",
+        "sum"
+      ]
+    },
+    {
+      "k": 3,
+      "topic": 1,
+      "role": "top_probability",
+      "file": "math_meme_6584.jpg",
+      "ocr_words": 283,
+      "probability": 0.984,
+      "top_terms": [
+        "group",
+        "topology",
+        "set",
+        "finite",
+        "number"
+      ]
+    },
+    {
+      "k": 3,
+      "topic": 1,
+      "role": "random",
+      "file": "math_meme_492.jpg",
+      "ocr_words": 68,
+      "probability": 0.927,
+      "top_terms": [
+        "group",
+        "topology",
+        "set",
+        "finite",
+        "number"
+      ]
+    },
+    {
+      "k": 3,
+      "topic": 2,
+      "role": "top_probability",
+      "file": "math_meme_8891.jpg",
+      "ocr_words": 226,
+      "probability": 0.981,
+      "top_terms": [
+        "set",
+        "proof",
+        "function",
+        "let",
+        "integral"
+      ]
+    },
+    {
+      "k": 3,
+      "topic": 2,
+      "role": "random",
+      "file": "math_meme_8135.jpg",
+      "ocr_words": 21,
+      "probability": 0.9,
+      "top_terms": [
+        "set",
+        "proof",
+        "function",
+        "let",
+        "integral"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 0,
+      "role": "top_probability",
+      "file": "math_meme_9509.jpg",
+      "ocr_words": 128,
+      "probability": 0.966,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "real",
+        "suppose",
+        "case"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 0,
+      "role": "random",
+      "file": "math_meme_5050.jpg",
+      "ocr_words": 29,
+      "probability": 0.908,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "real",
+        "suppose",
+        "case"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 1,
+      "role": "top_probability",
+      "file": "math_meme_6343.jpg",
+      "ocr_words": 256,
+      "probability": 0.97,
+      "top_terms": [
+        "group",
+        "topology",
+        "field",
+        "algebra",
+        "set"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 1,
+      "role": "random",
+      "file": "math_meme_9371.jpg",
+      "ocr_words": 120,
+      "probability": 0.954,
+      "top_terms": [
+        "group",
+        "topology",
+        "field",
+        "algebra",
+        "set"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 2,
+      "role": "top_probability",
+      "file": "math_meme_6676.jpg",
+      "ocr_words": 320,
+      "probability": 0.98,
+      "top_terms": [
+        "set",
+        "integral",
+        "space",
+        "look",
+        "doesn"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 2,
+      "role": "random",
+      "file": "math_meme_7010.jpg",
+      "ocr_words": 25,
+      "probability": 0.885,
+      "top_terms": [
+        "set",
+        "integral",
+        "space",
+        "look",
+        "doesn"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 3,
+      "role": "top_probability",
+      "file": "math_meme_6397.jpg",
+      "ocr_words": 441,
+      "probability": 0.98,
+      "top_terms": [
+        "proof",
+        "theorem",
+        "set",
+        "given",
+        "number"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 3,
+      "role": "random",
+      "file": "math_meme_7234.jpg",
+      "ocr_words": 36,
+      "probability": 0.694,
+      "top_terms": [
+        "proof",
+        "theorem",
+        "set",
+        "given",
+        "number"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 4,
+      "role": "top_probability",
+      "file": "math_meme_2556.jpg",
+      "ocr_words": 301,
+      "probability": 0.978,
+      "top_terms": [
+        "number",
+        "integral",
+        "field",
+        "point",
+        "measure"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 4,
+      "role": "random",
+      "file": "math_meme_1364.jpg",
+      "ocr_words": 109,
+      "probability": 0.869,
+      "top_terms": [
+        "number",
+        "integral",
+        "field",
+        "point",
+        "measure"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 5,
+      "role": "top_probability",
+      "file": "math_meme_7337.jpg",
+      "ocr_words": 196,
+      "probability": 0.969,
+      "top_terms": [
+        "proof",
+        "number",
+        "function",
+        "sum",
+        "let"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 5,
+      "role": "random",
+      "file": "math_meme_8401.jpg",
+      "ocr_words": 26,
+      "probability": 0.898,
+      "top_terms": [
+        "proof",
+        "number",
+        "function",
+        "sum",
+        "let"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 6,
+      "role": "top_probability",
+      "file": "math_meme_2946.jpg",
+      "ocr_words": 274,
+      "probability": 0.975,
+      "top_terms": [
+        "function",
+        "real",
+        "set",
+        "vector",
+        "prove"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 6,
+      "role": "random",
+      "file": "math_meme_9340.jpg",
+      "ocr_words": 73,
+      "probability": 0.935,
+      "top_terms": [
+        "function",
+        "real",
+        "set",
+        "vector",
+        "prove"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 7,
+      "role": "top_probability",
+      "file": "math_meme_6584.jpg",
+      "ocr_words": 283,
+      "probability": 0.98,
+      "top_terms": [
+        "make",
+        "number",
+        "infinite",
+        "theorem",
+        "new"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 7,
+      "role": "random",
+      "file": "math_meme_2186.jpg",
+      "ocr_words": 130,
+      "probability": 0.962,
+      "top_terms": [
+        "make",
+        "number",
+        "infinite",
+        "theorem",
+        "new"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 8,
+      "role": "top_probability",
+      "file": "math_meme_7540.jpg",
+      "ocr_words": 120,
+      "probability": 0.958,
+      "top_terms": [
+        "riemann",
+        "sum",
+        "space",
+        "non",
+        "proof"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 8,
+      "role": "random",
+      "file": "math_meme_9843.jpg",
+      "ocr_words": 14,
+      "probability": 0.51,
+      "top_terms": [
+        "riemann",
+        "sum",
+        "space",
+        "non",
+        "proof"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 9,
+      "role": "top_probability",
+      "file": "math_meme_3956.jpg",
+      "ocr_words": 283,
+      "probability": 0.978,
+      "top_terms": [
+        "analysis",
+        "function",
+        "type",
+        "proof",
+        "differential"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 9,
+      "role": "random",
+      "file": "math_meme_2797.jpg",
+      "ocr_words": 30,
+      "probability": 0.696,
+      "top_terms": [
+        "analysis",
+        "function",
+        "type",
+        "proof",
+        "differential"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 10,
+      "role": "top_probability",
+      "file": "math_meme_9683.jpg",
+      "ocr_words": 313,
+      "probability": 0.976,
+      "top_terms": [
+        "set",
+        "number",
+        "proof",
+        "open",
+        "subset"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 10,
+      "role": "random",
+      "file": "math_meme_9771.jpg",
+      "ocr_words": 48,
+      "probability": 0.483,
+      "top_terms": [
+        "set",
+        "number",
+        "proof",
+        "open",
+        "subset"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 11,
+      "role": "top_probability",
+      "file": "math_meme_3022.jpg",
+      "ocr_words": 334,
+      "probability": 0.986,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "finite",
+        "fermat",
+        "set_theory"
+      ]
+    },
+    {
+      "k": 12,
+      "topic": 11,
+      "role": "random",
+      "file": "math_meme_5483.jpg",
+      "ocr_words": 42,
+      "probability": 0.885,
+      "top_terms": [
+        "theorem",
+        "proof",
+        "finite",
+        "fermat",
+        "set_theory"
+      ]
+    }
+  ]
+}

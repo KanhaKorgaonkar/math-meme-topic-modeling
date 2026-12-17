@@ -1,0 +1,18 @@
+documents 94
+KMeans 5 0.0717
+lda 5
+nmf 5
+KMeans 10 0.0489
+lda 10
+nmf 10
+KMeans 15 0.0525
+lda 15
+nmf 15
+KMeans 20 0.0752
+lda 20
+nmf 20
+Starting BERTopic
+BERTopic 15 topics 3 outliers 10
+BERTopic 30 topics 1 outliers 94
+BERTopic 50 topics 1 outliers 94
+Saved 15 runs

@@ -1,0 +1,1710 @@
+{
+  "source": "Same 410 math-rich Tesseract OCR texts, baseline LDA setting",
+  "runs": [
+    {
+      "k": 2,
+      "heldout_perplexity": 2444.8081531212056,
+      "mean_npmi": 0.04372921655605576,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 192,
+          "terms": [
+            "proof",
+            "theorem",
+            "number",
+            "sum",
+            "real",
+            "prove",
+            "given",
+            "set"
+          ],
+          "npmi": 0.011193214610989363,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_2556.jpg",
+            "math_meme_2537.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 218,
+          "terms": [
+            "set",
+            "function",
+            "space",
+            "group",
+            "number",
+            "topology",
+            "finite",
+            "let"
+          ],
+          "npmi": 0.07626521850112215,
+          "reps": [
+            "math_meme_8891.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_3956.jpg",
+            "math_meme_4131.jpg"
+          ]
+        }
+      ],
+      "seconds": 2.0
+    },
+    {
+      "k": 3,
+      "heldout_perplexity": 4475.287829390545,
+      "mean_npmi": 0.047599951151640035,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 131,
+          "terms": [
+            "theorem",
+            "proof",
+            "number",
+            "prove",
+            "sum",
+            "real",
+            "function",
+            "prime"
+          ],
+          "npmi": 0.0487045343369006,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_9509.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 151,
+          "terms": [
+            "group",
+            "topology",
+            "set",
+            "finite",
+            "number",
+            "function",
+            "point",
+            "let"
+          ],
+          "npmi": 0.05315109172982251,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_9170.jpg",
+            "math_meme_6343.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 128,
+          "terms": [
+            "set",
+            "proof",
+            "function",
+            "let",
+            "integral",
+            "non",
+            "number",
+            "given"
+          ],
+          "npmi": 0.040944227388196995,
+          "reps": [
+            "math_meme_8891.jpg",
+            "math_meme_2556.jpg",
+            "math_meme_3956.jpg",
+            "math_meme_9686.jpg"
+          ]
+        }
+      ],
+      "seconds": 2.2
+    },
+    {
+      "k": 4,
+      "heldout_perplexity": 8002.273132819874,
+      "mean_npmi": 0.02328477730753368,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 80,
+          "terms": [
+            "proof",
+            "theorem",
+            "real",
+            "function",
+            "prove",
+            "does",
+            "space",
+            "left"
+          ],
+          "npmi": 0.11143677864289288,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 130,
+          "terms": [
+            "topology",
+            "set",
+            "group",
+            "number",
+            "finite",
+            "space",
+            "function",
+            "field"
+          ],
+          "npmi": 0.06335788208944,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_2395.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 98,
+          "terms": [
+            "set",
+            "function",
+            "integral",
+            "proof",
+            "number",
+            "space",
+            "ring",
+            "given"
+          ],
+          "npmi": -0.045749606816626494,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_5017.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 102,
+          "terms": [
+            "number",
+            "set",
+            "proof",
+            "theorem",
+            "true",
+            "analysis",
+            "example",
+            "prime"
+          ],
+          "npmi": -0.03590594468557167,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_6584.jpg",
+            "math_meme_9273.jpg",
+            "math_meme_2537.jpg"
+          ]
+        }
+      ],
+      "seconds": 2.0
+    },
+    {
+      "k": 5,
+      "heldout_perplexity": 12735.03857395444,
+      "mean_npmi": -0.0582681063111923,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 60,
+          "terms": [
+            "proof",
+            "theorem",
+            "function",
+            "real",
+            "views",
+            "number",
+            "suppose",
+            "does"
+          ],
+          "npmi": -0.04743563813503836,
+          "reps": [
+            "math_meme_6182.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_9509.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 93,
+          "terms": [
+            "group",
+            "let",
+            "function",
+            "set",
+            "field",
+            "topology",
+            "riemann",
+            "non"
+          ],
+          "npmi": -0.001302071521363583,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_9170.jpg",
+            "math_meme_6343.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 94,
+          "terms": [
+            "set",
+            "space",
+            "function",
+            "proof",
+            "closed",
+            "define",
+            "structure",
+            "given"
+          ],
+          "npmi": -0.05508592793022853,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_5017.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 84,
+          "terms": [
+            "number",
+            "proof",
+            "theorem",
+            "set",
+            "sum",
+            "true",
+            "prove",
+            "prime"
+          ],
+          "npmi": 0.07349628879126076,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_6584.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_5398.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 79,
+          "terms": [
+            "number",
+            "integral",
+            "set",
+            "infinity",
+            "real",
+            "algebra",
+            "point",
+            "complex"
+          ],
+          "npmi": -0.26101318276059177,
+          "reps": [
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_2770.jpg",
+            "math_meme_2186.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.8
+    },
+    {
+      "k": 6,
+      "heldout_perplexity": 20393.087032088883,
+      "mean_npmi": -0.014255256019455919,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 44,
+          "terms": [
+            "theorem",
+            "proof",
+            "real",
+            "does",
+            "point",
+            "function",
+            "field",
+            "called"
+          ],
+          "npmi": 0.04764000867691217,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_2611.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 93,
+          "terms": [
+            "set",
+            "group",
+            "topology",
+            "function",
+            "finite",
+            "space",
+            "open",
+            "let"
+          ],
+          "npmi": 0.09260746152089601,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_6335.jpg",
+            "math_meme_2395.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 80,
+          "terms": [
+            "set",
+            "vector",
+            "integral",
+            "space",
+            "number",
+            "non",
+            "proof",
+            "prove"
+          ],
+          "npmi": -0.043955197319386026,
+          "reps": [
+            "math_meme_9686.jpg",
+            "math_meme_1291.jpg",
+            "math_meme_6259.jpg",
+            "math_meme_6085.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 71,
+          "terms": [
+            "theorem",
+            "proof",
+            "number",
+            "set",
+            "prime",
+            "prove",
+            "given",
+            "true"
+          ],
+          "npmi": 0.08023929742591986,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_6584.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_5398.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 63,
+          "terms": [
+            "number",
+            "integral",
+            "geometry",
+            "set",
+            "algebra",
+            "point",
+            "infinity",
+            "measure"
+          ],
+          "npmi": -0.18615612727954492,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_6523.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 59,
+          "terms": [
+            "proof",
+            "function",
+            "continuity",
+            "number",
+            "subset",
+            "left",
+            "exists",
+            "sum"
+          ],
+          "npmi": -0.07590697914153262,
+          "reps": [
+            "math_meme_1932.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_5778.jpg",
+            "math_meme_7928.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.7
+    },
+    {
+      "k": 7,
+      "heldout_perplexity": 28947.018327083748,
+      "mean_npmi": -0.0319640804747842,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 45,
+          "terms": [
+            "theorem",
+            "proof",
+            "real",
+            "suppose",
+            "perfect",
+            "solution",
+            "does",
+            "little"
+          ],
+          "npmi": -0.04683820580376339,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_9701.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 84,
+          "terms": [
+            "topology",
+            "set",
+            "group",
+            "finite",
+            "algebra",
+            "closed",
+            "number",
+            "field"
+          ],
+          "npmi": -0.041443166725690206,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_8171.jpg",
+            "math_meme_2395.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 62,
+          "terms": [
+            "set",
+            "integral",
+            "let",
+            "space",
+            "look",
+            "linear",
+            "ring",
+            "proof"
+          ],
+          "npmi": -0.21574867575282994,
+          "reps": [
+            "math_meme_9686.jpg",
+            "math_meme_1227.jpg",
+            "math_meme_6085.jpg",
+            "math_meme_3794.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 58,
+          "terms": [
+            "theorem",
+            "number",
+            "set",
+            "proof",
+            "prove",
+            "prime",
+            "true",
+            "given"
+          ],
+          "npmi": 0.08023929742591986,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_6522.jpg",
+            "math_meme_6328.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 47,
+          "terms": [
+            "number",
+            "set",
+            "geometry",
+            "integral",
+            "infinity",
+            "point",
+            "complex",
+            "infinite"
+          ],
+          "npmi": -0.16901855289812087,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_6523.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 57,
+          "terms": [
+            "proof",
+            "number",
+            "left",
+            "sum",
+            "mathematician",
+            "exercise",
+            "power",
+            "integer"
+          ],
+          "npmi": 0.0085372825289929,
+          "reps": [
+            "math_meme_5017.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_7615.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 57,
+          "terms": [
+            "function",
+            "real",
+            "space",
+            "riemann",
+            "non",
+            "vector",
+            "follows",
+            "form"
+          ],
+          "npmi": 0.1605234579020023,
+          "reps": [
+            "math_meme_6642.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_5778.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.6
+    },
+    {
+      "k": 8,
+      "heldout_perplexity": 44106.3751297877,
+      "mean_npmi": -0.06014846709237171,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 42,
+          "terms": [
+            "theorem",
+            "proof",
+            "does",
+            "number",
+            "integral",
+            "suppose",
+            "field",
+            "solution"
+          ],
+          "npmi": -0.053829576235097244,
+          "reps": [
+            "math_meme_6182.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_2611.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 71,
+          "terms": [
+            "group",
+            "set",
+            "field",
+            "topology",
+            "let",
+            "number",
+            "closed",
+            "example"
+          ],
+          "npmi": -0.04236712291854356,
+          "reps": [
+            "math_meme_6343.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_2395.jpg",
+            "math_meme_9371.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 55,
+          "terms": [
+            "set",
+            "integral",
+            "structure",
+            "lemma",
+            "given",
+            "proof",
+            "ring",
+            "vector"
+          ],
+          "npmi": -0.09044460391218598,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_1227.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 53,
+          "terms": [
+            "theorem",
+            "number",
+            "set",
+            "proof",
+            "prove",
+            "true",
+            "point",
+            "group"
+          ],
+          "npmi": 0.024834506691423452,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_8171.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 48,
+          "terms": [
+            "set",
+            "number",
+            "integral",
+            "end",
+            "category",
+            "geometry",
+            "point",
+            "algebra"
+          ],
+          "npmi": -0.14851822361271352,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_2770.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 61,
+          "terms": [
+            "proof",
+            "number",
+            "function",
+            "sum",
+            "integer",
+            "continuity",
+            "subset",
+            "left"
+          ],
+          "npmi": -0.11161629912343222,
+          "reps": [
+            "math_meme_7337.jpg",
+            "math_meme_9585.jpg",
+            "math_meme_3692.jpg",
+            "math_meme_4710.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 48,
+          "terms": [
+            "function",
+            "real",
+            "space",
+            "non",
+            "proof",
+            "vector",
+            "prove",
+            "let"
+          ],
+          "npmi": 0.12354589905229323,
+          "reps": [
+            "math_meme_6642.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_6909.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 32,
+          "terms": [
+            "space",
+            "theorem",
+            "years",
+            "new",
+            "number",
+            "set",
+            "topology",
+            "infinite"
+          ],
+          "npmi": -0.18279231668071788,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_3034.jpg",
+            "math_meme_2367.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.6
+    },
+    {
+      "k": 9,
+      "heldout_perplexity": 63397.76565913108,
+      "mean_npmi": -0.03940946616992781,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 30,
+          "terms": [
+            "theorem",
+            "proof",
+            "suppose",
+            "partial",
+            "real",
+            "called",
+            "case",
+            "neutral"
+          ],
+          "npmi": -0.2514261190748506,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_7346.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 62,
+          "terms": [
+            "set",
+            "topology",
+            "group",
+            "closed",
+            "given",
+            "open",
+            "ring",
+            "structure"
+          ],
+          "npmi": -0.06002704998650835,
+          "reps": [
+            "math_meme_1227.jpg",
+            "math_meme_2395.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_9371.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 58,
+          "terms": [
+            "integral",
+            "set",
+            "number",
+            "vector",
+            "linear",
+            "infinite",
+            "riemann",
+            "field"
+          ],
+          "npmi": -0.10677669565147943,
+          "reps": [
+            "math_meme_7540.jpg",
+            "math_meme_5197.jpg",
+            "math_meme_591.jpg",
+            "math_meme_3683.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 55,
+          "terms": [
+            "theorem",
+            "proof",
+            "number",
+            "set",
+            "let",
+            "prove",
+            "given",
+            "fermat"
+          ],
+          "npmi": -0.014937260785911708,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_6328.jpg",
+            "math_meme_4539.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 43,
+          "terms": [
+            "point",
+            "number",
+            "set",
+            "algebra",
+            "false",
+            "true",
+            "geometry",
+            "category"
+          ],
+          "npmi": 0.033138712015325485,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_2770.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 49,
+          "terms": [
+            "proof",
+            "number",
+            "function",
+            "continuity",
+            "let",
+            "sum",
+            "integer",
+            "left"
+          ],
+          "npmi": -0.05112924213217423,
+          "reps": [
+            "math_meme_9273.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_3856.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 47,
+          "terms": [
+            "function",
+            "real",
+            "non",
+            "let",
+            "exists",
+            "prove",
+            "finite",
+            "space"
+          ],
+          "npmi": 0.09007208942196851,
+          "reps": [
+            "math_meme_6642.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_6909.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 28,
+          "terms": [
+            "set",
+            "theorem",
+            "cantor",
+            "number",
+            "space",
+            "infinite",
+            "set_theory",
+            "years"
+          ],
+          "npmi": 0.11743304480109187,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6584.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_2377.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 38,
+          "terms": [
+            "number",
+            "right",
+            "proof",
+            "sum",
+            "series",
+            "order",
+            "set",
+            "mathematicians"
+          ],
+          "npmi": -0.11103267413681184,
+          "reps": [
+            "math_meme_6182.jpg",
+            "math_meme_9686.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_8171.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.6
+    },
+    {
+      "k": 10,
+      "heldout_perplexity": 85474.61460805612,
+      "mean_npmi": -0.016663922757778123,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 39,
+          "terms": [
+            "theorem",
+            "proof",
+            "real",
+            "solution",
+            "does",
+            "number",
+            "prove",
+            "field"
+          ],
+          "npmi": 0.09194028517818521,
+          "reps": [
+            "math_meme_1932.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_2611.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 57,
+          "terms": [
+            "group",
+            "algebra",
+            "field",
+            "topology",
+            "example",
+            "set",
+            "let",
+            "point"
+          ],
+          "npmi": 0.03790271503772693,
+          "reps": [
+            "math_meme_6335.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_6958.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 47,
+          "terms": [
+            "set",
+            "integral",
+            "given",
+            "function",
+            "lebesgue",
+            "sequence",
+            "let",
+            "number"
+          ],
+          "npmi": -0.1359647416480638,
+          "reps": [
+            "math_meme_9686.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_1227.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 35,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "number",
+            "prime",
+            "true",
+            "fermat",
+            "choice"
+          ],
+          "npmi": -0.015497350346093933,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_5398.jpg",
+            "math_meme_4539.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 40,
+          "terms": [
+            "number",
+            "vector",
+            "integral",
+            "set",
+            "field",
+            "linear",
+            "example",
+            "element"
+          ],
+          "npmi": -0.024334380932051865,
+          "reps": [
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_5381.jpg",
+            "math_meme_6611.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 45,
+          "terms": [
+            "set",
+            "proof",
+            "subset",
+            "closed",
+            "integer",
+            "open",
+            "continuity",
+            "function"
+          ],
+          "npmi": 0.06399795376455293,
+          "reps": [
+            "math_meme_3692.jpg",
+            "math_meme_9790.jpg",
+            "math_meme_555.jpg",
+            "math_meme_4774.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 48,
+          "terms": [
+            "function",
+            "real",
+            "proof",
+            "riemann",
+            "non",
+            "prove",
+            "space",
+            "form"
+          ],
+          "npmi": 0.156920502232689,
+          "reps": [
+            "math_meme_6642.jpg",
+            "math_meme_2946.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 25,
+          "terms": [
+            "theorem",
+            "set",
+            "number",
+            "space",
+            "new",
+            "group",
+            "year",
+            "commutative"
+          ],
+          "npmi": -0.15141556346078636,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_6584.jpg",
+            "math_meme_3034.jpg",
+            "math_meme_2377.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 33,
+          "terms": [
+            "number",
+            "set",
+            "geometry",
+            "news",
+            "hypothesis",
+            "riemann",
+            "don",
+            "line"
+          ],
+          "npmi": -0.11187616653344289,
+          "reps": [
+            "math_meme_6328.jpg",
+            "math_meme_6085.jpg",
+            "math_meme_6523.jpg",
+            "math_meme_9649.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 41,
+          "terms": [
+            "number",
+            "space",
+            "finite",
+            "complex",
+            "exists",
+            "group",
+            "sum",
+            "function"
+          ],
+          "npmi": -0.07831248087049647,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_9683.jpg",
+            "math_meme_6182.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.6
+    },
+    {
+      "k": 11,
+      "heldout_perplexity": 117575.21887400479,
+      "mean_npmi": -0.06838783288659668,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 30,
+          "terms": [
+            "theorem",
+            "proof",
+            "suppose",
+            "does",
+            "choice",
+            "given",
+            "case",
+            "real"
+          ],
+          "npmi": 0.07005497682359116,
+          "reps": [
+            "math_meme_6182.jpg",
+            "math_meme_9509.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_2611.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 39,
+          "terms": [
+            "group",
+            "topology",
+            "set",
+            "finite",
+            "given",
+            "proof",
+            "don",
+            "field"
+          ],
+          "npmi": 0.023967094370624165,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_7540.jpg",
+            "math_meme_6958.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 50,
+          "terms": [
+            "set",
+            "integral",
+            "vector",
+            "let",
+            "look",
+            "space",
+            "linear",
+            "multiplication"
+          ],
+          "npmi": -0.21868549956988792,
+          "reps": [
+            "math_meme_1227.jpg",
+            "math_meme_5197.jpg",
+            "math_meme_3683.jpg",
+            "math_meme_1452.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 44,
+          "terms": [
+            "theorem",
+            "proof",
+            "number",
+            "fermat",
+            "prime",
+            "true",
+            "need",
+            "set"
+          ],
+          "npmi": 0.04724638248781061,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_5398.jpg",
+            "math_meme_6328.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 36,
+          "terms": [
+            "geometry",
+            "set",
+            "number",
+            "point",
+            "example",
+            "real",
+            "infinity",
+            "algebra"
+          ],
+          "npmi": -0.1210191423356406,
+          "reps": [
+            "math_meme_2556.jpg",
+            "math_meme_3956.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_4539.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 34,
+          "terms": [
+            "function",
+            "proof",
+            "exists",
+            "space",
+            "set",
+            "right",
+            "integer",
+            "power"
+          ],
+          "npmi": -0.010839005983228392,
+          "reps": [
+            "math_meme_5017.jpg",
+            "math_meme_7337.jpg",
+            "math_meme_2377.jpg",
+            "math_meme_9585.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 42,
+          "terms": [
+            "function",
+            "real",
+            "continuity",
+            "prove",
+            "non",
+            "let",
+            "form",
+            "space"
+          ],
+          "npmi": 0.07918180351284672,
+          "reps": [
+            "math_meme_2946.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_4131.jpg",
+            "math_meme_6335.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 29,
+          "terms": [
+            "infinite",
+            "space",
+            "number",
+            "set",
+            "algebra",
+            "hilbert",
+            "field",
+            "infinity"
+          ],
+          "npmi": -0.1931581305540449,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_6343.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_2367.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 24,
+          "terms": [
+            "riemann",
+            "sum",
+            "integral",
+            "number",
+            "hypothesis",
+            "point",
+            "mathematicians",
+            "news"
+          ],
+          "npmi": -0.25487631112100734,
+          "reps": [
+            "math_meme_6085.jpg",
+            "math_meme_9649.jpg",
+            "math_meme_9783.jpg",
+            "math_meme_9933.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 20,
+          "terms": [
+            "want",
+            "finite",
+            "number",
+            "tell",
+            "going",
+            "actually",
+            "examples",
+            "type"
+          ],
+          "npmi": -0.2702167485952116,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_6642.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_8171.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 62,
+          "terms": [
+            "set",
+            "number",
+            "proof",
+            "subset",
+            "left",
+            "closed",
+            "open",
+            "true"
+          ],
+          "npmi": 0.0960784192115846,
+          "reps": [
+            "math_meme_9683.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_9273.jpg",
+            "math_meme_9170.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.5
+    },
+    {
+      "k": 12,
+      "heldout_perplexity": 149878.7700690424,
+      "mean_npmi": -0.07370854662190297,
+      "topics": [
+        {
+          "topic": 0,
+          "size": 29,
+          "terms": [
+            "theorem",
+            "proof",
+            "real",
+            "suppose",
+            "case",
+            "views",
+            "prove",
+            "point"
+          ],
+          "npmi": 0.019492902436818515,
+          "reps": [
+            "math_meme_9509.jpg",
+            "math_meme_2611.jpg",
+            "math_meme_9701.jpg",
+            "math_meme_2171.jpg"
+          ]
+        },
+        {
+          "topic": 1,
+          "size": 45,
+          "terms": [
+            "group",
+            "topology",
+            "field",
+            "algebra",
+            "set",
+            "don",
+            "vector",
+            "subgroup"
+          ],
+          "npmi": -0.011937229424037188,
+          "reps": [
+            "math_meme_6343.jpg",
+            "math_meme_1401.jpg",
+            "math_meme_7346.jpg",
+            "math_meme_2377.jpg"
+          ]
+        },
+        {
+          "topic": 2,
+          "size": 41,
+          "terms": [
+            "set",
+            "integral",
+            "space",
+            "look",
+            "doesn",
+            "lebesgue",
+            "number",
+            "closed"
+          ],
+          "npmi": -0.28408272663527157,
+          "reps": [
+            "math_meme_6676.jpg",
+            "math_meme_5017.jpg",
+            "math_meme_1227.jpg",
+            "math_meme_591.jpg"
+          ]
+        },
+        {
+          "topic": 3,
+          "size": 31,
+          "terms": [
+            "proof",
+            "theorem",
+            "set",
+            "given",
+            "number",
+            "need",
+            "let",
+            "example"
+          ],
+          "npmi": 0.11957121775161829,
+          "reps": [
+            "math_meme_6397.jpg",
+            "math_meme_2537.jpg",
+            "math_meme_6335.jpg",
+            "math_meme_6328.jpg"
+          ]
+        },
+        {
+          "topic": 4,
+          "size": 29,
+          "terms": [
+            "number",
+            "integral",
+            "field",
+            "point",
+            "measure",
+            "set",
+            "mohamed",
+            "end"
+          ],
+          "npmi": -0.29257251320713695,
+          "reps": [
+            "math_meme_2556.jpg",
+            "math_meme_9626.jpg",
+            "math_meme_2770.jpg",
+            "math_meme_5381.jpg"
+          ]
+        },
+        {
+          "topic": 5,
+          "size": 38,
+          "terms": [
+            "proof",
+            "number",
+            "function",
+            "sum",
+            "let",
+            "power",
+            "continuity",
+            "integer"
+          ],
+          "npmi": -0.08677835688965553,
+          "reps": [
+            "math_meme_7337.jpg",
+            "math_meme_3692.jpg",
+            "math_meme_7615.jpg",
+            "math_meme_9790.jpg"
+          ]
+        },
+        {
+          "topic": 6,
+          "size": 47,
+          "terms": [
+            "function",
+            "real",
+            "set",
+            "vector",
+            "prove",
+            "let",
+            "given",
+            "space"
+          ],
+          "npmi": 0.09758209313788395,
+          "reps": [
+            "math_meme_2946.jpg",
+            "math_meme_6909.jpg",
+            "math_meme_4131.jpg",
+            "math_meme_5778.jpg"
+          ]
+        },
+        {
+          "topic": 7,
+          "size": 17,
+          "terms": [
+            "make",
+            "number",
+            "infinite",
+            "theorem",
+            "new",
+            "makes",
+            "complete",
+            "infinity"
+          ],
+          "npmi": -0.00439496952594536,
+          "reps": [
+            "math_meme_6584.jpg",
+            "math_meme_2186.jpg",
+            "math_meme_2367.jpg",
+            "math_meme_6435.jpg"
+          ]
+        },
+        {
+          "topic": 8,
+          "size": 25,
+          "terms": [
+            "riemann",
+            "sum",
+            "space",
+            "non",
+            "proof",
+            "integral",
+            "number",
+            "point"
+          ],
+          "npmi": -0.17457897039333092,
+          "reps": [
+            "math_meme_7540.jpg",
+            "math_meme_9649.jpg",
+            "math_meme_5197.jpg",
+            "math_meme_2156.jpg"
+          ]
+        },
+        {
+          "topic": 9,
+          "size": 28,
+          "terms": [
+            "analysis",
+            "function",
+            "type",
+            "proof",
+            "differential",
+            "point",
+            "infinite",
+            "course"
+          ],
+          "npmi": -0.09131137070645448,
+          "reps": [
+            "math_meme_3956.jpg",
+            "math_meme_8891.jpg",
+            "math_meme_6182.jpg",
+            "math_meme_8171.jpg"
+          ]
+        },
+        {
+          "topic": 10,
+          "size": 51,
+          "terms": [
+            "set",
+            "number",
+            "proof",
+            "open",
+            "subset",
+            "left",
+            "end",
+            "closed"
+          ],
+          "npmi": 0.06184730980890702,
+          "reps": [
+            "math_meme_9683.jpg",
+            "math_meme_1932.jpg",
+            "math_meme_9170.jpg",
+            "math_meme_9686.jpg"
+          ]
+        },
+        {
+          "topic": 11,
+          "size": 29,
+          "terms": [
+            "theorem",
+            "proof",
+            "finite",
+            "fermat",
+            "set_theory",
+            "new",
+            "group",
+            "set"
+          ],
+          "npmi": -0.23733994581623158,
+          "reps": [
+            "math_meme_3022.jpg",
+            "math_meme_9273.jpg",
+            "math_meme_5398.jpg",
+            "math_meme_6523.jpg"
+          ]
+        }
+      ],
+      "seconds": 1.5
+    }
+  ]
+}

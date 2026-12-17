@@ -1,0 +1,11 @@
+OCR nonempty 480 model docs 346 prose-rich 282 math-rich 134
+vocab 242
+0.05 [(112, 10, ['math_fraction', 'math_pi', 'math_cosine', 'math_mapping', 'math_summation', 'math_integral']), (234, 9, ['math_square_root', 'math_multiplication', 'math_theta', 'math_integral', 'math_infinity', 'math_sine'])]
+0.1 [(112, 10, ['math_fraction', 'math_pi', 'math_mapping', 'math_cosine', 'math_summation', 'math_integral']), (234, 8, ['math_square_root', 'math_multiplication', 'math_theta', 'math_integral', 'math_infinity', 'math_sine'])]
+0.2 [(120, 9, ['math_fraction', 'math_pi', 'math_mapping', 'math_cosine', 'math_summation', 'math_integral']), (226, 8, ['math_square_root', 'math_multiplication', 'math_theta', 'math_integral', 'math_sine', 'math_infinity'])]
+0.3 [(122, 8, ['math_fraction', 'math_pi', 'math_mapping', 'math_cosine', 'math_summation', 'math_integral']), (224, 8, ['math_square_root', 'math_multiplication', 'math_theta', 'math_sine', 'math_cosine', 'math_integral'])]
+0.45 [(126, 7, ['math_fraction', 'math_pi', 'math_mapping', 'math_summation', 'math_integral', 'math_cosine']), (220, 9, ['math_square_root', 'math_multiplication', 'math_theta', 'math_sine', 'math_cosine', 'math_infinity'])]
+0.7 [(134, 7, ['math_fraction', 'math_pi', 'math_mapping', 'math_summation', 'math_integral', 'math_cosine']), (212, 10, ['math_square_root', 'math_multiplication', 'math_theta', 'math_sine', 'math_cosine', 'math_infinity'])]
+1 [(140, 6, ['math_fraction', 'math_pi', 'math_mapping', 'math_summation', 'math_integral', 'going']), (206, 10, ['math_square_root', 'math_multiplication', 'math_theta', 'math_sine', 'math_cosine', 'math_infinity'])]
+1.5 [(141, 6, ['math_fraction', 'math_pi', 'math_mapping', 'math_summation', 'math_integral', 'going']), (205, 10, ['math_square_root', 'math_multiplication', 'math_pi', 'math_theta', 'math_infinity', 'math_sine'])]
+2 [(138, 6, ['math_fraction', 'math_pi', 'math_mapping', 'math_summation', 'math_integral', 'going']), (208, 10, ['math_square_root', 'math_multiplication', 'math_pi', 'math_infinity', 'math_theta', 'math_sine'])]
